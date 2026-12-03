@@ -1,0 +1,79 @@
+{
+  "scope": "개발 당시 로컬 자료에서 추출한 집계와 파일 SHA-256. 각 연구의 표본과 분모는 독립적이다.",
+  "reports": [
+    {
+      "study": "idea-rlaif-v1",
+      "filename": "RESULTS.ko.md",
+      "sha256": "32878f2cc19862bbe2b4b49654defe17ca28bb287ddf66bda776067b830bf2f2"
+    },
+    {
+      "study": "idea-crossdomain-full-20261203",
+      "filename": "RESULTS.ko.md",
+      "sha256": "c731dbf3a9a5b10359f3652aa17340c762eb724f79fbc58346ae16e5445938b1"
+    },
+    {
+      "study": "first-action-transfer-20261203",
+      "filename": "RESULTS.ko.md",
+      "sha256": "e424d2f78232d28903265f87dd2a21d2a7d9b1963e5592fd062b269f8e93ece7"
+    },
+    {
+      "study": "first-action-rl-20261203",
+      "filename": "RESULTS.ko.md",
+      "sha256": "d49b98d2f5d22e645b478add1d6efc5d0b3dacf71dac4d8eece94013a03cd25c"
+    },
+    {
+      "study": "first-action-reliability-20261203",
+      "filename": "RESULTS.ko.md",
+      "sha256": "5009d2d5980eaa1e21b2b3db8e6537fff8a492ea2f6c3575a655d547f674bb58"
+    },
+    {
+      "study": "first-action-peercheck-20261203",
+      "filename": "RESULTS.ko.md",
+      "sha256": "a1f44bb743a964ee3d81e0e2f7d1ec2b2674e5afd2b35876a52a90cd0cebea7a"
+    },
+    {
+      "study": "first-action-followup-20261203",
+      "filename": "RESULTS.ko.md",
+      "sha256": "a6d4997f2f8de23b1c09f533eb24b9cdb69d4b903053af084d6f2e8482adb722"
+    },
+    {
+      "study": "idea-skill-pilot-20261203",
+      "filename": "RESULTS.ko.md",
+      "sha256": "ef86f21bcda8c73d09e019bc7dacf8d332e57430f9700bde971860cf5eda9c19"
+    }
+  ],
+  "conditional_followup": {
+    "tasks": 6,
+    "worlds": 96,
+    "description": {
+      "A": "기존 문안, 1회 확인 후 최종 행동",
+      "B": "기존 문안, 조건부 2차 확인 허용",
+      "C": "보강 문안, 조건부 2차 확인 허용"
+    },
+    "task_macro_success": {
+      "A": 0.7083333333333334,
+      "B": 0.9583333333333334,
+      "C": 0.9583333333333334
+    },
+    "wording_benefit_threshold_met": false
+  },
+  "skill_packaging": {
+    "fresh_tasks": 8,
+    "worlds": 78,
+    "valid_decisions_by_delivery": {
+      "paste": 78,
+      "skill": 78
+    },
+    "first_observation_agreements": 8,
+    "native_cli_complete_pairs": 0,
+    "natural_requests": 18,
+    "native_cli_answers_received": 3,
+    "catalog_panel_consensus_matches": 17,
+    "panel_existing_candidate_unnecessary_expansions": 0
+  },
+  "skill_files": {
+    "SKILL.md": "327d72e22498b50ffbd3554dedd70283ca8372a1427da9197cd3b3c446b23edc",
+    "references/discovery.md": "afb0e6be63d900a737c4d47bb9dd1ff00e6eeb361fe3788157f1764e8f642a4f",
+    "references/first-action.md": "953623a36b1450c4c4255359872532bf2b6dbd209c919911e52c0f0f1790f634"
+  }
+}
