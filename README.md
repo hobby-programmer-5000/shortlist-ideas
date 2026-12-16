@@ -56,7 +56,7 @@ SKILL.md를 읽을 수 없는 환경(GPT, Gemini, 일반 채팅 등)에서는 `r
 
 이 스킬의 발굴-선별 과정은 발산-수렴(divergent-convergent) 사고 모델에 기반한다.
 
-- **발산 단계** — Guilford(1950s)의 발산적 사고(유창성, 유연성, 독창성, 정교성). 양적 생성이 질적 아이디어와 양의 상관을 보인다는 연구 결과(PMID 16255388, r=.893)에 근거해 대규모 초안을 먼저 모은다.
+- **발산 단계** — Guilford(1950s)의 발산적 사고(유창성, 유연성, 독창성, 정교성). 양적 생성이 질적 아이디어와 양의 상관을 보인다는 연구 결과(Muñoz Adánez, 2005, r=.893)에 근거해 대규모 초안을 먼저 모은다.
 - **수렴 단계** — Design Council(2005)의 Double Diamond(Discover→Define→Develop→Deliver). 독립 재채점, 반론-옹호 토론, 블라인드 비교로 편향을 줄인다.
 - **첫 행동 선택** — Assumption Mapping(David Bland), RAT(Rik Higham), 프리토타이핑(Alberto Savoia, 2011)에 근거해 가장 위험한 가정을 가장 작은 비용으로 먼저 검증한다.
 
