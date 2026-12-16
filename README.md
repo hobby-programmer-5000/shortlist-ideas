@@ -69,7 +69,7 @@ SKILL.md를 읽을 수 없는 환경(GPT, Gemini, 일반 채팅 등)에서는 `r
 
 ### 범용화 (Claude Code + loop-engineering)
 
-Codex 전용이던 스킬을 모든 AI 에이전트에서 사용할 수 있도록 고도화했다. loop-engineering 파이프라인(Research → Build → Performance)으로 진행했고, 프롬프트 기반 스킬이라 Performance 단계는 건너뛰었다.
+Codex 전용이던 스킬을 모든 AI 에이전트에서 사용할 수 있도록 고도화했다. loop-engineering 파이프라인의 리서치와 빌드 단계를 거쳤다.
 
 **리서치 단계** — 5개 연구 질문(플랫폼 의존성, 아이디어 선별 프레임워크, 첫 행동 프레임워크, 검증 분야 설계, 플랫폼별 스킬 포맷)에 대해 21개 출처를 수집·검증하고, 12개 수용 기준(AC-1~AC-12)을 도출했다. [출처 레저](loop/01-research/evidence_ledger.json) · [리서치 보고서](loop/01-research/brief.md) · [수용 기준](loop/01-research/spec.md)
 
