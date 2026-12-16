@@ -1,0 +1,290 @@
+{
+  "meta": {
+    "topic": "shortlist-ideas 범용화를 위한 리서치",
+    "created_utc": "2026-12-17T00:00:00Z",
+    "last_updated_utc": "2026-12-17T00:00:00Z"
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Beyond One Path: Evaluating and Enhancing Divergent Thinking in Interactive LLM Agents",
+      "url": "https://arxiv.org/html/2605.28465",
+      "authority_tier": 2,
+      "published_date": "2026",
+      "data_period": "2026",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "divergent ideation and convergent selection operate under the same input conditioning, so alternatives are filtered out by the goal and prior failures before they ever enter the candidate set"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Divergent vs convergent thinking: the difference (Mural)",
+      "url": "https://www.mural.co/blog/divergent-convergent-thinking",
+      "authority_tier": 3,
+      "published_date": "2024",
+      "data_period": "2024",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "first the field opens out as ideas pile up with no judgement (divergent), then it narrows as you cluster and choose (convergent)"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "A Review of LLM-Assisted Ideation",
+      "url": "https://arxiv.org/pdf/2503.00946",
+      "authority_tier": 2,
+      "published_date": "2025-03",
+      "data_period": "2023-2025",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "LLMs contribute to this stage through methods such as comparing, ranking, and rating multiple ideas",
+        "Category, Criterion, Description, Ref.; Novelty; Innovativeness; Uniqueness; Feasibility; Efficiency; Functionality; Inspiration; Specificity"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Double Diamond (design process model) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Double_Diamond_%28design_process_model%29",
+      "authority_tier": 3,
+      "published_date": "2026",
+      "data_period": "2005-2026",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "The Design Council popularized the model in 2005",
+        "Discover, Define, Develop, and Deliver"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Does quantity generate quality? Testing the fundamental principle of brainstorming",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16255388/",
+      "doi_note": "DOI 10.1017/S1138741600006119 was recorded in an earlier pass but resolves to a different paper (immunochemistry). The correct DOI for PMID 16255388 is unverified. Author attribution is uncertain.",
+      "authority_tier": 2,
+      "published_date": "2005",
+      "data_period": "2005",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "the results fully support the quantity-quality relation (r = .893): the more ideas produced to solve a problem, the better quality of the ideas"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Reinig & Briggs (2008) - On diminishing returns in brainstorming",
+      "url": "https://dx.doi.org/10.1007/s10726-008-9105-2",
+      "doi": "10.1007/s10726-008-9105-2",
+      "authority_tier": 2,
+      "published_date": "2008",
+      "data_period": "2008",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "the widely held quantity-quality conjecture holds that, all else being equal, more ideas give rise to more good ideas",
+        "Several studies that measured both idea quantity and idea quality reached equivocal results"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "J. P. Guilford - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/JP_Guilford",
+      "authority_tier": 3,
+      "published_date": "2026",
+      "data_period": "1950-1967",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "structure of intellect model has three dimensions: operation, content, and product",
+        "creative thinking is not merely a matter of divergent production"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Pretotyping: Build the Right It Before You Build It Right (Complete Guide)",
+      "url": "https://www.koji.so/docs/pretotyping",
+      "authority_tier": 3,
+      "published_date": "2025",
+      "data_period": "2009-2025",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "Mechanical Turk, Pinocchio, fake door, pretend-to-own, MVP, provincial and YouTube pretotype"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Your MVP didn't fail; you didn't set it up to teach you anything (LogRocket)",
+      "url": "https://blog.logrocket.com/product-management/your-mvp-didnt-fail-you-didnt-set-it-up-to-teach-you-anything/",
+      "authority_tier": 3,
+      "published_date": "2024",
+      "data_period": "2024",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "Coined by Rik Higham, the Riskiest Assumption Test reframes the MVP",
+        "An MVP tests the current riskiest assumption. Once that assumption has been validated, another assumption becomes the riskiest one, requiring another MVP."
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Stratrix - Minimum Viable Product Strategy",
+      "url": "https://www.stratrix.com/strategy-studio/minimum-viable-product-strategy",
+      "authority_tier": 3,
+      "published_date": "2025",
+      "data_period": "2025",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "every leap-of-faith assumption named and ranked by risk, the riskiest tested by a real MVP, actionable metrics defined, and explicit pivot criteria set before building"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Claude Code vs OpenAI Codex Skills: SKILL.md Frontmatter Compared",
+      "url": "https://www.thepromptindex.com/claude-code-skills-vs-openai-codex-skills.html",
+      "authority_tier": 3,
+      "published_date": "2026",
+      "data_period": "2026",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "Claude Code reads from .claude/skills/, while Codex reads from .agents/skills/"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Cross-Platform Agent Portability: One SKILL.md for Every Runtime",
+      "url": "https://codex.danielvaughan.com/2026/04/08/cross-platform-agent-portability-skill-md/",
+      "authority_tier": 3,
+      "published_date": "2026-04",
+      "data_period": "2026",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "context: fork is a Claude Code extension, so in Codex and Cursor the identical skill runs inline instead",
+        "Platform-specific extensions are generally ignored by other tools rather than causing errors"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Agent Skills Are Converging: One Format, Six Runtimes",
+      "url": "https://timetobuildbob.github.io/blog/agent-skills-are-converging/",
+      "authority_tier": 3,
+      "published_date": "2026",
+      "data_period": "2026",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "auto-triggering works in Claude Code, barely exists elsewhere"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "AI Agent Skills Guide 2026: Directories, Install & Security",
+      "url": "https://www.thepromptindex.com/how-to-use-ai-agent-skills-the-complete-guide.html",
+      "authority_tier": 3,
+      "published_date": "2026",
+      "data_period": "2026",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "more than 25 platforms listed on agentskills.io — Claude Code, OpenAI Codex, GitHub Copilot, Gemini CLI, Cursor, VS Code — all read the same format"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Where the Best and Worst Ideas Come From (MIT Sloan Review)",
+      "url": "https://sloanreview.mit.edu/?p=2997",
+      "authority_tier": 2,
+      "published_date": "2010",
+      "data_period": "2009-2010",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "traditional brainstorming groups consistently came up with the very best idea and the very worst one, too"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Is Flexibility More than Fluency and Originality? (Weiss & Wilhelm, 2022)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9680284/",
+      "authority_tier": 2,
+      "published_date": "2022",
+      "data_period": "2022",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "flexibility, as measured there, can be deemed primarily a method factor that did not show value over and above fluency/originality"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "CreBench: Human-Aligned Creativity Evaluation from Idea to Process to Product",
+      "url": "https://arxiv.org/pdf/2511.13626",
+      "authority_tier": 2,
+      "published_date": "2025-11",
+      "data_period": "2025",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": []
+    },
+    {
+      "id": "S18",
+      "title": "Rethinking Creativity Evaluation: A Critical Analysis",
+      "url": "https://arxiv.org/pdf/2508.05470",
+      "authority_tier": 2,
+      "published_date": "2025-08",
+      "data_period": "2025",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "LLM-as-a-Judge ablation studies, including prompt selection, model bias, model consistency, and potential data contamination"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "shortlist-ideas 기존 스킬 파일 (SKILL.md, discovery.md, first-action.md, development-phases.md)",
+      "source_type": "local_probe",
+      "local_path": "C:/Users/ckstn/shortlist-ideas/SKILL.md",
+      "sha256": "327d72e22498b50ffbd3554dedd70283ca8372a1427da9197cd3b3c446b23edc",
+      "authority_tier": 1,
+      "published_date": "2026-12-03",
+      "data_period": "2026",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "full",
+      "verbatim_excerpts": [
+        "여섯 실행에서 후보 6,000개, 독립 재심사 1,200건, 토론 292건, 최종 선택 60개를 기록했다",
+        "별도 에이전트 4명이 새 8과제를 풀었다. 직접 입력과 스킬 호출 모두 78/78건에서 허용 행동을 골랐고",
+        "새 과제 6개, 모의 상황 96개에서 허용된 결정이 68건에서 92건으로 늘었다"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "SKILL.md vs CLAUDE.md vs AGENTS.md Compared",
+      "url": "https://www.termdock.com/en/blog/skill-md-vs-claude-md-vs-agents-md",
+      "authority_tier": 3,
+      "published_date": "2026",
+      "data_period": "2026",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": [
+        "AGENTS.md is the same thing but cross-tool"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained",
+      "url": "https://arxiv.org/pdf/2607.00911",
+      "authority_tier": 2,
+      "published_date": "2026-07",
+      "data_period": "2026",
+      "retrieved_utc": "2026-12-17T00:00:00Z",
+      "trace_completeness": "vendor_filtered",
+      "verbatim_excerpts": []
+    }
+  ]
+}
