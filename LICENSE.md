@@ -1,7 +1,21 @@
-# 권리 고지
+# MIT License
 
-Copyright © 2026 hobby-programmer-5000. All rights reserved.
+Copyright © 2026 hobby-programmer-5000
 
-이 스킬과 문서는 개인용 비공개 자료다. 권리자가 보유하는 저작권의 범위에서 복제·수정·재배포에 대한 일반 이용 허락은 유보한다. 별도 이용 허락이 필요하면 저장소 소유자에게 문의한다.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-관련 법률에 따른 이용, 이미 부여된 허락, 제3자가 보유한 권리는 각각 그 조건을 따른다.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
