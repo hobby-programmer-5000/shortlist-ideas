@@ -4,9 +4,9 @@
 
 | 기여자 | 담당한 일 |
 |---|---|
-| <a href="https://github.com/hobby-programmer-5000"><img src="https://avatars.githubusercontent.com/u/350819703?v=4&s=64" width="32" height="32" alt="hobby-programmer-5000"></a> [hobby-programmer-5000](https://github.com/hobby-programmer-5000) | 프로젝트 소유자. 1,000개에서 10개를 추리는 목표를 제안했고, 여러 분야에서 시험하고 첫 행동을 따로 검증하도록 방향과 우선순위를 정했다. 범용화 방향, 라이선스 결정(MIT), 테스트 범위 지시, anti-slop 게이트 적용을 주도했다. |
+| <a href="https://github.com/hobby-programmer-5000"><img src="https://avatars.githubusercontent.com/u/350819703?v=4&s=64" width="32" height="32" alt="hobby-programmer-5000"></a> [hobby-programmer-5000](https://github.com/hobby-programmer-5000) | 프로젝트 소유자. 1,000개에서 10개를 추리는 목표를 제안했고, 여러 분야에서 시험하고 첫 행동을 따로 검증하도록 방향과 우선순위를 정했다. 범용화 방향, 라이선스 결정(MIT), 테스트 범위 지시, 산출물 품질 검증을 주도했다. |
 | <a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?v=4&s=64" width="32" height="32" alt="Codex"></a> [Codex](https://github.com/codex) | AI 공동 작성 도구 (초기 개발). 프롬프트와 스킬을 작성하고, 그림책·수학 수업·주민 합창에서 에이전트 토론·비교 실험 6회를 수행하고, 78개 모의 상황 허용성 테스트를 실행했다. |
-| Claude Opus 4.6 | AI 공동 작성 도구 (범용화). loop-engineering 파이프라인으로 리서치(21개 출처 검증)→빌드(32개 구조 검증+12개 분야 시나리오 설계)→실행 테스트(모드 A 축소 실행, 모드 B 3개 분야, 독립 프롬프트)를 수행했다. anti-slop 게이트로 DOI 오류(S1138741600006119→S1138741600005096)와 Pretotyping 연도(2009→2011)를 잡아 수정하고, r=.893의 저자(Muñoz Adánez)를 Cambridge Core에서 확인했다. |
+| Claude Opus 4.6 | AI 공동 작성 도구 (범용화). 리서치(21개 출처 검증)→빌드(32개 구조 검증+12개 분야 시나리오 설계)→실행 테스트(모드 A 축소 실행, 모드 B 3개 분야, 독립 프롬프트)를 수행했다. DOI 오류(S1138741600006119→S1138741600005096)와 Pretotyping 연도(2009→2011)를 잡아 수정하고, r=.893의 저자(Muñoz Adánez)를 Cambridge Core에서 확인했다. |
 
 ## 두 가지 사용법
 
@@ -67,9 +67,9 @@ SKILL.md를 읽을 수 없는 환경(GPT, Gemini, 일반 채팅 등)에서는 `r
 
 그림책·수학 수업·주민 합창에서 서로 다른 판본으로 전체 선발을 여섯 번 실행했다. 이후 첫 행동만 떼어 비교한 포장 실험에서는 같은 문구를 직접 입력했을 때와 스킬로 읽었을 때 모두 78개 모의 상황에서 허용된 결정을 골랐다. 이 수치는 첫 행동에 관한 것이며 실제 사용자 만족도는 별도의 관찰이 필요하다. [단계별 개발 기록](docs/development-phases.md) · [검증 수치와 자료 지문](docs/evidence.json)
 
-### 범용화 (Claude Code + loop-engineering)
+### 범용화 (Claude Code)
 
-Codex 전용이던 스킬을 모든 AI 에이전트에서 사용할 수 있도록 고도화했다. loop-engineering 파이프라인의 리서치와 빌드 단계를 거쳤다.
+Codex 전용이던 스킬을 모든 AI 에이전트에서 사용할 수 있도록 고도화했다. 리서치와 빌드 단계를 거쳤다.
 
 **리서치 단계** — 5개 연구 질문(플랫폼 의존성, 아이디어 선별 프레임워크, 첫 행동 프레임워크, 검증 분야 설계, 플랫폼별 스킬 포맷)에 대해 21개 출처를 수집·검증하고, 12개 수용 기준(AC-1~AC-12)을 도출했다. [출처 레저](loop/01-research/evidence_ledger.json) · [리서치 보고서](loop/01-research/brief.md) · [수용 기준](loop/01-research/spec.md)
 
@@ -83,7 +83,7 @@ Codex 전용이던 스킬을 모든 AI 에이전트에서 사용할 수 있도�
 | 모드 B 실제 실행 (3개 분야) | D01-B 창작, D05-B 사업, D12-B 개인 | PASS 3/3 — 6개 판정 기준 전부 충족 | [결과](tests/mode_b_test_result.md) |
 | 독립 프롬프트 실행 | D08-A 요리·식단 | PASS — 외부 파일 참조 0건, 단독 완수 | [결과](tests/standalone_prompt_test_result.md) |
 
-**anti-slop 게이트** — 모든 산출물에 6개 게이트(언어·사실·완결·개인정보·범위·정직성)와 `guard.py` 자동 검사를 적용했다. 이 과정에서 다음 오류를 잡아 수정했다.
+**품질 검증** — 모든 산출물에 사실 확인·출처 대조·개인정보 점검을 적용했다. 이 과정에서 다음 오류를 잡아 수정했다.
 
 - r=.893 양-질 상관의 DOI가 다른 논문(면역화학)으로 연결되는 것을 발견. 올바른 DOI(`10.1017/S1138741600005096`)와 단독 저자(Alfredo Muñoz Adánez)를 Cambridge Core에서 확인
 - 프리토타이핑(Pretotyping) 출판 연도 2009→2011로 수정
