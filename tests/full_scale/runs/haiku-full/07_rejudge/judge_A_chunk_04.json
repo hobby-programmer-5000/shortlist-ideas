@@ -1,0 +1,202 @@
+{
+ "K076": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 전체를 2등분과 3등분으로 나누는 활동이라 단위 차이가 그림에 직접 드러나고, '같은 크기로 다시 나눈다'는 말의 출현을 관찰할 수 있다."
+ },
+ "K077": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "양 비교로 조각 크기 차이를 드러내는 발상은 타당하나, 숫자 비교와 그림 비교를 구분하는 기준이 다소 거칠다."
+ },
+ "K078": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 분모와 다른 분모 문제를 나란히 두는 질문은 준비가 거의 없고 실행이 쉽지만, 말로만 답하는 학생의 이해는 확인하기 어렵다."
+ },
+ "K079": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "교과서 그림을 가리고 학생이 직접 분할하게 하며 새 쌍 1/5과 1/2로 전이를 확인하는 설계라 목표와 판별 방법이 가장 잘 맞는다."
+ },
+ "K080": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "종이 접기로 3등분과 4등분 띠를 맞대 보는 활동은 조각 크기 차이를 눈으로 확인하게 하나, 접기와 정리 시간이 40분에서 부담이 된다."
+ },
+ "K081": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "공통 등분 수를 찾게 하는 발문은 깊지만 3학년 수준에서 공통 배수 개념을 요구해 학생 대부분에게 과하다."
+ },
+ "K082": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "2/5가 무엇의 몇 개인지 판정하게 하는 오답 분석은 단위 개념을 끌어내지만, 3학년 학생이 단위 의미를 말로 잡을 수 있는지 사전 확인이 필요하다."
+ },
+ "K083": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "계산 전에 크기 기준이 같은지 묻게 하는 질문은 준비물이 없고, 새 분수 쌍에서 먼저 말하는 비율로 바로 판별할 수 있다."
+ },
+ "K084": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 값이 다른 그림으로 나타난다는 발견은 단위 맞춤보다 동치분수 이해에 가까워 목표와의 연결이 약하다."
+ },
+ "K085": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "12칸 격자에 1/3과 1/4을 칠하게 하면 공통 단위가 학생 손에서 드러나며, 준비물은 격자 종이 한 장이면 충분하다."
+ },
+ "K086": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "분모 합과 분자 합 두 오답 중 조각 크기가 바뀐 쪽을 고르게 하는 활동은 준비가 간단하고, 조각 크기 언급 여부로 판별한다."
+ },
+ "K087": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "사과와 배 같은 일상 단위 유추를 분모 이름 쓰기로 옮기는 방식은 준비물이 적고, 오류 감소를 전후 비교로 확인하기 좋다."
+ },
+ "K088": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "전체 칸 수를 말해야 전달이 성공하는 구조는 단위의 필요를 잘 보여주나, 짝 활동 조율과 소근육 부담으로 실행 시간이 길어질 수 있다."
+ },
+ "K089": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "뒷면에 두 나눔을 겹쳐 경계선을 세게 하는 방식은 단위 차이를 시각화하지만 설명을 생략하는 학생을 걸러내기 어렵다."
+ },
+ "K090": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 설명을 반례로 주고 왜 틀렸는지 말하게 하는 방식은 준비가 없고, 단위 차이를 이유로 드는지 바로 판별된다."
+ },
+ "K091": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "종이 띠를 접어 같은 크기 조각만 세게 하는 활동은 원리를 드러내지만 K080과 발상이 겹쳐 차별성이 약하다."
+ },
+ "K092": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "틀린 답을 한 친구의 생각을 복원하게 하는 방식은 설명을 요구하나, 복원 정확도를 객관적으로 세기 어렵다."
+ },
+ "K093": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "접힌 조각만 보고 합을 추측하게 하는 게임은 흥미가 있고 분모가 조각 크기를 정한다는 점을 드러내나, 모둠마다 종이 준비가 필요하다."
+ },
+ "K094": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "두 번 나눈 조각을 한 장에 겹쳐 경계가 맞지 않는 이유를 말하게 하는 활동은 단위 차이를 손으로 확인하게 하나, 시간 관리가 필요하다."
+ },
+ "K095": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "조각 이름을 크기별로 묶는 활동은 같은 크기끼리만 더한다는 규칙을 드러내지만, 칠판 정리에 시간이 걸린다."
+ },
+ "K096": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "계산 전에 단위를 말하는 고정 루틴은 실행이 매우 쉽고 비율로 판별할 수 있으나, 이유를 깨닫게 하기보다 절차를 익히게 할 위험이 있다."
+ },
+ "K097": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "분모를 가리고 그림 크기만으로 합을 그리게 한 뒤 분모를 보여 주는 설계는 필요를 스스로 느끼게 하고, 그림 변화를 세어 판별할 수 있다."
+ },
+ "K098": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "절차 설명 전에 이유를 먼저 묻는 순서는 준비가 없고, 계산 방법 이전에 조각 크기를 말하는 학생 수로 확인할 수 있다."
+ },
+ "K099": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "더할 수 있음과 없음 카드를 드는 방식은 빠르고 전원 참여가 쉬우나, 이유를 말하지 않아 설명 목표에는 약하다."
+ },
+ "K100": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 단위의 성공 설명을 다른 단위에 옮기게 하면 조각 크기 조건을 스스로 찾게 되고, 두 번째 설명 내용으로 판별할 수 있다."
+ }
+}

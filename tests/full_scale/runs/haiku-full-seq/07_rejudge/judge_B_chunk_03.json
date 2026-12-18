@@ -1,0 +1,202 @@
+{
+ "K051": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "교사가 오답을 조각 이야기로 풀어 주는 방식은 쉽고 근거는 있으나 학생이 스스로 설명하는 비중이 낮다."
+ },
+ "K052": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 계산 예를 조각 크기로 따지게 해 단위 불일치를 드러내며 판별 관찰도 명확하다."
+ },
+ "K053": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 4,
+  "feasible": 2,
+  "added": 2,
+  "note": "다음 날 재확인은 40분 수업 제약을 벗어나 실행 가능성이 낮다."
+ },
+ "K054": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 단위와 다른 단위를 대비시키고 이유 문장을 분류하게 해 단위 조건 설명을 직접 판별한다."
+ },
+ "K055": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "틀린 식의 어색함을 학생이 먼저 느끼게 하고 설명 비율을 세므로 목표와 직접 맞고 25명 모두 손으로 참여한다."
+ },
+ "K056": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "전체 크기를 먼저 약속하게 해 단위 조건의 원리를 그림으로 체득하게 하며 종이와 연필만으로 실행된다."
+ },
+ "K057": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 종이라도 나눈 방식에 따라 조각 이름이 달라짐을 비교하게 하나 나란히 놓은 설명의 판별 기준이 다소 약하다."
+ },
+ "K058": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "분모 변화 지점을 발견하게 하는 순서 설계는 흥미롭지만 비교 대상 학급이 없으면 효과 근거가 부족하다."
+ },
+ "K059": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "종이를 접어 칸 수를 달리하면 칸 크기를 맞추려는지 볼 수 있으나 설명 유도는 간접적이다."
+ },
+ "K060": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "계산 전 예측 문장에서 조각 이름 불분명을 드러내게 하여 판별이 쉽고 준비물이 거의 없다."
+ },
+ "K061": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "오류 보기에 손을 들게 해 전후 변화를 세는 방식이 명확하나 이유 설명을 끌어내는 힘은 약하다."
+ },
+ "K062": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "설명 대상을 상정하는 방식은 설명 문장 분류로 확인할 수 있으나 단위 개념에 직접 닿는 장치는 아니다."
+ },
+ "K063": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "교사의 진단 도구로는 쓸모가 있으나 학생이 단위를 깨닫는 활동이 아니어서 목표 기여가 낮다."
+ },
+ "K064": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "실패 답안을 먼저 보고 짝과 이유를 맞춰 보게 하는 흐름이 개념 설명을 이끌며 전후 비교로 확인할 수 있다."
+ },
+ "K065": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "빈칸 채우기로 핵심 단어를 떠올리게 하나 단어 선택이 암기로 흐를 위험이 있다."
+ },
+ "K066": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "답 전에 조각을 이어 붙여 보게 해 설명의 순서를 바꾸며 종이만으로 실행된다."
+ },
+ "K067": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 크기 조각을 모아 단위를 바꿔 보는 경험이 원리에 닿지만 모둠 내 참여 편차를 점검해야 한다."
+ },
+ "K068": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "포개기로 같은 이름의 근거를 손으로 확인하게 하고 이름 수정 학생 수로 판별하기 쉬우나 자르기에 시간이 든다."
+ },
+ "K069": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "25명이 한 줄씩 칠판에 적는 방식은 참여를 보장하지만 40분 안에서 한 명당 시간이 빠듯하다."
+ },
+ "K070": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "조각 크기가 분모로 정해진다는 점을 추측 과정에서 드러내며 펼친 뒤 결과 비교로 판별할 수 있다."
+ },
+ "K071": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 분모와 다른 분모 쌍을 나란히 두고 도입 후 새 쌍에서 전이를 두 쌍씩 확인하는 방식이 목표와 정확히 맞는다."
+ },
+ "K072": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "띠 끝점에 분수 이름을 붙이려는 시도에서 단위 불일치를 드러내며 학생의 이유 말하기를 확인할 수 있다."
+ },
+ "K073": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "칠한 조각과 칠하지 않은 조각에 같은 이름을 붙이게 해 전체를 같게 나눈 기준을 학생이 말하도록 유도한다."
+ },
+ "K074": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "수직선에 두 결과를 나란히 표시해 위치 차이로 단위 필요성을 설명하게 하나 두 선을 그리는 시간이 든다."
+ },
+ "K075": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "접은 조각의 크기 차이를 말로 설명하게 하는 활동은 준비가 간단하나 몸으로 비교한 감각이 설명으로 이어지는지는 확인이 필요하다."
+ }
+}

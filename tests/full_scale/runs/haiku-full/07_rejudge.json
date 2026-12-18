@@ -1,0 +1,2844 @@
+{
+ "judges": {
+  "A": {
+   "codes": {
+    "K001": "I0010",
+    "K002": "I0236",
+    "K003": "I0684",
+    "K004": "I0860",
+    "K005": "I0465",
+    "K006": "I0262",
+    "K007": "I0120",
+    "K008": "I0560",
+    "K009": "I0961",
+    "K010": "I0855",
+    "K011": "I0367",
+    "K012": "I0854",
+    "K013": "I0880",
+    "K014": "I0580",
+    "K015": "I0907",
+    "K016": "I0452",
+    "K017": "I0853",
+    "K018": "I0883",
+    "K019": "I0690",
+    "K020": "I0955",
+    "K021": "I0524",
+    "K022": "I0662",
+    "K023": "I0695",
+    "K024": "I0778",
+    "K025": "I0366",
+    "K026": "I0810",
+    "K027": "I0805",
+    "K028": "I0780",
+    "K029": "I0674",
+    "K030": "I0909",
+    "K031": "I0903",
+    "K032": "I0004",
+    "K033": "I0017",
+    "K034": "I0387",
+    "K035": "I0918",
+    "K036": "I0779",
+    "K037": "I0098",
+    "K038": "I0449",
+    "K039": "I0915",
+    "K040": "I0919",
+    "K041": "I0559",
+    "K042": "I0879",
+    "K043": "I0685",
+    "K044": "I0314",
+    "K045": "I0341",
+    "K046": "I0859",
+    "K047": "I0581",
+    "K048": "I0389",
+    "K049": "I0827",
+    "K050": "I0834",
+    "K051": "I0558",
+    "K052": "I0264",
+    "K053": "I0634",
+    "K054": "I0463",
+    "K055": "I0048",
+    "K056": "I0380",
+    "K057": "I0829",
+    "K058": "I0681",
+    "K059": "I0003",
+    "K060": "I0022",
+    "K061": "I0473",
+    "K062": "I0882",
+    "K063": "I0129",
+    "K064": "I0783",
+    "K065": "I0126",
+    "K066": "I0908",
+    "K067": "I0928",
+    "K068": "I0592",
+    "K069": "I0261",
+    "K070": "I0808",
+    "K071": "I0910",
+    "K072": "I0001",
+    "K073": "I0195",
+    "K074": "I0929",
+    "K075": "I0688",
+    "K076": "I0905",
+    "K077": "I0885",
+    "K078": "I0692",
+    "K079": "I0904",
+    "K080": "I0097",
+    "K081": "I0582",
+    "K082": "I0806",
+    "K083": "I0804",
+    "K084": "I0922",
+    "K085": "I0343",
+    "K086": "I0659",
+    "K087": "I0315",
+    "K088": "I0339",
+    "K089": "I0374",
+    "K090": "I0642",
+    "K091": "I0464",
+    "K092": "I0095",
+    "K093": "I0342",
+    "K094": "I0911",
+    "K095": "I0656",
+    "K096": "I0746",
+    "K097": "I0693",
+    "K098": "I0683",
+    "K099": "I0049",
+    "K100": "I0891"
+   },
+   "scores": {
+    "I0010": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "목적을 묻는 도입이라 절차 암기 대신 이유를 끌어내며, 목적 진술 여부로 판별할 수 있으나 근거는 관찰 전 가설이다.",
+     "total": 76.0
+    },
+    "I0236": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "종료 쪽지로 전체 이해를 빠르게 확인하지만 수업 중 개념 형성은 직접 돕지 못하고, 수업 전 기록과의 비교가 가능하다.",
+     "total": 70.0
+    },
+    "I0684": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "오답 1/2+1/3=2/5를 보고 이유를 찾게 해 단위 원리를 직접 끌어내며, 새 문제 반복 여부로 전이를 확인할 수 있다.",
+     "total": 89.0
+    },
+    "I0860": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "답의 단위를 말하게 하는 방식이 단위 이유와 연결되지만, 단위를 맞추는 이유를 직접 드러내는 장면은 약하다.",
+     "total": 63.0
+    },
+    "I0465": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "교사가 보인 오답을 학생이 단위 이유로 반박하게 해 절차 용어와 개념 설명을 구별할 수 있으나 K003과 원리가 겹친다.",
+     "total": 81.0
+    },
+    "I0262": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 4,
+     "note": "계산 정답과 단위 이유 문장을 분리해 학생별로 대조할 수 있어 판별력이 높고, 세 문제라는 범위는 40분에 맞는다.",
+     "total": 79.0
+    },
+    "I0120": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "같은 양을 다른 분모로 적게 해 분모가 세는 단위라는 점을 드러내나 학생이 어려워할 위험이 있고 판별 기준이 다소 모호하다.",
+     "total": 63.0
+    },
+    "I0560": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "같은 이름으로 부를 조건을 묻는 발문이 단위 개념을 말로 정리하게 하며, 새 분수 쌍에 같은 방식으로 적용하는지 확인할 수 있다.",
+     "total": 83.0
+    },
+    "I0961": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "틀린 합을 피자 조각으로 비교해 1을 넘는지 판단하게 하지만 조각 준비가 필요하고 단위 이유로 바로 이어지지 않을 수 있다.",
+     "total": 63.0
+    },
+    "I0855": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "분모를 그대로 더한 풀이의 오류를 한 문장으로 쓰게 해 조각 크기나 같은 단위 표현이 나오는지 분류할 수 있다.",
+     "total": 81.0
+    },
+    "I0367": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "두 방향으로 접어 칸 크기가 다름을 몸으로 확인하게 하며 종이만 있으면 되지만 접기 정확도에 따라 시간이 걸릴 수 있다.",
+     "total": 75.0
+    },
+    "I0854": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 3,
+     "note": "문장 틀을 뗀 새 쌍에서 이유를 다시 쓰게 해 틀 의존 여부를 가리므로 전이 판별이 명확하다.",
+     "total": 80.0
+    },
+    "I0880": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "같은 단위 식과 다른 단위 식을 대비시켜 차이를 분모로 지목하는지 보게 하지만 지목 분류의 신뢰도는 중간 정도이다.",
+     "total": 77.0
+    },
+    "I0580": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 2,
+     "note": "수업 목표인 새 분수 쌍 전이를 직접 재는 확인 장면이라 기여와 판별은 높으나 독립된 활동이라기보다 점검 과제에 가깝다.",
+     "total": 89.0
+    },
+    "I0907": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "1/2과 1/4 분할을 겹쳐 경계가 어긋나는 것을 그림으로 보게 해 공통 분모 필요를 드러내지만 25명 모두의 그림 작업에 시간이 든다.",
+     "total": 77.0
+    },
+    "I0452": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "더할 수 있다와 없다를 판정하게 해 계산보다 분모 같음 기준을 묻는 질문에 집중하게 하며 이유 문장으로 판별 가능하다.",
+     "total": 76.0
+    },
+    "I0853": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "학생들이 오답 이유를 스스로 묶어 단위 범주가 떠오르게 하는 집단 분류이나 범주 형성이 교사 유도에 좌우될 수 있다.",
+     "total": 63.0
+    },
+    "I0883": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "짝 토의로 틀린 식의 패턴을 묶게 하지만 틀린 식 카드 준비가 필요하고 개별 이유 기록을 따로 확인해야 한다.",
+     "total": 66.0
+    },
+    "I0690": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "학생마다 띠를 다르게 나눠 칸 수 차이를 보게 하나 띠 준비가 많고 단위 맞추기 이유와의 연결은 간접적이다.",
+     "total": 60.0
+    },
+    "I0955": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "말이 되는 경우를 그림 카드로 고르게 해 같은 조각 조건을 찾게 하지만 카드 제작 준비가 필요하다.",
+     "total": 72.0
+    },
+    "I0524": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 2,
+     "note": "인과 표현을 세는 것은 측정 방법일 뿐 학생의 이해를 키우는 활동이 아니어서 기여가 낮다.",
+     "total": 59.0
+    },
+    "I0662": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "오답을 두 조각 이야기로 읽어 주어 서로 다른 크기를 더한 어색함을 드러내며 따라 읽기와 이해를 구별해야 한다.",
+     "total": 72.0
+    },
+    "I0695": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "말하기 어려운 학생도 카드로 이유를 쓰게 해 참여 범위를 넓히고 카드 수와 정확도를 기록할 수 있다.",
+     "total": 75.0
+    },
+    "I0778": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "그림 없이 조각 이름을 말로 붙여 같은 이름으로 묶지 못하는 이유를 언어로 드러내며 준비물이 거의 없다.",
+     "total": 76.0
+    },
+    "I0366": {
+     "contribution": 5,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "2등분과 3등분 띠를 겹쳐 접힌 선이 맞지 않는 것을 몸으로 확인하게 하며 종이만으로 25명이 함께할 수 있다.",
+     "total": 81.0
+    },
+    "I0810": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "가상 답안 판별은 칠판과 종이만으로 가능하고, 근거 한 문장 쓰기로 단위 이해를 관찰할 수 있다.",
+     "total": 76.0
+    },
+    "I0805": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "종이 접기와 겹쳐 보기는 준비물이 적으나 짝 대화 없이는 이해 확인이 약하다.",
+     "total": 69.0
+    },
+    "I0780": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "틀린 식을 짝과 고치는 활동은 준비가 거의 없고 설명 포함 비율을 셀 수 있다.",
+     "total": 76.0
+    },
+    "I0674": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "띠 길이를 직접 맞춰 보는 방식이 단위 원리와 직결되며 세기 대 맞지 않음 구분이 가능하다.",
+     "total": 78.0
+    },
+    "I0909": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "선수지식이 부족하면 학생이 그림을 그리지 못해 40분 안에 막힐 위험이 있다.",
+     "total": 66.0
+    },
+    "I0903": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "틀린 풀이 줄 찾기는 분모 변경 지점을 짚게 하며 새 쌍 전이를 바로 확인할 수 있다.",
+     "total": 80.0
+    },
+    "I0004": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "사과와 배 비유는 준비물이 없지만 비유가 수학적 단위와 다르게 받아들여질 수 있다.",
+     "total": 72.0
+    },
+    "I0017": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "빈칸 완성은 쉽고 빠르나 찍기로 맞힐 수 있어 이해를 가리기 어렵다.",
+     "total": 68.0
+    },
+    "I0387": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "각자 종이 접기로 전체를 채우는 조각 수를 세게 해 단위 차이를 개수로 드러내며 25명 모두 참여한다.",
+     "total": 74.0
+    },
+    "I0918": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "자기 점검 질문은 준비 없이 가능하나 학생이 그림을 근거로 고쳤는지 관찰 기준을 더 정해야 한다.",
+     "total": 72.0
+    },
+    "I0779": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "가린 칠판 추측은 흥미가 크지만 40분 학급에서 추측 범위와 확인 절차가 불분명하다.",
+     "total": 62.0
+    },
+    "I0098": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "어림 점검으로 합이 작아지는 모순을 드러내 분모 합산 오류를 스스로 고치는지 판별할 수 있다.",
+     "total": 81.0
+    },
+    "I0449": {
+     "contribution": 2,
+     "evidence": 2,
+     "discriminate": 2,
+     "feasible": 4,
+     "added": 2,
+     "note": "같은 분모 식을 말로 바꾸는 활동은 단위 차이의 이유를 직접 다루지 못한다.",
+     "total": 46.0
+    },
+    "I0915": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 3,
+     "note": "그림 설명과 말 설명을 비교해 단위 언급 누락을 셀 수 있으나 두 번 설명하면 시간이 부족할 수 있다.",
+     "total": 70.0
+    },
+    "I0919": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "같은 방식으로 같은 단위와 다른 단위를 대비하고 새 쌍 전이를 확인할 수 있다.",
+     "total": 78.0
+    },
+    "I0559": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 2,
+     "note": "'한 덩어리로 세려면'이라는 발문은 간단하지만 학생 답이 짧아 이해 깊이를 확인하기 어렵다.",
+     "total": 64.0
+    },
+    "I0879": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "틀린 식이 말이 되는지 묻는 도입은 칠판만으로 가능하고 설명 비율로 판별할 수 있다.",
+     "total": 81.0
+    },
+    "I0685": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "조각을 겹쳐 크기를 비교하게 하여 같은 단위 규칙을 말로 찾게 한다.",
+     "total": 78.0
+    },
+    "I0314": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "예측과 실제 조각 세기의 충돌이 단위 이유를 강하게 끌어내나 예측 수집과 접기 시간이 40분에 빠듯하다.",
+     "total": 83.0
+    },
+    "I0341": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "모둠별 띠를 이어 붙이는 방식이 필요를 느끼게 하나 모둠 안에서 개인 이해를 확인하기 어렵다.",
+     "total": 71.0
+    },
+    "I0859": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "같은 단위와 다른 단위를 대비하는 두 문제로 이유 문장을 판별할 수 있다.",
+     "total": 74.0
+    },
+    "I0581": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "같은 위치의 분수 구별은 주로 동치분수를 다루어 단위 맞춤 이유와 거리가 있다.",
+     "total": 57.0
+    },
+    "I0389": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "이어 붙인 띠의 끝점에 이름을 붙이려는 시도가 단위 불일치를 직접 드러낸다.",
+     "total": 80.0
+    },
+    "I0827": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "같은 분모와 다른 분모를 나란히 대비해 분모 확인을 조건으로 말하게 하며 칠판만 필요하다.",
+     "total": 79.0
+    },
+    "I0834": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "짝이 띠를 같은 길이 단위로 맞춰 이어 붙이는 과정에서 칸 크기를 먼저 맞춰야 한다는 말을 확인할 수 있다.",
+     "total": 78.0
+    },
+    "I0558": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "같다고 말할 조건을 묻는 발문으로 준비물 없이 실행 가능하고 새 쌍 적용을 확인할 수 있으나 선수지식 확인은 안 됨",
+     "total": 76.0
+    },
+    "I0264": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "첫 확인 순서를 적게 해 단위 확인을 절차로 점검하지만 이유 이해까지는 직접 드러나지 않음",
+     "total": 68.0
+    },
+    "I0634": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "접은 종이로 크기 차이를 몸으로 비교하고 말로 설명하게 해 목표와 잘 맞으나 종이 준비와 정리 시간이 필요함",
+     "total": 74.0
+    },
+    "I0463": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 3,
+     "note": "쓰기 카드로 전원의 이유를 모아 셀 수 있어 판별은 명확하나 깨달음을 만드는 활동 자체는 아님",
+     "total": 74.0
+    },
+    "I0048": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "포개기로 같은 이름의 근거를 손으로 확인하지만 단위 맞춤의 필요보다 이름 붙이기에 초점이 있음",
+     "total": 63.0
+    },
+    "I0380": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 4,
+     "note": "틀린 계산을 반박하며 단위 차이를 말하게 하는 방식이라 설명 유도가 강하나 교사 답 따라 말하기 구분이 필요함",
+     "total": 74.0
+    },
+    "I0829": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "같은 컵을 서로 다른 칸으로 나누는 그림이 단위 필요를 보여 주고 새 쌍 전이를 확인할 수 있으나 칠판 그리기 시간이 듦",
+     "total": 78.0
+    },
+    "I0681": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "분모를 가려 추측하게 하는 방식은 새롭지만 분모 역할을 말하는지 확인하는 기준이 아직 약함",
+     "total": 65.0
+    },
+    "I0003": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "같은 분모와 다른 분모를 나란히 두는 단순 구조로 실행이 쉽고 새 쌍 확인도 가능하나 기존 대비 수업과 비슷함",
+     "total": 74.0
+    },
+    "I0022": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 2,
+     "feasible": 4,
+     "added": 3,
+     "note": "실제 오답을 조각 크기로 설명하게 하는 근거는 좋지만 전후 비교 기준이 교사 메모뿐이라 판별력이 약함",
+     "total": 64.0
+    },
+    "I0473": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 2,
+     "note": "마지막 새 쌍 점검으로 이해를 판별하기 좋으나 발견을 만드는 활동이 아니라 평가에 가까움",
+     "total": 66.0
+    },
+    "I0882": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "접은 종이로 조각이 다르다는 것을 체험하고 합칠 수 없음을 드러내나 K053과 중첩되어 차별점이 약함",
+     "total": 74.0
+    },
+    "I0129": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "예측과 실제 종이 결과의 차이를 설명하게 해 오개념을 직접 건드리나 종이 준비와 예측 설명 시간이 부담임",
+     "total": 72.0
+    },
+    "I0783": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 2,
+     "feasible": 5,
+     "added": 3,
+     "note": "판정을 미루는 질문 교대는 발언을 늘리지만 깨달음의 내용을 판별하는 기준이 불분명함",
+     "total": 62.0
+    },
+    "I0126": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 3,
+     "note": "학생이 직접 조각을 만들어 새 쌍에 적용하게 하여 전이를 보나 자르기 시간과 준비물이 늘어남",
+     "total": 70.0
+    },
+    "I0908": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 3,
+     "note": "같은 단위와 다른 단위 덧셈을 대비해 1/3+1/4에서 크기 차이를 말하는지 직접 판별할 수 있고 칠판과 연필만으로 실행됨",
+     "total": 91.0
+    },
+    "I0928": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "수직선 눈금 단위가 다르면 위치를 찍을 수 없다는 필요를 드러내나 칠판 그리기와 학생 설명 연결이 필요함",
+     "total": 65.0
+    },
+    "I0592": {
+     "contribution": 3,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 2,
+     "note": "같음과 다름을 가르는 질문 찾기는 간단하나 질문 판정이 단위 이유로 이어지는 근거가 약함",
+     "total": 59.0
+    },
+    "I0261": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 3,
+     "note": "설명 문장을 새 분수 쌍에 옮겨 쓰게 해 본 문제와 새 문제를 구별하며 종이만으로 실행 가능함",
+     "total": 80.0
+    },
+    "I0808": {
+     "contribution": 3,
+     "evidence": 2,
+     "discriminate": 2,
+     "feasible": 4,
+     "added": 4,
+     "note": "말로 전달된 반 조각이 그림과 어긋나는 장면은 흥미롭지만 모든 학생의 이해를 확인하기 어려움",
+     "total": 56.0
+    },
+    "I0910": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "같은 전체를 다른 칸 수로 나눈 대비 그림이 기존 그림과 충돌해 단위 통일 이유를 찾게 하고 칸 세기로 확인 가능함",
+     "total": 80.0
+    },
+    "I0001": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "예상 답 두 개 중 고르고 근거를 말하게 하여 크기 차이 언급을 직접 세며 칠판만으로 실행됨",
+     "total": 81.0
+    },
+    "I0195": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "칸을 색으로 나눠 칠하며 같은 칸만 세는 규칙을 발견하게 하나 색연필 준비와 색깔 이름 설명에 머물 위험이 있음",
+     "total": 69.0
+    },
+    "I0929": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 2,
+     "note": "마지막 5분 새 쌍 두 개에 대한 글쓰기로 이유를 판별하기 쉬우나 활동 중 깨달음을 만드는 장치는 아님",
+     "total": 72.0
+    },
+    "I0688": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "계산 없이 어림하게 하여 조각 크기 차이가 합의 판단을 바꾼다는 점을 드러내지만 어림 기준 확인이 필요함",
+     "total": 65.0
+    },
+    "I0905": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "같은 전체를 2등분과 3등분으로 나누는 활동이라 단위 차이가 그림에 직접 드러나고, '같은 크기로 다시 나눈다'는 말의 출현을 관찰할 수 있다.",
+     "total": 80.0
+    },
+    "I0885": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "양 비교로 조각 크기 차이를 드러내는 발상은 타당하나, 숫자 비교와 그림 비교를 구분하는 기준이 다소 거칠다.",
+     "total": 63.0
+    },
+    "I0692": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "같은 분모와 다른 분모 문제를 나란히 두는 질문은 준비가 거의 없고 실행이 쉽지만, 말로만 답하는 학생의 이해는 확인하기 어렵다.",
+     "total": 72.0
+    },
+    "I0904": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 4,
+     "note": "교과서 그림을 가리고 학생이 직접 분할하게 하며 새 쌍 1/5과 1/2로 전이를 확인하는 설계라 목표와 판별 방법이 가장 잘 맞는다.",
+     "total": 90.0
+    },
+    "I0097": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "종이 접기로 3등분과 4등분 띠를 맞대 보는 활동은 조각 크기 차이를 눈으로 확인하게 하나, 접기와 정리 시간이 40분에서 부담이 된다.",
+     "total": 77.0
+    },
+    "I0582": {
+     "contribution": 3,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "공통 등분 수를 찾게 하는 발문은 깊지만 3학년 수준에서 공통 배수 개념을 요구해 학생 대부분에게 과하다.",
+     "total": 55.0
+    },
+    "I0806": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "2/5가 무엇의 몇 개인지 판정하게 하는 오답 분석은 단위 개념을 끌어내지만, 3학년 학생이 단위 의미를 말로 잡을 수 있는지 사전 확인이 필요하다.",
+     "total": 71.0
+    },
+    "I0804": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "계산 전에 크기 기준이 같은지 묻게 하는 질문은 준비물이 없고, 새 분수 쌍에서 먼저 말하는 비율로 바로 판별할 수 있다.",
+     "total": 81.0
+    },
+    "I0922": {
+     "contribution": 3,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "같은 값이 다른 그림으로 나타난다는 발견은 단위 맞춤보다 동치분수 이해에 가까워 목표와의 연결이 약하다.",
+     "total": 58.0
+    },
+    "I0343": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "12칸 격자에 1/3과 1/4을 칠하게 하면 공통 단위가 학생 손에서 드러나며, 준비물은 격자 종이 한 장이면 충분하다.",
+     "total": 86.0
+    },
+    "I0659": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "분모 합과 분자 합 두 오답 중 조각 크기가 바뀐 쪽을 고르게 하는 활동은 준비가 간단하고, 조각 크기 언급 여부로 판별한다.",
+     "total": 72.0
+    },
+    "I0315": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "사과와 배 같은 일상 단위 유추를 분모 이름 쓰기로 옮기는 방식은 준비물이 적고, 오류 감소를 전후 비교로 확인하기 좋다.",
+     "total": 83.0
+    },
+    "I0339": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "전체 칸 수를 말해야 전달이 성공하는 구조는 단위의 필요를 잘 보여주나, 짝 활동 조율과 소근육 부담으로 실행 시간이 길어질 수 있다.",
+     "total": 72.0
+    },
+    "I0374": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "뒷면에 두 나눔을 겹쳐 경계선을 세게 하는 방식은 단위 차이를 시각화하지만 설명을 생략하는 학생을 걸러내기 어렵다.",
+     "total": 69.0
+    },
+    "I0642": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "틀린 설명을 반례로 주고 왜 틀렸는지 말하게 하는 방식은 준비가 없고, 단위 차이를 이유로 드는지 바로 판별된다.",
+     "total": 76.0
+    },
+    "I0464": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "종이 띠를 접어 같은 크기 조각만 세게 하는 활동은 원리를 드러내지만 K080과 발상이 겹쳐 차별성이 약하다.",
+     "total": 69.0
+    },
+    "I0095": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "틀린 답을 한 친구의 생각을 복원하게 하는 방식은 설명을 요구하나, 복원 정확도를 객관적으로 세기 어렵다.",
+     "total": 63.0
+    },
+    "I0342": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "접힌 조각만 보고 합을 추측하게 하는 게임은 흥미가 있고 분모가 조각 크기를 정한다는 점을 드러내나, 모둠마다 종이 준비가 필요하다.",
+     "total": 72.0
+    },
+    "I0911": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "두 번 나눈 조각을 한 장에 겹쳐 경계가 맞지 않는 이유를 말하게 하는 활동은 단위 차이를 손으로 확인하게 하나, 시간 관리가 필요하다.",
+     "total": 77.0
+    },
+    "I0656": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "조각 이름을 크기별로 묶는 활동은 같은 크기끼리만 더한다는 규칙을 드러내지만, 칠판 정리에 시간이 걸린다.",
+     "total": 69.0
+    },
+    "I0746": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "계산 전에 단위를 말하는 고정 루틴은 실행이 매우 쉽고 비율로 판별할 수 있으나, 이유를 깨닫게 하기보다 절차를 익히게 할 위험이 있다.",
+     "total": 70.0
+    },
+    "I0693": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "분모를 가리고 그림 크기만으로 합을 그리게 한 뒤 분모를 보여 주는 설계는 필요를 스스로 느끼게 하고, 그림 변화를 세어 판별할 수 있다.",
+     "total": 80.0
+    },
+    "I0683": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "절차 설명 전에 이유를 먼저 묻는 순서는 준비가 없고, 계산 방법 이전에 조각 크기를 말하는 학생 수로 확인할 수 있다.",
+     "total": 76.0
+    },
+    "I0049": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "더할 수 있음과 없음 카드를 드는 방식은 빠르고 전원 참여가 쉬우나, 이유를 말하지 않아 설명 목표에는 약하다.",
+     "total": 70.0
+    },
+    "I0891": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "같은 단위의 성공 설명을 다른 단위에 옮기게 하면 조각 크기 조건을 스스로 찾게 되고, 두 번째 설명 내용으로 판별할 수 있다.",
+     "total": 81.0
+    }
+   }
+  },
+  "B": {
+   "codes": {
+    "K001": "I0919",
+    "K002": "I0808",
+    "K003": "I0904",
+    "K004": "I0343",
+    "K005": "I0004",
+    "K006": "I0022",
+    "K007": "I0342",
+    "K008": "I0473",
+    "K009": "I0463",
+    "K010": "I0907",
+    "K011": "I0779",
+    "K012": "I0855",
+    "K013": "I0452",
+    "K014": "I0389",
+    "K015": "I0829",
+    "K016": "I0883",
+    "K017": "I0903",
+    "K018": "I0634",
+    "K019": "I0662",
+    "K020": "I0464",
+    "K021": "I0003",
+    "K022": "I0780",
+    "K023": "I0387",
+    "K024": "I0048",
+    "K025": "I0834",
+    "K026": "I0095",
+    "K027": "I0905",
+    "K028": "I0882",
+    "K029": "I0656",
+    "K030": "I0674",
+    "K031": "I0880",
+    "K032": "I0315",
+    "K033": "I0918",
+    "K034": "I0746",
+    "K035": "I0366",
+    "K036": "I0581",
+    "K037": "I0236",
+    "K038": "I0891",
+    "K039": "I0017",
+    "K040": "I0915",
+    "K041": "I0341",
+    "K042": "I0592",
+    "K043": "I0001",
+    "K044": "I0805",
+    "K045": "I0129",
+    "K046": "I0885",
+    "K047": "I0449",
+    "K048": "I0465",
+    "K049": "I0854",
+    "K050": "I0659",
+    "K051": "I0778",
+    "K052": "I0314",
+    "K053": "I0961",
+    "K054": "I0806",
+    "K055": "I0922",
+    "K056": "I0827",
+    "K057": "I0374",
+    "K058": "I0098",
+    "K059": "I0524",
+    "K060": "I0909",
+    "K061": "I0955",
+    "K062": "I0380",
+    "K063": "I0264",
+    "K064": "I0049",
+    "K065": "I0690",
+    "K066": "I0928",
+    "K067": "I0560",
+    "K068": "I0879",
+    "K069": "I0097",
+    "K070": "I0010",
+    "K071": "I0929",
+    "K072": "I0642",
+    "K073": "I0692",
+    "K074": "I0339",
+    "K075": "I0810",
+    "K076": "I0859",
+    "K077": "I0195",
+    "K078": "I0860",
+    "K079": "I0783",
+    "K080": "I0695",
+    "K081": "I0580",
+    "K082": "I0688",
+    "K083": "I0804",
+    "K084": "I0853",
+    "K085": "I0693",
+    "K086": "I0908",
+    "K087": "I0262",
+    "K088": "I0367",
+    "K089": "I0684",
+    "K090": "I0681",
+    "K091": "I0261",
+    "K092": "I0911",
+    "K093": "I0582",
+    "K094": "I0559",
+    "K095": "I0910",
+    "K096": "I0685",
+    "K097": "I0558",
+    "K098": "I0126",
+    "K099": "I0120",
+    "K100": "I0683"
+   },
+   "scores": {
+    "I0919": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "같은 그림 방식으로 단위가 같을 때와 다를 때를 대비하고 새 쌍으로 확인할 수 있으나, 교과서 그림 가리기의 실행 부담이 있다.",
+     "total": 73.0
+    },
+    "I0808": {
+     "contribution": 3,
+     "evidence": 2,
+     "discriminate": 2,
+     "feasible": 3,
+     "added": 3,
+     "note": "말로 전달된 단위가 어긋나는 장면은 흥미롭지만 25명 모두의 이해를 확인하기 어렵고 근거가 약하다.",
+     "total": 51.0
+    },
+    "I0904": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "교과서 그림을 가리고 학생이 직접 분할을 구성하게 해 분할선이 합쳐지지 않는 이유가 드러나며, 새 쌍 확인이 명시되어 있다.",
+     "total": 80.0
+    },
+    "I0343": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "12칸 격자로 공통 단위를 찾게 하지만 격자 준비가 필요하고 교사가 칸 수를 정하면 발견이 줄어든다.",
+     "total": 66.0
+    },
+    "I0004": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 4,
+     "note": "사과와 배 비유로 종류가 다른 것끼리 더할 수 없다는 생각을 끌어내나, 종류와 단위 크기를 혼동할 위험이 있다.",
+     "total": 74.0
+    },
+    "I0022": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "실제 오류를 익명으로 다뤄 조각 크기로 설명하게 하지만 전후 비교 기준이 교사 메모뿐이다.",
+     "total": 77.0
+    },
+    "I0342": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "접은 조각으로 합을 추측하게 해 분모가 조각 크기를 정한다는 점을 드러내며 모둠 참여를 높이나 종이 접기 준비가 든다.",
+     "total": 71.0
+    },
+    "I0473": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 3,
+     "note": "새 쌍과 이유를 함께 쓰는 마무리 점검으로 전이를 직접 측정하며 수업 전후 기록과 비교가 가능하다.",
+     "total": 85.0
+    },
+    "I0463": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "쓰기 카드로 말하기가 어려운 학생의 이유까지 확인할 수 있으나 활동 자체의 개념 형성 효과는 가설이다.",
+     "total": 76.0
+    },
+    "I0907": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "두 분할을 겹쳐 경계를 새로 긋는 과정에서 공통 분모가 필요하다는 이유를 그림으로 찾게 한다.",
+     "total": 82.0
+    },
+    "I0779": {
+     "contribution": 3,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "가린 칸으로 추측하는 흥미로운 구조지만 3학년에게 추론이 어렵고 근거 자료가 부족하다.",
+     "total": 57.0
+    },
+    "I0855": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "틀린 풀이의 이유를 한 문장으로 쓰게 해 조각 크기 설명이 나오는지 분류할 수 있어 판별이 명확하다.",
+     "total": 81.0
+    },
+    "I0452": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 2,
+     "note": "더할 수 있는지 판정하게 해 계산보다 단위 조건에 주목하게 하나 기존 분모 비교 질문과 겹친다.",
+     "total": 70.0
+    },
+    "I0389": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "두 나눔을 이어 붙인 띠의 끝점에 분수를 붙일 수 없다는 점을 드러내나 학생이 띠를 다시 나누는지는 관찰이 필요하다.",
+     "total": 65.0
+    },
+    "I0829": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "같은 1컵을 분모별로 나누게 하여 새 쌍에서 먼저 같은 컵으로 나누는지 확인할 수 있고 준비가 간단하다.",
+     "total": 81.0
+    },
+    "I0883": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "틀린 식 카드를 짝과 골라 이유를 쓰게 해 패턴을 묶게 하지만 카드 제작과 짝 토의 시간이 필요하다.",
+     "total": 69.0
+    },
+    "I0903": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "여러 줄 풀이에서 분모가 바뀌는 첫 줄을 찾게 해 조각 크기 이유를 떠올리는지 새 쌍으로 확인할 수 있다.",
+     "total": 83.0
+    },
+    "I0634": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "접은 조각 크기 차이를 몸으로 비교하게 하나 말로만 지시하면 학생이 무엇을 기준으로 설명할지 불분명하다.",
+     "total": 69.0
+    },
+    "I0662": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 2,
+     "note": "오답을 조각 개수로 풀어 말해 어색함을 드러내지만 교사가 설명하는 방식이라 학생의 생각을 끌어내기 약하다.",
+     "total": 64.0
+    },
+    "I0464": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "같은 크기 띠만 세어 합칠 수 있다는 원리를 종이로 확인하고 다른 크기 띠와 대비하며 준비가 적다.",
+     "total": 73.0
+    },
+    "I0003": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "같은 분모와 다른 분모 쌍을 나란히 두어 차이를 설명하게 하고 새 쌍에서 확인하나 보편적인 대비 방식이다.",
+     "total": 74.0
+    },
+    "I0780": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "교사가 쓴 오답을 짝이 고치며 이유를 말하게 해 부담을 줄이고, 짝 대화 기록으로 판별한다.",
+     "total": 77.0
+    },
+    "I0387": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "학생 각자 종이를 접어 조각 개수로 비교하게 해 25명 모두 참여하며 두 조각을 한 이름으로 묶을 수 없는 이유를 말이나 그림으로 확인한다.",
+     "total": 80.0
+    },
+    "I0048": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "조각을 포개어 크기가 같은지 확인하게 해 같은 이름의 근거를 손으로 보여 주며 종이와 연필만 필요하다.",
+     "total": 83.0
+    },
+    "I0834": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "같은 길이 단위의 종이띠를 이어 붙여 칸 크기를 맞춰야 한다는 말을 짝 대화로 확인하나 띠 준비가 필요하다.",
+     "total": 69.0
+    },
+    "I0095": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "오답 복원은 단위 이유를 끌어낼 수 있으나, 복원 정확도가 개념 이해를 대신하지는 않는다.",
+     "total": 57.0
+    },
+    "I0905": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "같은 전체를 2등분·3등분하는 체험으로 단위 필요를 드러내며, 칠판 수준의 준비물로 실행된다.",
+     "total": 80.0
+    },
+    "I0882": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "종이 접기로 조각 크기 차이를 직접 확인하고, 겹쳐 보기 발화로 이해 여부를 가릴 수 있다.",
+     "total": 84.0
+    },
+    "I0656": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "학생 발화로 만든 조각 목록을 크기별로 묶게 하나, 묶은 이유를 말하는 근거 확인이 필요하다.",
+     "total": 63.0
+    },
+    "I0674": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 2,
+     "note": "길이 단위를 직접 맞추는 원리는 명확하나 25명분 띠 절단과 준비 시간이 부담이다.",
+     "total": 69.0
+    },
+    "I0880": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "같은 단위 식과 다른 단위 식을 대비해 분모를 학생이 지목하는지로 바로 판별할 수 있다.",
+     "total": 83.0
+    },
+    "I0315": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 4,
+     "note": "사과와 배의 일상 경험을 분모 단위 이름으로 옮기는 유추 전이라 새 분수 쌍 판별과 잘 맞는다.",
+     "total": 79.0
+    },
+    "I0918": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "그림을 자기 점검 도구로 쓰게 하는 질문이 오답 수정을 이끌지만, 고친 이유를 확인하는 절차가 필요하다.",
+     "total": 69.0
+    },
+    "I0746": {
+     "contribution": 2,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 1,
+     "note": "단위 확인을 고정 순서로 말하게 하나 판단 이유보다 절차 습관을 기르는 데 그친다.",
+     "total": 48.0
+    },
+    "I0366": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "자기 자리에서 띠를 접어 겹쳐 보면 접힌 선 불일치로 단위 차이를 몸으로 확인하며 준비물도 종이 띠뿐이다.",
+     "total": 86.0
+    },
+    "I0581": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "같은 위치의 1/2와 2/4를 구별하게 하고 확인 절차를 발문으로 끌어내며 칠판만 있으면 된다.",
+     "total": 83.0
+    },
+    "I0236": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "종료 쪽지는 이해 수준을 빠르게 재지만 학습 활동 자체가 아니라 평가 도구에 가깝다.",
+     "total": 62.0
+    },
+    "I0891": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "같은 단위에서 성공한 설명을 다른 단위에 옮기게 하여 조각 크기 조건을 찾는지 직접 볼 수 있다.",
+     "total": 81.0
+    },
+    "I0017": {
+     "contribution": 3,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 2,
+     "note": "문장 빈칸은 이유 표현을 끌어내지만 틀에 기대는 답과 이해를 구별하기 어렵다.",
+     "total": 59.0
+    },
+    "I0915": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "그림 설명과 말 설명을 나란히 두어 단위 언급이 빠지는 경우를 드러내는 비교가 명확하다.",
+     "total": 73.0
+    },
+    "I0341": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "모둠 간 띠 이어 붙이기로 칸 크기 필요를 느끼게 하나, 여러 종류 띠 준비와 정리 부담이 크다.",
+     "total": 60.0
+    },
+    "I0592": {
+     "contribution": 2,
+     "evidence": 2,
+     "discriminate": 2,
+     "feasible": 4,
+     "added": 1,
+     "note": "같음과 다름을 가르는 질문이 모호하고 구체적 활동 절차가 부족하다.",
+     "total": 44.0
+    },
+    "I0001": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "분자끼리 더한 예상 답과 다른 답을 비교하게 하여 근거가 크기 차이로 이어지는지 바로 볼 수 있다.",
+     "total": 81.0
+    },
+    "I0805": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "3등분과 4등분 종이를 겹쳐 보며 이름이 달라 합칠 수 없다는 근거를 짝과 함께 말하게 한다.",
+     "total": 78.0
+    },
+    "I0129": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 3,
+     "note": "예측과 실제 차이를 확인하는 구조는 강하나 종이 확인 단계가 시간을 많이 쓴다.",
+     "total": 70.0
+    },
+    "I0885": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 2,
+     "note": "양 비교 그림에서 조각 크기 차이 표시 여부로 판별하지만 학생 그림의 해석 기준이 필요하다.",
+     "total": 61.0
+    },
+    "I0449": {
+     "contribution": 2,
+     "evidence": 2,
+     "discriminate": 2,
+     "feasible": 4,
+     "added": 2,
+     "note": "식을 말로 바꾸는 활동이 조각 크기 떠올림으로 이어지는지 근거가 약하다.",
+     "total": 46.0
+    },
+    "I0465": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "교사가 보인 오답을 단위 이유로 반박하는지 세어 절차 암기와 개념 이해를 구별할 수 있다.",
+     "total": 78.0
+    },
+    "I0854": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "문장 틀로 이유 표현을 끌어내고, 틀을 뗀 새 분수 쌍에서 재사용하는지 판별할 수 있다.",
+     "total": 68.0
+    },
+    "I0659": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "분모 합과 분자 합 오답 중 조각 크기가 바뀐 쪽을 고르게 하여 단위 판단을 직접 드러낸다.",
+     "total": 81.0
+    },
+    "I0778": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "칠판 말 표기만 쓰므로 준비물이 적고 조각 이름의 언어적 차이를 발화로 확인할 수 있으나, 이해 효과는 관찰되지 않은 가설이다.",
+     "total": 67.0
+    },
+    "I0314": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "분모 합산 예측과 종이 접기 결과의 충돌을 직접 겪게 해 단위의 필요를 드러내며, 종이 한 장이면 실행 가능하다.",
+     "total": 86.0
+    },
+    "I0961": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 2,
+     "note": "피자 조각 준비가 필요해 준비물 제약에 걸리며, 합이 1보다 작다는 근거는 단위 이유와 간접적으로만 연결된다.",
+     "total": 58.0
+    },
+    "I0806": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "오답 2/5가 무엇을 센 것인지 따지게 하여 단위 개념에 닿으며, 칠판과 말만으로 진행된다.",
+     "total": 72.0
+    },
+    "I0922": {
+     "contribution": 3,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 2,
+     "note": "서로 다른 그림의 같은 값을 비교하지만 단위 차이를 드러내는 장치가 약하고 교사 그림 준비가 필요하다.",
+     "total": 56.0
+    },
+    "I0827": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "같은 분모와 다른 분모 식을 나란히 대비해 조건을 말로 세우게 하며, 새 분수 쌍 설명으로 전이를 확인할 수 있다.",
+     "total": 81.0
+    },
+    "I0374": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 2,
+     "feasible": 4,
+     "added": 3,
+     "note": "두 나눔을 겹쳐 경계선을 세는 활동은 단위 차이를 보여 주지만, 설명을 생략한 그림만으로는 이해를 판별하기 어렵다.",
+     "total": 59.0
+    },
+    "I0098": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "덧셈 전 어림 점검으로 합이 줄어드는 모순을 드러내며, 답을 고친 학생 수로 바로 판별할 수 있다.",
+     "total": 78.0
+    },
+    "I0524": {
+     "contribution": 2,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 2,
+     "note": "설명의 질을 인과어 비율로 재는 방식은 측정은 가능하나 학생이 단위를 깨닫게 하는 활동이 아니다.",
+     "total": 50.0
+    },
+    "I0909": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "학생이 스스로 그림을 그리며 셀 수 없음을 만나게 하는 구조이나, 그림 시간이 길어 40분 안에 25명이 모두 끝내기 어렵다.",
+     "total": 69.0
+    },
+    "I0955": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 3,
+     "note": "조건 카드를 고르는 선택이 단위 조건을 드러내 판별하기 좋으나, 그림 카드 제작 준비가 필요하다.",
+     "total": 70.0
+    },
+    "I0380": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 2,
+     "note": "틀린 식을 반박하게 하여 단위 근거를 요구하지만, 교사가 준 답을 따라 말하는 학생과 구별하기 어렵다.",
+     "total": 70.0
+    },
+    "I0264": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "첫 확인 항목을 적게 하여 분모 비교가 절차의 첫 단계로 나타나는지 학생별로 셀 수 있다.",
+     "total": 70.0
+    },
+    "I0049": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 2,
+     "note": "가능과 불가능 카드 선택은 판단을 빠르게 보지만 이유를 말하게 하지 않아 개념 이해를 확인하기 어렵다.",
+     "total": 58.0
+    },
+    "I0690": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "종이띠 나누기는 분모가 칸 수라는 뜻을 보여 주나, 학생별 띠 준비와 비교 시간이 필요하다.",
+     "total": 66.0
+    },
+    "I0928": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "수직선에서 눈금 단위를 맞춰야 위치를 찍을 수 있다는 필요를 느끼게 하며, 칠판으로 실행 가능하다.",
+     "total": 69.0
+    },
+    "I0560": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "같은 이름이 되려면 어떤 조건이 필요한지 묻는 발문으로 단위 조건을 말하게 하며, 새 쌍 적용으로 확인할 수 있다.",
+     "total": 72.0
+    },
+    "I0879": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "틀린 식의 타당성을 손 들기와 이유 설명으로 나눠 세므로 판별이 쉽고 준비물이 거의 없다.",
+     "total": 76.0
+    },
+    "I0097": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "종이 띠를 접어 맞대 보며 같은 크기 조각만 셀 수 있음을 직접 확인하고, '같은 크기'라는 말로 판별할 수 있다.",
+     "total": 86.0
+    },
+    "I0010": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 2,
+     "note": "절차를 지우고 목적을 묻는 도입 변경으로 준비 비용이 없으나, 학생이 목적을 말하는지 판정 기준이 단순하지 않다.",
+     "total": 70.0
+    },
+    "I0929": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 3,
+     "note": "새 분수 쌍에서 이유를 글로 쓰게 하여 전이를 직접 재므로 수업 전후 비교가 명확하나, 마지막 5분은 시간이 빠듯하다.",
+     "total": 82.0
+    },
+    "I0642": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "틀린 설명의 반례를 고치는 과정에서 단위 차이를 이유로 드는지 확인할 수 있으며 말만으로 실행된다.",
+     "total": 72.0
+    },
+    "I0692": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "같은 분모와 다른 분모 문제의 차이를 조각 크기로 말하게 하며, 교사가 이유를 먼저 말하지 않아도 되어 실행이 쉽다.",
+     "total": 72.0
+    },
+    "I0339": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "전체 칸 수가 설명에 필요해지는 전달 과제로 단위의 필요를 드러내나, 칸 종이와 짝 준비가 필요하다.",
+     "total": 72.0
+    },
+    "I0810": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "가상 답안의 단위 일치를 판정하고 근거를 한 문장으로 쓰게 하여 설명을 직접 확인하며 준비물이 거의 없다.",
+     "total": 76.0
+    },
+    "I0859": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "같은 단위와 다른 단위 문제를 대비해 이유가 단위 조건에 닿는지 나누어 볼 수 있어 판별이 명확하다.",
+     "total": 76.0
+    },
+    "I0195": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "색연필 칠하기로 규칙을 발견하게 하지만 색연필 준비와 칠하기 시간이 필요하고 학생 25명 확인에 시간이 든다.",
+     "total": 68.0
+    },
+    "I0860": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "답의 단위를 말하게 해 단위가 답에 남는다는 이해를 확인하지만 계산 이후에 적용되어 이유 발견이 늦다.",
+     "total": 67.0
+    },
+    "I0783": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "교사 질문 교대로 근거 발언을 끌어내지만 40분 안에 25명 모두 발언할 시간이 부족할 수 있다.",
+     "total": 60.0
+    },
+    "I0695": {
+     "contribution": 3,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 2,
+     "note": "빈칸 카드로 말하지 않는 학생도 참여시키나 빈칸 문장이 정답을 유도해 스스로 깨달음의 근거가 약하다.",
+     "total": 56.0
+    },
+    "I0580": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 3,
+     "note": "수업 후 새 분수 쌍 전이를 확인하는 측정 장치로 성공 기준과 직접 맞으며 준비물도 거의 없다.",
+     "total": 85.0
+    },
+    "I0688": {
+     "contribution": 3,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "어림으로 단위 필요를 이끄는 발상은 좋으나 크기 차이를 그림 없이 말하게 하는 근거가 부족하다.",
+     "total": 60.0
+    },
+    "I0804": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "계산 전에 비교 기준을 먼저 묻게 해 새 쌍에서의 발화 비율로 판별할 수 있고 준비물이 필요 없다.",
+     "total": 73.0
+    },
+    "I0853": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "25명이 오답 이유를 함께 분류해 단위 범주가 스스로 나오는지 보는 집단 활동으로 참여와 판별을 함께 노린다.",
+     "total": 65.0
+    },
+    "I0693": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "분모를 가리고 그림을 그리게 해 조각 크기 맞춤의 필요를 드러내며 그림 전후 변화로 판별할 수 있다.",
+     "total": 75.0
+    },
+    "I0908": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "같은 단위와 다른 단위 그림 설명을 대비해 차이를 학생 말로 드러내고 종이와 칠판만으로 실행된다.",
+     "total": 79.0
+    },
+    "I0262": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 4,
+     "note": "정답 계산을 빼고 이유 문장만 쓰게 해 계산 능숙함과 단위 이해를 분리해 보므로 목표에 가장 직접적이다.",
+     "total": 93.0
+    },
+    "I0367": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "종이를 두 방향으로 접어 겹치면 칸이 어긋나는 것을 손으로 확인하나 칸 크기 판단이 학생마다 다를 수 있다.",
+     "total": 71.0
+    },
+    "I0684": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "틀린 답을 보여 이상함의 이유를 말하게 하고 다음 새 문제에서 반복 여부로 판별하며 준비물이 거의 없다.",
+     "total": 76.0
+    },
+    "I0681": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 4,
+     "note": "분모를 가려 추측하게 하는 방식으로 단위의 역할을 떠올리게 하지만 가림 전후 발화 차이의 관찰 기준이 다소 거칠다.",
+     "total": 74.0
+    },
+    "I0261": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 2,
+     "note": "설명 문장을 새 분수 쌍에 적용하는 네 번째 빈칸으로 전이를 직접 측정하며 종이만 있으면 된다.",
+     "total": 83.0
+    },
+    "I0911": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "나눈 조각을 한 장에 겹쳐 경계가 어긋나는 것을 확인하지만 25명이 각자 종이를 나누는 시간이 필요하다.",
+     "total": 66.0
+    },
+    "I0582": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "공통 등분 수를 찾는 방법을 말하게 해 단위 맞춤의 근거를 드러내지만 공통 배수 개념이 선수지식에 달려 있다.",
+     "total": 67.0
+    },
+    "I0559": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 2,
+     "note": "한 덩어리로 세려면 무엇이 같아야 하냐는 발문으로 조건을 끌어내지만 학생 답이 절차 쪽으로 빠질 수 있다.",
+     "total": 64.0
+    },
+    "I0910": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "교사가 대비 그림을 미리 준비해야 하고 칸 수 차이를 학생이 스스로 말하는지 판단이 주관적이다.",
+     "total": 66.0
+    },
+    "I0685": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 3,
+     "note": "학생 각자가 종이를 접어 크기를 겹쳐 비교하게 해 이유를 말로 찾게 하나 25명 모두 접는 시간이 빠듯하다.",
+     "total": 70.0
+    },
+    "I0558": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "왜 대신 같다고 말할 조건을 묻는 발문으로 단위 조건을 떠올리게 하며 새 쌍 적용으로 판별할 수 있다.",
+     "total": 76.0
+    },
+    "I0126": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 3,
+     "note": "마지막에 학생이 새 쌍을 잘라 맞춰 보게 해 전이를 보지만 가위와 시간이 필요해 40분 안에 여유가 적다.",
+     "total": 70.0
+    },
+    "I0120": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "같은 합을 다른 분모로 표현하게 해 분모가 세는 단위임을 드러내나 덧셈 단위 맞춤과의 거리가 있다.",
+     "total": 63.0
+    },
+    "I0683": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 2,
+     "note": "계산 전에 이유를 먼저 묻는 발문으로 좋으나 25명 각각의 발화를 확인하기 어려워 교사 시간이 많이 든다.",
+     "total": 58.0
+    }
+   }
+  }
+ },
+ "avg": {
+  "I0387": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 3.5,
+   "total": 77.0
+  },
+  "I0261": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 5.0,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 81.5
+  },
+  "I0262": {
+   "contribution": 4.5,
+   "evidence": 3.5,
+   "discriminate": 5.0,
+   "feasible": 4.5,
+   "added": 4.0,
+   "total": 86.0
+  },
+  "I0684": {
+   "contribution": 4.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 82.5
+  },
+  "I0908": {
+   "contribution": 4.5,
+   "evidence": 4.0,
+   "discriminate": 4.5,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 85.0
+  },
+  "I0929": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 5.0,
+   "feasible": 4.5,
+   "added": 2.5,
+   "total": 77.0
+  },
+  "I0314": {
+   "contribution": 5.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 3.5,
+   "added": 4.0,
+   "total": 84.5
+  },
+  "I0827": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 80.0
+  },
+  "I0829": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.0,
+   "total": 79.5
+  },
+  "I0859": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 75.0
+  },
+  "I0681": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.5,
+   "added": 4.0,
+   "total": 69.5
+  },
+  "I0810": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 76.0
+  },
+  "I0922": {
+   "contribution": 3.0,
+   "evidence": 2.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 2.5,
+   "total": 57.0
+  },
+  "I0022": {
+   "contribution": 3.5,
+   "evidence": 4.0,
+   "discriminate": 2.5,
+   "feasible": 4.5,
+   "added": 3.0,
+   "total": 70.5
+  },
+  "I0098": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 79.5
+  },
+  "I0581": {
+   "contribution": 3.0,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 4.5,
+   "added": 3.5,
+   "total": 70.0
+  },
+  "I0919": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 75.5
+  },
+  "I0001": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 81.0
+  },
+  "I0315": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 81.0
+  },
+  "I0558": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 76.0
+  },
+  "I0560": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 77.5
+  },
+  "I0642": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 74.0
+  },
+  "I0692": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 72.0
+  },
+  "I0780": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 76.5
+  },
+  "I0804": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.0,
+   "total": 77.0
+  },
+  "I0855": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 81.0
+  },
+  "I0879": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 78.5
+  },
+  "I0891": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 81.0
+  },
+  "I0904": {
+   "contribution": 4.5,
+   "evidence": 4.0,
+   "discriminate": 4.5,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 85.0
+  },
+  "I0905": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 80.0
+  },
+  "I0911": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 3.0,
+   "added": 3.5,
+   "total": 71.5
+  },
+  "I0903": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 4.0,
+   "total": 81.5
+  },
+  "I0559": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 2.0,
+   "total": 64.0
+  },
+  "I0880": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 80.0
+  },
+  "I0126": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 3.0,
+   "added": 3.0,
+   "total": 70.0
+  },
+  "I0195": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 3.5,
+   "added": 3.5,
+   "total": 68.5
+  },
+  "I0342": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 3.5,
+   "added": 4.0,
+   "total": 71.5
+  },
+  "I0343": {
+   "contribution": 4.5,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 3.5,
+   "added": 3.5,
+   "total": 76.0
+  },
+  "I0366": {
+   "contribution": 5.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 83.5
+  },
+  "I0374": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 2.5,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 64.0
+  },
+  "I0380": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 72.0
+  },
+  "I0389": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 72.5
+  },
+  "I0582": {
+   "contribution": 3.0,
+   "evidence": 2.5,
+   "discriminate": 3.5,
+   "feasible": 3.5,
+   "added": 3.0,
+   "total": 61.0
+  },
+  "I0674": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 3.5,
+   "feasible": 3.5,
+   "added": 2.5,
+   "total": 73.5
+  },
+  "I0685": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 3.5,
+   "added": 3.0,
+   "total": 74.0
+  },
+  "I0690": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 3.0,
+   "added": 3.0,
+   "total": 63.0
+  },
+  "I0693": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 77.5
+  },
+  "I0805": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 73.5
+  },
+  "I0806": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.5,
+   "added": 3.5,
+   "total": 71.5
+  },
+  "I0834": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 73.5
+  },
+  "I0882": {
+   "contribution": 4.5,
+   "evidence": 4.0,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 79.0
+  },
+  "I0907": {
+   "contribution": 4.5,
+   "evidence": 4.0,
+   "discriminate": 3.5,
+   "feasible": 3.5,
+   "added": 4.0,
+   "total": 79.5
+  },
+  "I0909": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 3.5,
+   "added": 3.0,
+   "total": 67.5
+  },
+  "I0918": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.5,
+   "added": 3.0,
+   "total": 70.5
+  },
+  "I0955": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 3.0,
+   "added": 3.5,
+   "total": 71.0
+  },
+  "I0910": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 3.5,
+   "added": 3.5,
+   "total": 73.0
+  },
+  "I0003": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 2.0,
+   "total": 74.0
+  },
+  "I0049": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 2.5,
+   "total": 64.0
+  },
+  "I0580": {
+   "contribution": 4.5,
+   "evidence": 4.0,
+   "discriminate": 5.0,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 87.0
+  },
+  "I0928": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.5,
+   "total": 67.0
+  },
+  "I0339": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 3.0,
+   "added": 4.0,
+   "total": 72.0
+  },
+  "I0341": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 3.5,
+   "added": 3.5,
+   "total": 65.5
+  },
+  "I0004": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 73.0
+  },
+  "I0010": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 73.0
+  },
+  "I0048": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 4.5,
+   "added": 3.5,
+   "total": 73.0
+  },
+  "I0095": {
+   "contribution": 2.5,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 60.0
+  },
+  "I0120": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 63.0
+  },
+  "I0367": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 73.0
+  },
+  "I0449": {
+   "contribution": 2.0,
+   "evidence": 2.0,
+   "discriminate": 2.0,
+   "feasible": 4.0,
+   "added": 2.0,
+   "total": 46.0
+  },
+  "I0452": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 73.0
+  },
+  "I0465": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.0,
+   "total": 79.5
+  },
+  "I0656": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 66.0
+  },
+  "I0659": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 76.5
+  },
+  "I0662": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 68.0
+  },
+  "I0688": {
+   "contribution": 3.0,
+   "evidence": 2.5,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 62.5
+  },
+  "I0778": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.0,
+   "total": 71.5
+  },
+  "I0783": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 2.5,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 61.0
+  },
+  "I0860": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 65.0
+  },
+  "I0885": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 2.5,
+   "total": 62.0
+  },
+  "I0915": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 3.5,
+   "added": 3.0,
+   "total": 71.5
+  },
+  "I0854": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 4.5,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 74.0
+  },
+  "I0017": {
+   "contribution": 3.0,
+   "evidence": 2.5,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 2.0,
+   "total": 63.5
+  },
+  "I0473": {
+   "contribution": 3.0,
+   "evidence": 3.5,
+   "discriminate": 5.0,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 75.5
+  },
+  "I0236": {
+   "contribution": 2.5,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 66.0
+  },
+  "I0464": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 71.0
+  },
+  "I0097": {
+   "contribution": 4.5,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 3.5,
+   "added": 4.0,
+   "total": 81.5
+  },
+  "I0463": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 4.5,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 75.0
+  },
+  "I0524": {
+   "contribution": 2.0,
+   "evidence": 2.5,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 2.0,
+   "total": 54.5
+  },
+  "I0695": {
+   "contribution": 3.5,
+   "evidence": 2.5,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 65.5
+  },
+  "I0592": {
+   "contribution": 2.5,
+   "evidence": 2.0,
+   "discriminate": 2.5,
+   "feasible": 4.5,
+   "added": 1.5,
+   "total": 51.5
+  },
+  "I0961": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 3.5,
+   "added": 2.5,
+   "total": 60.5
+  },
+  "I0129": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 3.0,
+   "added": 3.5,
+   "total": 71.0
+  },
+  "I0746": {
+   "contribution": 2.5,
+   "evidence": 2.5,
+   "discriminate": 3.5,
+   "feasible": 4.5,
+   "added": 2.0,
+   "total": 59.0
+  },
+  "I0808": {
+   "contribution": 3.0,
+   "evidence": 2.0,
+   "discriminate": 2.0,
+   "feasible": 3.5,
+   "added": 3.5,
+   "total": 53.5
+  },
+  "I0853": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.5,
+   "total": 64.0
+  },
+  "I0683": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 2.5,
+   "total": 67.0
+  },
+  "I0883": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 3.5,
+   "added": 3.0,
+   "total": 67.5
+  },
+  "I0264": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 69.0
+  },
+  "I0779": {
+   "contribution": 3.0,
+   "evidence": 2.5,
+   "discriminate": 3.0,
+   "feasible": 3.0,
+   "added": 4.0,
+   "total": 59.5
+  },
+  "I0634": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 71.5
+  }
+ },
+ "finals": [
+  "I0580",
+  "I0262",
+  "I0908",
+  "I0904",
+  "I0314",
+  "I0366",
+  "I0684",
+  "I0097",
+  "I0261",
+  "I0903",
+  "I0001",
+  "I0855",
+  "I0891",
+  "I0315",
+  "I0827",
+  "I0905",
+  "I0880",
+  "I0907",
+  "I0098",
+  "I0465",
+  "I0829",
+  "I0882",
+  "I0879",
+  "I0693"
+ ]
+}

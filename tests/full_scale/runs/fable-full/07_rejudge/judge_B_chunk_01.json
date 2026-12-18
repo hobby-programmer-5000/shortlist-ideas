@@ -1,0 +1,202 @@
+{
+ "K001": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "새 분수 쌍으로 오류 지적 이유를 전원에게서 세는 평가 도구로는 강하나, 발견을 일으키는 활동 자체는 아님."
+ },
+ "K002": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 분모 차시와 분자·분모 각각 더하기 오류를 직접 겨냥하고 띠 그림만 필요함. 다만 오답을 교사가 제시하는 구조라 새로움은 보통."
+ },
+ "K003": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 2,
+  "added": 4,
+  "note": "공통 자 발견은 깊이가 있으나 통분 쪽으로 치우쳐 차시 범위를 넘고, 모둠별 등분 띠와 표 정리는 40분 안에 벅참."
+ },
+ "K004": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "규칙 전달형과 이유 유도형 분류는 판별력이 좋음. 3학년에게 답을 말하지 않는 유도 질문 쓰기는 어렵고 평가 단계에 한정됨."
+ },
+ "K005": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "규칙을 듣기 전 대조 분류로 '조각 크기가 같음'을 스스로 뽑게 함. 칠판과 공책만으로 전원 참여 가능하고 기준 이름 구분도 셀 수 있음."
+ },
+ "K006": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "개수는 같은데 양이 다른 모순을 전원이 직접 겹쳐 확인하는 핵심 충돌 경험. 쪽지 집계와 2/5 오류 반박으로 전이 확인. 찢은 조각의 정확도가 변수."
+ },
+ "K007": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "시계로 공통 단위의 필요를 끌어내는 발상은 타당함. '4분의 1시간' 표현이 3학년에게 낯설 수 있고 1/2+1/3으로의 전이는 통분 영역이라 거리가 멂."
+ },
+ "K008": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 3,
+  "added": 3,
+  "note": "학생별 2×2 지연 확인은 판별력이 높음. 발견 활동이 아니고 다음 날 시간이 필요해 한 차시 조건 밖으로 걸침."
+ },
+ "K009": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "전체 고정이라는 다른 개념을 겨냥하고 1/2+1/2=2/4가 그럴듯하게 굳을 위험이 있음. 비율과 양의 구별은 3학년에게 과함."
+ },
+ "K010": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "어림 울타리로 6/8 오답을 스스로 기각하게 하는 점은 좋음. 수직선 위 분수와 1 넘는 합, 6/8=3/4 인식은 첫 도입 수준에 부담."
+ },
+ "K011": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "모양이 아니라 크기가 기준임을 다듬는 보조 활동으로 유효함. 단위를 맞춰야 하는 이유의 핵심 충돌은 약하고 관찰이 말 듣기에 의존함."
+ },
+ "K012": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "기호 없이 조각 이름을 스스로 짓게 해 분모의 뜻을 단위로 세움. 종이만 필요함. '멈칫'은 25명 단위로 세기 어려움."
+ },
+ "K013": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "측정 단위 오류와 분수 오류를 한 틀로 묶는 유추가 선명하고 준비물이 없음. cm·mm 혼합 선수학습이 불확실하고 쓰기 중심이라 조작 경험은 없음."
+ },
+ "K014": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "'모두 1조각'의 불공평에서 합이 1이 되도록 반을 4분의 2로 고쳐 쓰는 필요가 생김. 3인 모둠과 동치 분수 요구가 차시 범위와 시간에 부담."
+ },
+ "K015": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "조각 수만으로는 전달이 실패하는 경험으로 분모의 필요를 발견함. 이면지 한 장에 전원 짝 활동. 덧셈과의 연결은 간접적."
+ },
+ "K016": {
+  "contribution": 2,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "접기 오차와 단위 차이의 혼동이라는 현실 문제를 다룸. 본 활동의 보조 장치일 뿐 목표 기여는 제한적."
+ },
+ "K017": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "'셀 수 있다/없다' 판정 중심으로 바꾸고 출구 쪽지를 세 무더기로 나눠 오류·이유·해결을 전원 집계함. 본 활동 설계는 덜 구체적."
+ },
+ "K018": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "'아직 못 더함(이유)'을 정답으로 인정해 판단과 모름을 구분함. 준비물이 없음. 함정을 미리 알려 요령화될 위험이 있고 답란 형식에 그침."
+ },
+ "K019": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "불공평 지적에서 '같은 크기로 자른 뒤 센다'를 학생이 발명해 덧셈 조건으로 삼음. 선행 이야기에 의존하고 관찰은 짝 발언 듣기 수준."
+ },
+ "K020": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "분모 숫자 비교 요령화를 겨냥한 판별 문항으로 과잉 거르기를 셀 수 있음. 다른 활동의 보완재 성격."
+ },
+ "K021": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "45분과 2/6시간(20분)의 충돌은 선명함. 2/6시간을 20분으로 바꾸는 계산은 교사가 해 줘야 하고 '넷째' 표현도 부담."
+ },
+ "K022": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "다른 분모의 불편을 먼저 겪게 해 같은 분모 덧셈을 해소로 경험시키는 순서 뒤집기. 준비물이 없음. '불편한 점' 모으기가 일부 학생 발언에 그칠 수 있음."
+ },
+ "K023": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "자기 예상 2/4와 반쪽 두 개가 한 장이라는 사실이 전원의 손에서 충돌함. 목표 오류를 직접 겨냥하고 이면지 한 장, 1/3+1/3 전이 확인까지 있음."
+ },
+ "K024": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "잘라도 양은 같다는 속임수를 뒤집어 단위 맞추기 방법으로 연결함. 두 진술을 나눠 세는 것은 좋음. 뒤집기 발견은 다수가 스스로 도달하기 어려울 수 있음."
+ },
+ "K025": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "추가로 접은 선이라는 행동 흔적으로 25명을 한눈에 판독함. 지시가 최소라 발견 여지가 큼. 1/2+1/4는 차시 범위를 넘고 띠 두 장씩 필요."
+ }
+}

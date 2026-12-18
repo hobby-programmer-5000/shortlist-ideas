@@ -1,0 +1,82 @@
+{
+ "K001": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 단위 띠끼리는 칸이 맞고 다른 단위는 어긋나 단위의 필요성을 몸으로 확인하며, 말이나 손짓 관찰로 판별 가능하나 띠 교환 방식이 개인 설명 확인과 거리가 있다."
+ },
+ "K002": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "모둠 대표가 띠를 대보는 방식은 25명 동시 참여가 가능하고 설명 비율을 기록할 수 있으나, 대표 교체의 실행 부담과 개별 이해 확인의 한계가 있다."
+ },
+ "K003": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "조작과 그림 쌍의 정답률을 비교해 전이를 확인할 수 있어 시간 절충을 잘 다루지만, 기존 풀이 반복과의 차별성이 제한적이다."
+ },
+ "K004": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "익명 오답을 학급이 그림으로 판정해 얕은 규칙 암기를 드러내고 사후 오류율로 검증할 수 있으나, 다수결 검증과 그림 작업에 시간이 많이 든다."
+ },
+ "K005": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "1/2+1/3=2/5 예측은 흔한 오개념이며 예측과 실제 칸 수를 비교해 학생이 예측을 고치는지 바로 판별할 수 있고 준비물도 적다."
+ },
+ "K006": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "교과서 오답을 학생이 직접 그림으로 검증하게 하며 분모가 다른 확인 문제로 수업 전후를 비교할 수 있어 목표와 직접 맞닿는다."
+ },
+ "K007": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 3,
+  "added": 4,
+  "note": "조각 크기 차이가 합칠 수 없는 이유를 드러내고 새 분수 쌍에서 먼저 같은 크기로 맞추는지 확인하는 판별이 명확하나, 삼등분 접기가 3학년에게 어려울 수 있다."
+ },
+ "K008": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "A4 띠로 색종이 부족을 보완하는 실용성은 있으나 접은 조각의 재접기 여부를 판별하는 기준이 약하고 기존 띠 활동과 차이가 작다."
+ },
+ "K009": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "2/5라는 답이 불가능한 이유를 그림으로 설명하게 해 단위의 필요성을 드러내며, 설명 기록으로 판별이 쉬우나 교사 제시 답의 선택 근거는 추가 확인이 필요하다."
+ },
+ "K010": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "학급 수준 편차라는 미확인 가정에 대응하는 분화 활동이지만, 목표인 단위 설명 확인은 과제 완료 시간과 설명 기록에 의존해 판별력이 중간이다."
+ }
+}

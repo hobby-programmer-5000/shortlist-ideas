@@ -1,0 +1,362 @@
+{
+ "I0332": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "결과 5/6에서 거꾸로 막대를 그리게 해 분모를 스스로 찾게 하며 판별 관찰이 구체적임",
+  "chunk": 5
+ },
+ "I0044": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "오답을 한 친구의 생각을 복원하게 하며 준비물이 없고 단위 설명 여부를 기록할 수 있음",
+  "chunk": 5
+ },
+ "I0166": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "분모를 가린 종이띠로 전체와 비교하는 추론을 유도하나 종이띠 준비가 필요함",
+  "chunk": 5
+ },
+ "I0304": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "두 문장 중 선택하는 방식은 규칙 암기로 흐를 위험이 있어 근거가 약함",
+  "chunk": 5
+ },
+ "I0524": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "검산 기록 형식 개선은 단위 이해와의 연결이 간접적임",
+  "chunk": 5
+ },
+ "I0358": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "틀린 식이 어색하다는 것을 스스로 느끼게 하고 이유 설명 비율을 셀 수 있어 목표와 직접 맞음",
+  "chunk": 5
+ },
+ "I0527": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "주사위와 12칸 종이가 필요해 준비물 제약에 부담이 있으나 흥미 요소가 있음",
+  "chunk": 5
+ },
+ "I0043": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "틀린 답 예측과 이유 기록으로 단위 인식을 점검할 수 있으나 개념 형성 경로는 간접적임",
+  "chunk": 5
+ },
+ "I0084": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "같은 분모 카드 게임으로 규칙을 스스로 발견하게 하지만 카드 제작 준비가 필요함",
+  "chunk": 5
+ },
+ "I0005": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "사과와 배 비유로 종류가 다르다는 근거를 말하게 하며 칠판만으로 실행 가능함",
+  "chunk": 5
+ },
+ "I0400": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 2,
+  "note": "단위 변환 표는 학습 3학년 수준에 비해 복잡하고 설명 확인이 약함",
+  "chunk": 5
+ },
+ "I0114": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "그림과 한 줄 쪽지로 단위 이유를 정확히 쓴 비율을 비교할 수 있어 준비물이 적음",
+  "chunk": 5
+ },
+ "I0170": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 5,
+  "note": "같은 전체를 다른 칸 수로 나눈 기록을 교환해 칸 수가 다르면 셈할 수 없음을 드러내며 색종이 준비가 필요함",
+  "chunk": 5
+ },
+ "I0462": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "짝 설명을 듣는 방식은 참여 불안을 낮출 수 있으나 근거가 제한적임",
+  "chunk": 5
+ },
+ "I0455": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "혼자와 짝 풀이를 비교하는 관찰은 명확하나 학습 활동 자체의 기여가 작음",
+  "chunk": 5
+ },
+ "I0226": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "타이머 구간마다 한 문장 말하기는 시간 압박 속에서 설명 질이 떨어질 수 있음",
+  "chunk": 5
+ },
+ "I0168": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "전체 길이가 같아도 조각 수가 다르면 조각끼리 비교하기 어렵다는 점을 길이로 확인하게 함",
+  "chunk": 5
+ },
+ "I0326": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 2,
+  "note": "소리 내어 읽기는 참여를 높이나 단위 이해를 확인하는 장치가 약함",
+  "chunk": 5
+ },
+ "I0367": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 2,
+  "note": "수업 밖 수 쌍으로 전이를 재는 검사 설계로 판별력은 높으나 수업 활동으로서 기여는 작음",
+  "chunk": 5
+ },
+ "I0153": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "결과 비공개 조건은 개념 깨달음과 직접 연결되지 않음",
+  "chunk": 5
+ },
+ "I0057": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "조각 경계와 화살표로 단위가 다름을 그림에 표시하게 해 말이 적은 학생도 드러내게 함",
+  "chunk": 5
+ },
+ "I0192": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 3,
+  "note": "하루 일과 비율은 전체 기준 개념을 떠올리게 하나 수학 수업 40분 활동으로는 간접적임",
+  "chunk": 5
+ },
+ "I0070": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "중간 정리로 규칙을 말하게 하지만 학생 스스로 발견하는 과정은 약함",
+  "chunk": 5
+ },
+ "I0441": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "분자를 가린 뒤 분모만 보고 판단하고 공개 후 바꾼 이유를 말하게 해 분모를 조각 크기로 읽는지 드러냄",
+  "chunk": 5
+ },
+ "I0055": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "조각을 이어 붙이며 크기를 맞춰야 한다는 필요를 체험하나 종이 자르기 준비가 필요함",
+  "chunk": 5
+ },
+ "I0262": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 크기에서 같은 이름, 바로 더하기로 조건을 좁혀 가며 세 번째 발문의 근거 변화를 볼 수 있음",
+  "chunk": 5
+ },
+ "I0561": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "짝 설명은 참여를 높이지만 말하지 않는 학생의 이해를 개별 확인해야 함",
+  "chunk": 5
+ },
+ "I0235": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "분자 세기 시간 제한은 단위 이유보다 절차 속도에 가까움",
+  "chunk": 5
+ },
+ "I0188": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 3,
+  "note": "케이크 비교는 전체 크기 개념을 떠올리게 하나 수업 활동으로 옮기기 어려움",
+  "chunk": 5
+ },
+ "I0158": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "교사 확인 없이 짝과 맞추는 방식은 오개념 교정 책임이 흐려질 수 있음",
+  "chunk": 5
+ },
+ "I0393": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "빠른 학생의 방식과 단위 방식을 비교하게 하여 새 쌍 적용을 확인할 수 있음",
+  "chunk": 5
+ },
+ "I0410": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "1/2+1/3 답을 색칠 그림으로 확인해 분모 덧셈 오류를 스스로 발견하게 하며 고친 이유를 기록할 수 있음",
+  "chunk": 5
+ },
+ "I0500": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "두 단계 공유는 불안을 줄이나 개념 이해를 직접 드러내지 않음",
+  "chunk": 5
+ },
+ "I0193": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 2,
+  "note": "가정 메모 수집은 수업 40분 안에서 실행하기 어렵고 인과 확인이 약함",
+  "chunk": 5
+ },
+ "I0299": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "오답 1/2+1/3=2/5의 분모에 밑줄을 긋고 이유를 말하게 하여 조각 크기 설명을 구별할 수 있음",
+  "chunk": 5
+ },
+ "I0454": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 1,
+  "note": "기록지 간소화는 교사 업무 부담을 줄이나 학생 이해 향상과 직접 관련이 없음",
+  "chunk": 5
+ },
+ "I0007": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "1/3+1/4=2/7을 조각 크기로 따져 보게 해 규칙 암기 대신 단위 불일치를 설명하게 함",
+  "chunk": 5
+ },
+ "I0308": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "릴레이 검토로 조각 크기 표현이 반복되는지 볼 수 있으나 25명 순서 진행은 시간이 많이 듦",
+  "chunk": 5
+ },
+ "I0126": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "정답 옆에 그림 한 줄을 쓰게 해 계산만 한 학생과 조각 크기 이유를 쓴 학생을 나눌 수 있음",
+  "chunk": 5
+ },
+ "I0404": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 종이와 같은 크기를 구분하게 하나 종이 접기 준비와 혼동 가능성이 있음",
+  "chunk": 5
+ }
+}

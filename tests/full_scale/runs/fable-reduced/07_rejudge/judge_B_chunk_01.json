@@ -1,0 +1,82 @@
+{
+ "K001": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "전후 생각 기록과 새 쌍 전이 확인은 판별력이 높지만, 깨달음을 일으키는 활동 자체는 별도 종이 접기 탐구에 의존한다."
+ },
+ "K002": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "익명 두 답을 띠 하나로 만들어 길이를 대 보는 구조가 3/8 오류를 직접 겨냥하고 새 쌍 확인도 있으나, 띠로 3/8을 만드는 과정이 3학년에게 시간이 걸릴 수 있다."
+ },
+ "K003": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 5,
+  "note": "틀린 답을 변호하다 조각을 바꿔야 함을 발견하는 발상이 독창적이고 까닭 분류도 명확하나, 2분은 빠듯하고 일부 학생에게 오개념이 굳을 위험이 있다."
+ },
+ "K004": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "단위 이름 붙여 세기와 '무엇 둘?'의 막힘이 단위 개념에 직결되고 준비물이 없으나, 합창 반응으로는 개인별 이해를 가리기 어렵고 새 쌍 확인이 약하다."
+ },
+ "K005": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "셀 수 없는 상황을 먼저 겪고 같은 크기 조각과 대비해 단위 필요성을 직접 드러내며 종이 두 장으로 전원 참여가 되나, 새 쌍 관찰이 구체적이지 않고 이분모 대비 허용 여부가 미확인이다."
+ },
+ "K006": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "점선을 긋는 행동으로 종이에서 바로 판별되고 취약 학생을 겨냥하지만, O/X 질문이 답을 유도하고 정리용 개인 활동이라 발견의 폭이 좁다."
+ },
+ "K007": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 5,
+  "note": "학급 전체를 조작물로 써 홀수 문제를 없애고 '똑같이 접어야 셀 수 있다'를 끌어내는 점이 새롭지만, 25명 붙이기 동선과 시간 부담이 있고 덧셈으로 이어지는 연결과 개인별 판별이 약하다."
+ },
+ "K008": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "한 문장 지시와 자기 종이 증명은 실행이 매우 쉽고 새 쌍 확인도 있으나, 색칠한 칸을 먼저 세면 3/8 갈등이 생기지 않을 수 있고 교과서 활동과 차이가 작다."
+ },
+ "K009": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "말로 준 문제와 기호로 준 문제의 오류 수를 같은 종이 앞뒤로 비교하는 판별이 뚜렷하지만, 오류를 막는 틀을 주는 쪽이라 왜 단위를 맞추는지 스스로 깨닫는 정도는 제한적이다."
+ },
+ "K010": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "접힌 금으로 그리기 부담을 줄이고 16이라 답하는 학생을 훑어볼 수 있으나, 까닭 설명이나 새 쌍 전이 확인이 없고 8칸 접기 정확도 문제가 남는다."
+ }
+}

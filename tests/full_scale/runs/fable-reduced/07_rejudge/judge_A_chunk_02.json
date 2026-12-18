@@ -1,0 +1,82 @@
+{
+ "K011": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "단위 이름을 유지해 말하게 하는 원리가 오류 원인에 직접 닿고 준비물이 공책뿐이나, 말로 풀기와 숫자로 풀기 비교는 한 차시 안에서 순서 효과를 가르기 어렵다."
+ },
+ "K012": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "셀 수 없는 막힘을 먼저 겪게 해 단위 필요성을 드러내지만, 분모가 다른 대비 사례 허용 여부가 미확인이고 도입 5~10분용이라 나머지 구성과 새 쌍 확인이 느슨하다."
+ },
+ "K013": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "익명 답 두 개를 띠로 만들어 길이를 대 보는 검증이 구체적이고 빠른 학생 역할도 있으나, 띠를 4칸·8칸으로 정확히 접는 데 시간과 오차 부담이 있다."
+ },
+ "K014": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "남의 오류를 고치는 구조로 부담이 낮고 2/6이 1/3과 같다는 그림 표시가 판별 지표로 뚜렷하나, 동치분수 인식이 필요하고 처음 보는 쌍 확인이 빠져 있다."
+ },
+ "K015": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 3,
+  "note": "단위 이름 붙여 세기는 전원 참여와 준비가 쉽지만, 합창이라 개인별 이해를 가리기 어렵고 따라 말하기에 그칠 수 있으며 새 쌍 확인이 없다."
+ },
+ "K016": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "한 문장 지시와 종이 한 장으로 교사 부담이 가장 낮고 스스로 고치는지와 새 쌍 설명을 관찰하나, 칸 세기를 먼저 하면 3/8 갈등이 생기지 않을 수 있다."
+ },
+ "K017": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "점선을 긋는지 여부로 종이에서 바로 판별되지만, 정리용 개인 활동에 가깝고 같은 분모 덧셈과 새 쌍으로 이어지는 연결이 약하다."
+ },
+ "K018": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "공정함 직관을 빌려 온 근거와 5명 5모둠 편성, 새 쌍 개인 확인이 구체적이나, 재연과 적는 법 정하기까지 40분 안에 마치기 빠듯하고 모둠 내 무임승차 위험이 있다."
+ },
+ "K019": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "전후 생각을 한 장에 남겨 25명 변화를 새 쌍과 구분해 세는 판별력이 가장 높지만, 깨달음을 만드는 본 활동은 '종이 접기 탐구'로만 적혀 있어 독립된 활동으로는 약하다."
+ },
+ "K020": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "틀린 답을 변호하게 해 조각을 바꿔야만 된다는 점을 스스로 드러내는 발상이 새롭고 포기 이유 분류가 명확하나, 2분으로는 부족할 수 있고 일부 학생에게 오개념이 굳을 위험이 있다."
+ }
+}

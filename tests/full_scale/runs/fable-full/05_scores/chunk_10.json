@@ -1,0 +1,362 @@
+{
+ "I0127": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "합이 1이 되는 검증은 타당성 확인에 유용하나 마무리용이라 발견 자체에는 간접적이며, 예시 오답 3/10의 출처가 불명확함",
+  "chunk": 10
+ },
+ "I0693": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "오답 절차를 소리 내 실행하며 '무엇을 센 거야'로 분모의 의미를 직접 겨냥하고 짝 전원 참여·무준비이나, 관찰이 순회 청취에 의존함",
+  "chunk": 10
+ },
+ "I0404": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "학급 말과 교과서 용어를 잇는 정리 기법으로, 발견을 일으키기보다 앞선 활동에 의존하는 보조 단계임",
+  "chunk": 10
+ },
+ "I0073": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "번호 뽑기 발표로 다수 도달을 압박하고 모둠 비율로 셀 수 있으나, 발견 활동이 아닌 책임 구조임",
+  "chunk": 10
+ },
+ "I0121": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 2칸인데 양이 다른 경험으로 개수만 세는 오개념을 덧셈 전에 흔듦. 종이 두 장이면 되나 발화 순서 관찰은 25명에 적용하기 거침",
+  "chunk": 10
+ },
+ "I0084": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "눈 감고 손 모양으로 새 쌍 세 개를 전원 판별하고 좌석표에 기록해 확인력이 뛰어나나, 발견보다 점검 도구이고 이유 설명은 못 봄",
+  "chunk": 10
+ },
+ "I0657": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "분모 숫자만 비교하는 요령을 표기 변형으로 걸러내며 오분류 학생을 셀 수 있음. 발견 뒤 정교화 단계에 해당함",
+  "chunk": 10
+ },
+ "I0136": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "다르게 접은 조각과 '=?'만 제시해 필요한 조건을 학생이 정의하게 하고 조건을 쓴 비율을 셈. 이면지로 가능하나 뒤쪽 학생 시야와 침묵 운영이 변수임",
+  "chunk": 10
+ },
+ "I0662": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "짝이 분류 기준을 알아맞히게 해 기준을 말로 드러내게 하나, 무엇을 분류하는지 서술이 없어 독립 활동으로는 불완전함",
+  "chunk": 10
+ },
+ "I0646": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "오답 식을 자기 말로 번역해 모순을 찾고 새 오답 식으로 전이를 확인하며 무준비임. 다만 '자기 기록법'이 사전에 형성돼 있어야 함",
+  "chunk": 10
+ },
+ "I0174": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "오답 논리를 변호한 뒤 종이 접기로 반박하게 해 오류를 스스로 짚게 함. 3학년에게 역할 설명 시간이 들고 판별은 청취에 의존함",
+  "chunk": 10
+ },
+ "I0459": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "미리 그어진 칸이 없으면 직접 같은 크기로 나눠야 한다는 이유를 끌어내나, 시계 활동이 선행돼야 하고 5분의 1+2분의 1은 3학년에 벅참",
+  "chunk": 10
+ },
+ "I0405": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "말풍선 형식으로 쓰기 부담을 낮춰 이유를 기록하게 함. 이전 차시 공책과의 비교는 과제가 달라 교란이 큼",
+  "chunk": 10
+ },
+ "I0035": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "각자 답을 쓴 뒤 그림으로만 설득하고 서명 방향으로 변화를 셈. 다만 1/2+1/3은 그림으로 답을 확정하기 어렵고 25명 이동이 소란스러울 수 있음",
+  "chunk": 10
+ },
+ "I0386": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "개수가 적어도 양이 많을 수 있음을 달래는 말로 만들게 하고, '크다'와 '같은 단위로 환산'을 구분해 셈. 준비물이 없으나 덧셈으로 잇는 단계가 따로 필요함",
+  "chunk": 10
+ },
+ "I0414": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "내일의 나에게 내는 문제와 힌트로 기억을 강화하나 발견과는 거리가 있고 확인이 다음 차시로 넘어감",
+  "chunk": 10
+ },
+ "I0458": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "시계 10분 칸으로 3분의 1+6분의 1을 같은 칸으로 바꾸는 경험을 주나, 3분의 1시간이 3학년에 어렵고 다른 분모 덧셈은 차시 범위를 넘을 우려가 있음",
+  "chunk": 10
+ },
+ "I0194": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "감독관 질문이 단위에 초점을 주나 5~6명만 경험하고 회전 운영 부담이 있으며, 경험 여부 비교는 표본이 작음",
+  "chunk": 10
+ },
+ "I0329": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "교과서 식을 가리고 그림만으로 식을 만든 뒤 대조해 분모를 더한 오류를 스스로 드러냄. 교과서만으로 가능하나 그림이 답을 암시할 수 있음",
+  "chunk": 10
+ },
+ "I0212": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "출구 쪽지에서 새 쌍 적용 그림과 규칙 문장을 절차형·이유형으로 분류해 다수 도달을 직접 측정함. 발견 자체는 본 활동에 의존함",
+  "chunk": 10
+ },
+ "I0569": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "누적 기록에 더하려면 같은 6칸이어야 함을 겪게 하고 두 번째 시도의 선택 비율을 셈. '딴 땅' 놀이 규칙이 불명확해 설명 시간이 필요함",
+  "chunk": 10
+ },
+ "I0057": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "숫자와 글씨 없이 조각 포개기로 전하게 해 읽기 느린 학생도 설명자가 됨. 후반 짝은 스스로 발견하기보다 전달받는 구조임",
+  "chunk": 10
+ },
+ "I0508": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "세는 도중 크기가 다른 조각에서 스스로 멈춰 항의하게 하는 충돌 설계이며 공책만 필요함. 비밀 규칙 전달과 손그림 크기 차이의 모호함이 변수임",
+  "chunk": 10
+ },
+ "I0210": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "출구 문제의 모양을 바꿔 전이를 확인함. 원 6등분 손그림의 어려움이 이해 부족과 섞일 수 있음",
+  "chunk": 10
+ },
+ "I0400": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "학생이 출제하고 학급 규칙 문장으로 판정하게 해 규칙 사용을 확인하는 적용 단계이며, 순회 청취에 의존함",
+  "chunk": 10
+ },
+ "I0457": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "시계 눈금이 해 주던 일을 띠에서 직접 해야 함을 깨닫게 하나, 시계 활동이 선행돼야 하고 다른 분모 쌍을 다룸",
+  "chunk": 10
+ },
+ "I0337": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "교과서 연습을 짝 역할로 바꿔 '무엇이 몇 개'를 말하게 함. 실행은 쉬우나 기존 방식의 개선 수준임",
+  "chunk": 10
+ },
+ "I0473": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "세 가지 까닭 중 선택하고 토론 전후 인원 변화를 셈. 정답 까닭이 보기로 주어져 스스로 발견하는 성격이 약해짐",
+  "chunk": 10
+ },
+ "I0264": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "갤러리 워크로 답을 숫자로 말할 수 있는 그림의 공통점을 찾게 하나, 반 컵+3분의 1컵은 3학년에 과하고 이동 시간이 듦",
+  "chunk": 10
+ },
+ "I0528": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "사과연필 비유로 오답의 이상함을 귀로 의심하게 하며 준비가 없으나, 비유를 교사가 제시해 유도성이 강하고 종류와 크기를 혼동할 위험이 있음",
+  "chunk": 10
+ },
+ "I0287": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "같은 분모 그림 전시에서 등분 여부로 믿을 만한 그림을 가리게 하나, 붙이기와 이동에 시간이 들고 솜씨 판단과 섞일 수 있음",
+  "chunk": 10
+ },
+ "I0396": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "모둠 문장들을 같은 문제에 적용해 뜻을 비교하는 정리 기법으로, 발견 뒤의 정교화에 그침",
+  "chunk": 10
+ },
+ "I0599": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "한 그림 안의 등분 불균등을 표시하는 둘러보기 규칙으로 등분 전제를 다루지만, 범위가 좁고 단위 맞추기 이유와는 간접적임",
+  "chunk": 10
+ },
+ "I0481": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "빈칸 식 하나로 무준비 운영이 가능하나, 핵심인 분모 바꾸기 탐구가 빨리 끝낸 학생에게만 열려 다수 도달이 약함",
+  "chunk": 10
+ },
+ "I0343": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "8등분 종이에서 1/2+1/8을 만나 반을 네 칸으로 읽어야 하는 충돌을 전원이 겪고 답한 학생 수를 셈. 속도 도전이 설명 시간을 줄일 수 있음",
+  "chunk": 10
+ },
+ "I0071": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "거꾸로 임무와 실격 판정으로 단위 개념을 쓰게 하나, 실격 조건이 조각 크기 개념을 미리 알려 주고 선행 학생 중심임",
+  "chunk": 10
+ },
+ "I0018": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "그림으로 먼저 답한 뒤 식을 보고 '분모는 왜 6이 안 됐지'를 물어 오류를 직접 겨냥하며 칠판만 필요함. 전체 문답이라 개별 기록 장치가 필요함",
+  "chunk": 10
+ },
+ "I0290": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "원과 띠 중 등분하기 쉬운 모양을 고르게 해 표현 선택 기준을 익히게 하나, 단위를 맞춰야 하는 이유와는 간접적임",
+  "chunk": 10
+ },
+ "I0586": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "답이 갈리게 한 뒤 세는 방법만 비교하는 조용한 공유로 스스로 고친 학생 수를 셈. 준비가 없으나 25명 이동 관리가 필요함",
+  "chunk": 10
+ },
+ "I0387": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "빈칸 문장을 학생 말로 채워 학급 규칙을 정하고 새 쌍에서 설명하는 학생 수를 셈. 문장 틀이 '끼리만'을 미리 주어 유도성이 다소 있음",
+  "chunk": 10
+ }
+}

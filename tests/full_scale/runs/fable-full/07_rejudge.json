@@ -1,0 +1,2844 @@
+{
+ "judges": {
+  "A": {
+   "codes": {
+    "K001": "I0219",
+    "K002": "I0498",
+    "K003": "I0506",
+    "K004": "I0410",
+    "K005": "I0346",
+    "K006": "I0477",
+    "K007": "I0237",
+    "K008": "I0050",
+    "K009": "I0503",
+    "K010": "I0052",
+    "K011": "I0238",
+    "K012": "I0164",
+    "K013": "I0218",
+    "K014": "I0034",
+    "K015": "I0516",
+    "K016": "I0253",
+    "K017": "I0153",
+    "K018": "I0547",
+    "K019": "I0234",
+    "K020": "I0165",
+    "K021": "I0502",
+    "K022": "I0378",
+    "K023": "I0515",
+    "K024": "I0384",
+    "K025": "I0698",
+    "K026": "I0098",
+    "K027": "I0492",
+    "K028": "I0475",
+    "K029": "I0083",
+    "K030": "I0694",
+    "K031": "I0202",
+    "K032": "I0140",
+    "K033": "I0505",
+    "K034": "I0024",
+    "K035": "I0119",
+    "K036": "I0123",
+    "K037": "I0660",
+    "K038": "I0247",
+    "K039": "I0431",
+    "K040": "I0680",
+    "K041": "I0214",
+    "K042": "I0341",
+    "K043": "I0212",
+    "K044": "I0570",
+    "K045": "I0134",
+    "K046": "I0029",
+    "K047": "I0300",
+    "K048": "I0228",
+    "K049": "I0026",
+    "K050": "I0088",
+    "K051": "I0038",
+    "K052": "I0663",
+    "K053": "I0656",
+    "K054": "I0312",
+    "K055": "I0222",
+    "K056": "I0184",
+    "K057": "I0141",
+    "K058": "I0066",
+    "K059": "I0016",
+    "K060": "I0553",
+    "K061": "I0494",
+    "K062": "I0099",
+    "K063": "I0496",
+    "K064": "I0386",
+    "K065": "I0379",
+    "K066": "I0509",
+    "K067": "I0043",
+    "K068": "I0084",
+    "K069": "I0025",
+    "K070": "I0725",
+    "K071": "I0270",
+    "K072": "I0028",
+    "K073": "I0425",
+    "K074": "I0562",
+    "K075": "I0383",
+    "K076": "I0039",
+    "K077": "I0423",
+    "K078": "I0462",
+    "K079": "I0195",
+    "K080": "I0072",
+    "K081": "I0577",
+    "K082": "I0045",
+    "K083": "I0032",
+    "K084": "I0342",
+    "K085": "I0495",
+    "K086": "I0377",
+    "K087": "I0031",
+    "K088": "I0065",
+    "K089": "I0230",
+    "K090": "I0232",
+    "K091": "I0657",
+    "K092": "I0225",
+    "K093": "I0449",
+    "K094": "I0096",
+    "K095": "I0363",
+    "K096": "I0500",
+    "K097": "I0368",
+    "K098": "I0730",
+    "K099": "I0030",
+    "K100": "I0480"
+   },
+   "scores": {
+    "I0219": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "조각 수와 양의 불일치를 학생이 직접 만들어 크기가 숨은 정보임을 발견하고 공책만으로 전원 참여가 가능하나, 덧셈과의 연결은 별도로 필요함.",
+     "total": 78.0
+    },
+    "I0498": {
+     "contribution": 2,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "따라 말하기와 자기 이해를 가르는 평가 문항으로는 타당하나, 깨달음을 일으키는 활동이 아니라 측정 도구임.",
+     "total": 69.0
+    },
+    "I0506": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "합창 세기가 끊기는 순간에 설명 없이 충돌을 겪게 하고 준비물 없이 3분이면 되며 공책 문장으로 25명을 셀 수 있으나, 일부는 분위기에 따라 멈출 수 있음.",
+     "total": 83.0
+    },
+    "I0410": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "숫자를 금지해 일반화를 강제하는 정리 활동으로 판별에는 좋으나, 발견 자체를 일으키지는 않음.",
+     "total": 70.0
+    },
+    "I0346": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 4,
+     "note": "한국어 분수 읽기 구조를 활용해 단위 이름이 달라지는 지점에서 스스로 걸리게 하고 준비물이 없으나, 구두 반응이라 25명 개별 확인이 약함.",
+     "total": 79.0
+    },
+    "I0477": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "'가끔 맞다'의 조건을 찾는 과정에서 '크기가 같을 때'를 스스로 끌어내고 수준차도 흡수하나, 처음 배우는 3학년에게는 반례 찾기가 어려울 수 있음.",
+     "total": 80.0
+    },
+    "I0237": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "종류와 개수의 대응으로 분모를 그대로 두는 이유를 구조화하나, 틀이 주어져 절차 모방에 그칠 위험이 있고 단위가 다를 때의 충돌이 없음.",
+     "total": 66.0
+    },
+    "I0050": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "짝의 8등분 종이와 합치려다 막히고 한 번 더 접어 스스로 단위를 맞추는 행동이 관찰되며 종이 한 장이면 되나, 접기 오차와 25명의 행동 관찰 부담이 있음.",
+     "total": 86.0
+    },
+    "I0503": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "동료 판정에 표본 대조를 더해 확인 절차는 견고하나, 평가 장치일 뿐이고 3학년 동료 판정의 신뢰도가 불확실함.",
+     "total": 61.0
+    },
+    "I0052": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "기호 없이 조각 이름을 학생이 짓게 해 단위 개념을 스스로 구성하게 하나, 조각을 자르고 채우는 데 15분이 들어 시간과 관리 부담이 있고 관찰이 구두 중심임.",
+     "total": 73.0
+    },
+    "I0238": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "분모를 더하는 오류를 돈의 말로 옮겨 스스로 이상함을 짚게 하고 목표 오류를 직접 겨냥하며 칠판만 필요하나, 유추가 교사 주도로 흐를 수 있음.",
+     "total": 83.0
+    },
+    "I0164": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "무언 제시로 언어 장벽 없이 충돌을 보여 주나, 엄지 응답은 이유를 드러내지 못하고 다문화 학생이 있다는 가정이 확인되지 않음.",
+     "total": 66.0
+    },
+    "I0218": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 4,
+     "note": "불공평한 로봇 규칙을 학생이 고쳐 쓰며 '같은 크기' 조건을 스스로 넣게 하고, 조건이 빠진 수정까지 따로 세어 판별이 뚜렷하며 준비물이 없음.",
+     "total": 87.0
+    },
+    "I0034": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "어림과 계산을 충돌시키는 발상은 좋으나, 분수 크기 어림이 약한 초입 학생에게는 전제가 흔들리고 단위 이유로 직접 이어지지 않음.",
+     "total": 65.0
+    },
+    "I0516": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "3/4+3/4=6/8이 3/4과 같은 자리라는 모순은 강력하나, 수직선·가분수·동치분수가 필요해 처음 배우는 3학년에게 수준이 과함.",
+     "total": 66.0
+    },
+    "I0253": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "cm와 mm 오류와 분수 오류를 한 이유로 묶게 해 단위 개념을 일반화하고 공책 한 문장으로 비율을 셀 수 있으나, 3/8이 틀렸다는 사실을 교사가 미리 전제함.",
+     "total": 83.0
+    },
+    "I0153": {
+     "contribution": 2,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "리듬 유추는 참신하나 분수 덧셈의 단위로 옮겨 가는 과정이 멀고, 박 길이를 판단하는 정확도도 불확실함.",
+     "total": 54.0
+    },
+    "I0547": {
+     "contribution": 2,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "접기 오차와 단위 차이를 구별하는 현실적인 보완책이지만, 접기 활동을 돕는 보조 장치이지 독립적인 깨달음 활동은 아님.",
+     "total": 62.0
+    },
+    "I0234": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "환전 유추로 더 잘게 자르기를 학생 그림으로 실행하고 새 쌍에서 판별하나, 이분모 변환은 3학년 차시 범위를 넘을 수 있고 '환전 후 합치기' 순서를 지시해 발견이 줄어듦.",
+     "total": 75.0
+    },
+    "I0165": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "세 번째 띠를 어떻게 접을지 시행착오로 단위를 찾게 하고 결과물이 곧 증거가 되나, 띠 75개를 준비하고 붙이는 데 시간과 준비 부담이 있음.",
+     "total": 77.0
+    },
+    "I0502": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "표현 문제와 이해 문제를 가르는 진단 설계는 좋으나, 선택지가 이유를 노출하고 이틀이 걸리며 깨달음 활동이 아님.",
+     "total": 61.0
+    },
+    "I0378": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 4,
+     "note": "같은 크기로 자른다는 덧셈의 조건을 학생이 해결책으로 발명하게 하고 준비물이 없으나, 앞선 이야기에 의존하며 짝 발화 중심이라 개별 확인이 약함.",
+     "total": 79.0
+    },
+    "I0515": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "번호와 물음표 표시로 말 없이도 이해를 판별하고 느린 학생도 포함하나, 선행 활동에 붙는 보조 기록 방식임.",
+     "total": 75.0
+    },
+    "I0384": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "자기 몫이 걸린 교환 결정으로 개수와 크기를 함께 따지게 하고 손들기 전 전원 기록으로 오개념 분포까지 파악하나, 덧셈으로 이어 주는 연결이 필요함.",
+     "total": 83.0
+    },
+    "I0698": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 4,
+     "note": "자기 점검 질문을 지어 처음 보는 쌍에 적용하게 해 1단계 판정 기준과 직접 맞고 25명을 공책 한 줄로 확인하나, 앞선 색종이 활동에 의존함.",
+     "total": 84.0
+    },
+    "I0098": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "소극 학생이 먼저 말하는 구조는 좋으나 절차가 다소 꼬여 있고 '13모둠' 순회 체크는 교사 한 명에게 부담이 크다.",
+     "total": 60.0
+    },
+    "I0492": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "양의 모순과 규칙 암기를 가르는 한 문항으로 판별력과 실행성은 높다. 다만 2분 점검이라 발견 활동 자체는 약하다.",
+     "total": 73.0
+    },
+    "I0475": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 4,
+     "note": "순서를 뒤집어 같은 분모 덧셈을 불편의 해소로 경험하게 하며 준비물이 없다. 판별 관찰은 일반적인 수준이다.",
+     "total": 79.0
+    },
+    "I0083": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "25명이 동시에 응답하고 이유 그림까지 구분해 세는 점이 강하다. 발견을 일으키기보다 판정을 확인하는 데 가깝다.",
+     "total": 70.0
+    },
+    "I0694": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "오류 규칙을 예측한 뒤 진짜 답과 대조하는 구조가 신선하고 두 수치를 따로 센다. 앞선 '기계' 도입 활동에 의존하며, 규칙 찾기 놀이로 흐를 위험이 있다.",
+     "total": 69.0
+    },
+    "I0202": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 4,
+     "note": "'셀 수 있다/없다' 판정 중심 활동과 세 무더기 출구 쪽지로 오류, 이유, 재분할을 명확히 가른다. 준비물도 없다.",
+     "total": 87.0
+    },
+    "I0140": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "칠판 띠 그림을 분류하고 기준에 이름을 붙이게 해 규칙을 듣기 전에 스스로 뽑아내게 한다. '아래 숫자'와 '조각 크기'를 구분해 센다.",
+     "total": 83.0
+    },
+    "I0505": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 3,
+     "note": "사전 결정 규칙으로 판별과 후속 조치는 탁월하다. 그러나 학생의 발견을 일으키는 활동이 아니라 평가 운영 장치다.",
+     "total": 68.0
+    },
+    "I0024": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "예상한 2/4와 반쪽 두 개가 한 장이 되는 결과가 충돌하는 모순을 이면지 한 장으로 만난다. 새 문제 1/3+1/3에서 전이를 확인한다. 조각 크기 개념까지는 간접적이다.",
+     "total": 81.0
+    },
+    "I0119": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "서로 다른 등분 칸을 모아 '5칸'의 모순을 모둠이 발견하는 충돌이 강하다. 3등분·6등분 접기가 3학년에게 어렵고, 모둠 안에서 무임승차가 생길 우려가 있다.",
+     "total": 68.0
+    },
+    "I0123": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "모양과 크기를 분리하는 보완 관점은 유효하다. 단위를 맞추는 이유라는 핵심에서는 곁가지이며, 관찰이 발화에만 의존한다.",
+     "total": 63.0
+    },
+    "I0660": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "분자 기준과 분모 기준이 갈리도록 설계하고 직접 그려 더해 판정하게 한다. 묶음을 바꾼 학생 수와 이유를 센다. 다만 단위분수끼리의 덧셈을 그리는 데 시간이 든다.",
+     "total": 80.0
+    },
+    "I0247": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "엉터리 광고를 고치게 해 두 오류를 한 장면에서 다루는 맥락이 흥미롭다. 올바른 값 3/4을 구하려면 재분할이 필요해 첫 차시에는 부담이 된다.",
+     "total": 63.0
+    },
+    "I0431": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "2/2+2/2에서 '두 판이 한 판'이 되는 극단 모순은 선명하고 준비가 간단하다. 규칙을 반박하는 데 그쳐 조각 크기 설명으로 이어지는 연결이 약하다.",
+     "total": 66.0
+    },
+    "I0680": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "처음 보는 분수로 분류와 오류 지적을 따로 세는 전이 평가가 탄탄하다. 본 활동이 아니라 정리 단계의 도구다.",
+     "total": 72.0
+    },
+    "I0214": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "그릴 수 없는 분모로 단위와 개수의 분리를 확인하고 33/200 오류도 센다. 100분의 수는 3학년 첫 차시에 다소 높다.",
+     "total": 69.0
+    },
+    "I0341": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "전원이 이동하며 같은 등분끼리만 짝이 되는 경험은 몰입도가 높다. 3등분 접기의 정확도가 문제이고, 4분 동안 25명의 발화를 관찰하는 데 한계가 있다.",
+     "total": 68.0
+    },
+    "I0212": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "교사 요약을 없애고 규칙 문장을 절차형과 이유형으로 분류하는 방식은 발견을 보존하는 데 적합하다. 발견을 일으키는 활동은 따로 필요하다.",
+     "total": 75.0
+    },
+    "I0570": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "판 수로 투표한 뒤 띠 그림에서 승패가 뒤집히게 해 개수 세기의 한계를 전원이 체감한다. 판정을 바꾼 학생 수를 센다. 덧셈보다 비교로 읽힐 여지가 있다.",
+     "total": 78.0
+    },
+    "I0134": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "합친 컵에 그린 눈금이 2칸·4칸·6칸 중 무엇인지로 오개념을 읽는 관찰은 구체적이다. 눈금 그림의 정확도와 '선으로 예측하기'가 3학년에게 모호할 수 있다.",
+     "total": 67.0
+    },
+    "I0029": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "네 칸 이면지에 예상, 확인, 달라진 점, 새 문제를 남겨 전원의 사고 변화가 종이에 기록된다. 어떤 문제를 넣느냐에 따라 효과가 달라지는 틀이다.",
+     "total": 81.0
+    },
+    "I0300": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 2,
+     "note": "그림 편지 형식의 전이 확인은 쉽고 기준에 부합한다. 과제 문구가 '크기가 같아야 한다'를 미리 알려 주어 판별력이 떨어진다.",
+     "total": 64.0
+    },
+    "I0228": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "'모두 1조각'이라는 불공평 상황에서 합이 1이 되는지 검증하며 2/4로 바꿔 쓸 필요를 발견한다. 3인 모둠 구성(25명)과 재분할 난도가 부담이다.",
+     "total": 72.0
+    },
+    "I0026": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "학생의 규칙을 인정한 뒤 몸으로 답을 아는 문제에서 스스로 반증하게 한다. 목표 오류를 직접 겨냥하고, X표와 이유 문장으로 판별한다.",
+     "total": 89.0
+    },
+    "I0088": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 4,
+     "note": "'셀 수 있게 만들어 보라'는 지시만 주고, 반쪽 띠에 접은 선을 추가했는지를 머리 위로 들게 해 25명을 한눈에 읽는다. 종이띠 50장이 필요하고 재분할 난도가 있다.",
+     "total": 84.0
+    },
+    "I0038": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "공평함 감각에서 출발해 합쳐 보고할 때 단위 변환을 유도하며 이면지만으로 전원 참여가 가능하나, 3/4 변환은 일부 학생만 도달할 수 있음.",
+     "total": 81.0
+    },
+    "I0663": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 3,
+     "note": "지시어 차이를 분단 간 비교하는 설계는 판별력이 있으나 분류할 카드 준비가 필요하고, 활동 자체보다 지시문 변형에 가까워 깨달음 기여는 중간.",
+     "total": 64.0
+    },
+    "I0656": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "'아직 못 더함' 표기는 판단을 드러내는 좋은 기록 장치이고 준비물이 없으나, 깨달음을 일으키는 활동이라기보다 응답 형식 보조임.",
+     "total": 70.0
+    },
+    "I0312": {
+     "contribution": 2,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "전체 고정이라는 관점은 참신하나 시험 문항 비율 논쟁은 3학년 첫 도입에 추상적이고 2/4=1/2 동치까지 얽혀 혼란 위험이 큼.",
+     "total": 51.0
+    },
+    "I0222": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "속임수를 거꾸로 써서 단위를 맞추는 길을 스스로 찾게 하는 구조가 좋고 두 진술 구분 관찰도 명확하나, 역이용 단계는 교사 유도가 필요할 수 있음.",
+     "total": 80.0
+    },
+    "I0184": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "개수만 보고해 예상과 실제 길이가 어긋나는 충돌이 강하고 단위 자발 사용을 셀 수 있으나, 25명 4인 모둠 편성과 종이띠·역할 관리 부담이 있음.",
+     "total": 77.0
+    },
+    "I0141": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "짝 전원이 말하고 이면지 한 장뿐이며 실패에서 '조각 크기 정보'의 필요를 발견하게 하나, 덧셈으로의 연결은 별도 다리가 필요함.",
+     "total": 83.0
+    },
+    "I0066": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "동분모 차시의 핵심 오류 2/8을 접은 종이로 반박하게 하고 새 오류 전이도 확인하나, 오류 반박 활동 자체는 비교적 익숙한 형식임.",
+     "total": 78.0
+    },
+    "I0016": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "분이라는 공통 단위 유추는 강력하지만 '한 시간의 넷째=15분' 이해와 2/6시간=20분 환산이 3학년 첫 도입에 버거울 수 있음.",
+     "total": 62.0
+    },
+    "I0553": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "개수는 같으나 양이 다른 모순을 전원이 직접 겹쳐 확인하고 쪽지와 오류 반박으로 판별하나, 문장을 교사가 제시해 발견의 자발성은 다소 줄어듦.",
+     "total": 81.0
+    },
+    "I0494": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 3,
+     "note": "다음 날 유지 여부를 학생별로 짝짓는 측정 설계는 우수하나 깨달음을 만드는 활동이 아니라 평가 절차이고 일부가 차시 밖에 있음.",
+     "total": 65.0
+    },
+    "I0099": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "소극 학생의 참여 구조는 배려가 있으나 1/3 그림이 어렵고 다른 분모 오류라 차시 범위를 벗어나며 짝 절반은 받아 그리기만 함.",
+     "total": 60.0
+    },
+    "I0496": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "확신도 별표는 간편하고 후속 지도 대상 선별에 유용하나 깨달음 자체를 유발하지 않는 진단 보조임.",
+     "total": 64.0
+    },
+    "I0386": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "달래기라는 반대 방향 설정으로 전원이 설명을 만들고 '크다'와 '같은 단위로 바꿈'을 구분해 셀 수 있으나, 다수가 '네 것이 커'에 머물 위험이 있음.",
+     "total": 83.0
+    },
+    "I0379": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "계산이 아닌 문장의 결함으로 단위 필요를 드러내고 세 범주 분류가 명확하며 준비물이 없으나, 구체물 없이 글만으로는 일부 학생이 막힐 수 있음.",
+     "total": 83.0
+    },
+    "I0509": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "세기가 끊기는 지점에서 다시 셀 방법을 찾게 해 '왜 맞추는가'에 직접 닿고 행동으로 판별 가능하며, 1/2→1/4 두 개는 3학년도 접근 가능함.",
+     "total": 86.0
+    },
+    "I0043": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "틀린 생각의 주인을 교사로 옮겨 안전감을 주지만 1/2+1/3 반박 그림은 3학년에게 어렵고 전후 입장 수는 이유 이해를 직접 보여 주지 못함.",
+     "total": 63.0
+    },
+    "I0084": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "준비물 없이 25명을 한 번에 읽는 점검 도구이나 이분 응답이라 이유 설명을 확인하지 못하고 발견 활동이 아님.",
+     "total": 60.0
+    },
+    "I0025": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 2,
+     "added": 4,
+     "note": "합이 더한 수보다 작다는 모순은 강력하고 전이 문항도 좋으나, 띠에 1/3과 2/5를 정확히 접어 색칠하는 것은 3학년에게 어려워 40분 내 실행이 불안함.",
+     "total": 69.0
+    },
+    "I0725": {
+     "contribution": 4,
+     "evidence": 5,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "차시의 동분모 내용과 가장 직접 맞닿고 실행이 쉬우며 새 문제로 판별하나, 기존 띠 색칠 수업과 차이가 작고 단위 충돌 경험은 약함.",
+     "total": 84.0
+    },
+    "I0270": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "목표 분수를 위해 재료를 통일하는 가공 단계가 자발적으로 나오게 하는 구조가 좋으나, 모둠 재료 배분과 8등분 조각 찢기 관리가 부담이며 5/8 표기가 어려울 수 있음.",
+     "total": 77.0
+    },
+    "I0028": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "'2개'라는 답에 이름을 붙일 수 없는 상황을 전원이 이면지로 겪고 다시 접는 해법을 찾게 하며, 관찰 행동이 분명하고 준비 부담이 거의 없음.",
+     "total": 89.0
+    },
+    "I0425": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "세 문제 모두 그림은 1인데 규칙 답은 절반이라는 패턴이 전원 공책에서 드러나 오류 자각에 좋으나, 틀린 규칙을 먼저 쓰게 해 오류를 심을 우려와 단위 이유 설명과의 거리가 있음.",
+     "total": 78.0
+    },
+    "I0562": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "익숙한 놀이로 칸 수 비교의 허점을 짝 전원이 다투고 새 쌍 설명으로 판별하나, 비교 중심이라 덧셈 연결이 약하고 25명 홀수 짝 조정이 필요함.",
+     "total": 80.0
+    },
+    "I0383": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "대조 사례로 '똑같이 나눔' 조건을 학생이 분리해 내고 준비물이 없으며 비율로 판별 가능하나, 듣기 중심이라 조작 경험이 없고 덧셈 이유까지는 한 걸음 남음.",
+     "total": 81.0
+    },
+    "I0039": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "전원 사전 생각을 드러내고 그림 검증으로 이어지나, 1/2+1/3은 3학년이 그림으로 해결하기 어려워 깨달음 경로가 불확실하다.",
+     "total": 76.0
+    },
+    "I0423": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "한 사각형에 선을 추가하는 흐름이 단위 맞추기를 자연스럽게 유도하고 준비물이 없으나, 교사 주도 질문에 의존할 위험이 있다.",
+     "total": 76.0
+    },
+    "I0462": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "같은 '3개'인데 높이가 다른 충돌이 단위 개념을 직접 겨냥하며 모눈 공책만 필요하다. 분수로의 전이는 가설이다.",
+     "total": 80.0
+    },
+    "I0195": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "공통 자 개념이 단위 맞추기의 핵심이고 예측 과제가 좋으나, 종이띠 준비와 모둠 관리, 표 정리로 40분이 빠듯하다.",
+     "total": 77.0
+    },
+    "I0072": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "전체가 같아야 한다는 전제를 다뤄 의미는 있으나 조각 크기 맞추기와는 인접한 다른 쟁점이고 교사 시연 중심이다.",
+     "total": 66.0
+    },
+    "I0577": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "선을 긋지 않으면 표시할 수 없는 구조라 단위 맞추기가 과제 자체에서 발생한다. 1/6 위치 찾기가 3학년에게 다소 어렵다.",
+     "total": 86.0
+    },
+    "I0045": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 3,
+     "note": "처음 보는 쌍에서 이유를 그리는 판정 기준과 정확히 일치하고 25명 기준으로 셀 수 있다. 다만 발견 활동이 아니라 정리·평가 활동이다.",
+     "total": 82.0
+    },
+    "I0032": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "같은 양인데 답이 달라지는 모순은 오류 규칙을 스스로 반박하게 하나, 동치분수 이해가 필요해 3학년 다수에게 추상적일 수 있다.",
+     "total": 73.0
+    },
+    "I0342": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "예측-확인 반복 중 가운데 문항에서 예측이 깨지는 설계가 좋고 판별이 명확하다. 5등분·8등분 접기는 시간이 걸릴 수 있다.",
+     "total": 73.0
+    },
+    "I0495": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "규칙 전달형과 이유 유도형을 구분하는 판별이 선명하나, 깨달음을 만드는 활동이 아니라 수업 끝 확인 도구에 가깝다.",
+     "total": 70.0
+    },
+    "I0377": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "이야기 속 판정에서 조각 크기 질문을 학생이 만들게 하며 준비물이 없다. 분수 덧셈으로의 연결은 별도 단계가 필요하다.",
+     "total": 78.0
+    },
+    "I0031": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "되는 경우와 막히는 경우를 한 장 앞뒤에 대비해 같은 분모 덧셈 차시에 잘 맞고, 이면지 한 장으로 전원이 참여한다.",
+     "total": 89.0
+    },
+    "I0065": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "답을 공개해 선행 학생 문제를 해소하고 이유 설명으로 초점을 옮긴다. 충돌 경험이 없어 '규칙이라서'로 끝날 위험이 있다.",
+     "total": 81.0
+    },
+    "I0230": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 5,
+     "note": "속임수를 설계하려면 단위를 달리해야 함을 스스로 알게 되는 구조가 참신하다. 분수 덧셈 표기와의 연결은 추가로 필요하다.",
+     "total": 77.0
+    },
+    "I0232": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "동전이라는 친숙한 단위 충돌을 분수에 옮기고 준비물이 없다. 교사 연기 중심이라 공책 기록으로 전원 참여를 보완해야 한다.",
+     "total": 83.0
+    },
+    "I0657": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "숫자 모양만 보는 요령을 막는 보완 장치로 유용하고 판별이 분명하나, 단독으로는 깨달음을 일으키는 활동이 아니다.",
+     "total": 67.0
+    },
+    "I0225": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "예상이 뒤집히는 경험이 조각 크기에 주목하게 하고 재질문 판별이 좋다. 도입용으로 짧아 덧셈과의 연결은 후속이 필요하다.",
+     "total": 81.0
+    },
+    "I0449": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "시간을 분으로 바꾸는 유추가 통분 개념에 닿지만, 4분의 1시간 표현이 3학년에게 낯설고 분 변환 학생이 나와야만 작동한다.",
+     "total": 63.0
+    },
+    "I0096": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 3,
+     "note": "대비 과제에 스무 명이라는 진행·복귀 기준을 붙여 다수 도달 여부를 30초 안에 판별한다. 활동 자체는 K087과 겹친다.",
+     "total": 85.0
+    },
+    "I0363": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "횟수와 보폭의 충돌이 단위 개념과 대응하고 공책 줄만 쓴다. 판별이 발화 관찰에 그쳐 인원을 세기 어렵다.",
+     "total": 69.0
+    },
+    "I0500": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "맥락 전이를 확인하는 좋은 평가 문항이나 아침 2분용이라 수업 내 발견 활동이라는 요청과 거리가 있다.",
+     "total": 61.0
+    },
+    "I0368": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "고르지 않은 보폭의 오류를 전원이 판정해 한눈에 셀 수 있으나, 교사가 제시한 오류를 지적하는 확인 활동에 가깝다.",
+     "total": 70.0
+    },
+    "I0730": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "통분 전 단계에서 범위로 답하는 틀은 2/5 오답을 스스로 기각하게 돕지만, 단위를 왜 맞추는지 자체는 직접 다루지 않는다.",
+     "total": 70.0
+    },
+    "I0030": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "2/5 오류의 실제 원인인 전체 바뀜을 학생 자기 그림에서 드러낸다. 다만 전체 표시를 요구하는 교사 개입이 25명 각자에게 필요하다.",
+     "total": 80.0
+    },
+    "I0480": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 5,
+     "note": "우연히 갈린 쉬운 짝과 막힌 짝의 대비가 조각 크기 설명을 학생에게서 끌어낸다. 종이띠가 필요하고 접는 수가 제각각일 변수가 있다.",
+     "total": 88.0
+    }
+   }
+  },
+  "B": {
+   "codes": {
+    "K001": "I0680",
+    "K002": "I0725",
+    "K003": "I0195",
+    "K004": "I0495",
+    "K005": "I0140",
+    "K006": "I0553",
+    "K007": "I0449",
+    "K008": "I0494",
+    "K009": "I0312",
+    "K010": "I0516",
+    "K011": "I0123",
+    "K012": "I0052",
+    "K013": "I0253",
+    "K014": "I0228",
+    "K015": "I0141",
+    "K016": "I0547",
+    "K017": "I0202",
+    "K018": "I0656",
+    "K019": "I0378",
+    "K020": "I0657",
+    "K021": "I0016",
+    "K022": "I0475",
+    "K023": "I0024",
+    "K024": "I0222",
+    "K025": "I0088",
+    "K026": "I0225",
+    "K027": "I0039",
+    "K028": "I0099",
+    "K029": "I0363",
+    "K030": "I0083",
+    "K031": "I0218",
+    "K032": "I0031",
+    "K033": "I0119",
+    "K034": "I0500",
+    "K035": "I0698",
+    "K036": "I0300",
+    "K037": "I0498",
+    "K038": "I0480",
+    "K039": "I0505",
+    "K040": "I0431",
+    "K041": "I0134",
+    "K042": "I0084",
+    "K043": "I0028",
+    "K044": "I0492",
+    "K045": "I0496",
+    "K046": "I0423",
+    "K047": "I0247",
+    "K048": "I0346",
+    "K049": "I0164",
+    "K050": "I0377",
+    "K051": "I0384",
+    "K052": "I0570",
+    "K053": "I0503",
+    "K054": "I0045",
+    "K055": "I0342",
+    "K056": "I0026",
+    "K057": "I0230",
+    "K058": "I0660",
+    "K059": "I0502",
+    "K060": "I0694",
+    "K061": "I0165",
+    "K062": "I0184",
+    "K063": "I0663",
+    "K064": "I0030",
+    "K065": "I0234",
+    "K066": "I0043",
+    "K067": "I0050",
+    "K068": "I0341",
+    "K069": "I0072",
+    "K070": "I0219",
+    "K071": "I0562",
+    "K072": "I0232",
+    "K073": "I0462",
+    "K074": "I0065",
+    "K075": "I0098",
+    "K076": "I0029",
+    "K077": "I0425",
+    "K078": "I0410",
+    "K079": "I0386",
+    "K080": "I0515",
+    "K081": "I0034",
+    "K082": "I0383",
+    "K083": "I0032",
+    "K084": "I0153",
+    "K085": "I0368",
+    "K086": "I0509",
+    "K087": "I0477",
+    "K088": "I0238",
+    "K089": "I0506",
+    "K090": "I0066",
+    "K091": "I0025",
+    "K092": "I0096",
+    "K093": "I0577",
+    "K094": "I0214",
+    "K095": "I0270",
+    "K096": "I0212",
+    "K097": "I0038",
+    "K098": "I0379",
+    "K099": "I0237",
+    "K100": "I0730"
+   },
+   "scores": {
+    "I0680": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 3,
+     "note": "새 분수 쌍으로 오류 지적 이유를 전원에게서 세는 평가 도구로는 강하나, 발견을 일으키는 활동 자체는 아님.",
+     "total": 71.0
+    },
+    "I0725": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "같은 분모 차시와 분자·분모 각각 더하기 오류를 직접 겨냥하고 띠 그림만 필요함. 다만 오답을 교사가 제시하는 구조라 새로움은 보통.",
+     "total": 81.0
+    },
+    "I0195": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 2,
+     "added": 4,
+     "note": "공통 자 발견은 깊이가 있으나 통분 쪽으로 치우쳐 차시 범위를 넘고, 모둠별 등분 띠와 표 정리는 40분 안에 벅참.",
+     "total": 63.0
+    },
+    "I0495": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "규칙 전달형과 이유 유도형 분류는 판별력이 좋음. 3학년에게 답을 말하지 않는 유도 질문 쓰기는 어렵고 평가 단계에 한정됨.",
+     "total": 67.0
+    },
+    "I0140": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "규칙을 듣기 전 대조 분류로 '조각 크기가 같음'을 스스로 뽑게 함. 칠판과 공책만으로 전원 참여 가능하고 기준 이름 구분도 셀 수 있음.",
+     "total": 83.0
+    },
+    "I0553": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "개수는 같은데 양이 다른 모순을 전원이 직접 겹쳐 확인하는 핵심 충돌 경험. 쪽지 집계와 2/5 오류 반박으로 전이 확인. 찢은 조각의 정확도가 변수.",
+     "total": 86.0
+    },
+    "I0449": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "시계로 공통 단위의 필요를 끌어내는 발상은 타당함. '4분의 1시간' 표현이 3학년에게 낯설 수 있고 1/2+1/3으로의 전이는 통분 영역이라 거리가 멂.",
+     "total": 63.0
+    },
+    "I0494": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 3,
+     "added": 3,
+     "note": "학생별 2×2 지연 확인은 판별력이 높음. 발견 활동이 아니고 다음 날 시간이 필요해 한 차시 조건 밖으로 걸침.",
+     "total": 62.0
+    },
+    "I0312": {
+     "contribution": 2,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "전체 고정이라는 다른 개념을 겨냥하고 1/2+1/2=2/4가 그럴듯하게 굳을 위험이 있음. 비율과 양의 구별은 3학년에게 과함.",
+     "total": 51.0
+    },
+    "I0516": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "어림 울타리로 6/8 오답을 스스로 기각하게 하는 점은 좋음. 수직선 위 분수와 1 넘는 합, 6/8=3/4 인식은 첫 도입 수준에 부담.",
+     "total": 66.0
+    },
+    "I0123": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "모양이 아니라 크기가 기준임을 다듬는 보조 활동으로 유효함. 단위를 맞춰야 하는 이유의 핵심 충돌은 약하고 관찰이 말 듣기에 의존함.",
+     "total": 63.0
+    },
+    "I0052": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "기호 없이 조각 이름을 스스로 짓게 해 분모의 뜻을 단위로 세움. 종이만 필요함. '멈칫'은 25명 단위로 세기 어려움.",
+     "total": 76.0
+    },
+    "I0253": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "측정 단위 오류와 분수 오류를 한 틀로 묶는 유추가 선명하고 준비물이 없음. cm·mm 혼합 선수학습이 불확실하고 쓰기 중심이라 조작 경험은 없음.",
+     "total": 72.0
+    },
+    "I0228": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "'모두 1조각'의 불공평에서 합이 1이 되도록 반을 4분의 2로 고쳐 쓰는 필요가 생김. 3인 모둠과 동치 분수 요구가 차시 범위와 시간에 부담.",
+     "total": 77.0
+    },
+    "I0141": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "조각 수만으로는 전달이 실패하는 경험으로 분모의 필요를 발견함. 이면지 한 장에 전원 짝 활동. 덧셈과의 연결은 간접적.",
+     "total": 72.0
+    },
+    "I0547": {
+     "contribution": 2,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "접기 오차와 단위 차이의 혼동이라는 현실 문제를 다룸. 본 활동의 보조 장치일 뿐 목표 기여는 제한적.",
+     "total": 62.0
+    },
+    "I0202": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 4,
+     "note": "'셀 수 있다/없다' 판정 중심으로 바꾸고 출구 쪽지를 세 무더기로 나눠 오류·이유·해결을 전원 집계함. 본 활동 설계는 덜 구체적.",
+     "total": 87.0
+    },
+    "I0656": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "'아직 못 더함(이유)'을 정답으로 인정해 판단과 모름을 구분함. 준비물이 없음. 함정을 미리 알려 요령화될 위험이 있고 답란 형식에 그침.",
+     "total": 72.0
+    },
+    "I0378": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "불공평 지적에서 '같은 크기로 자른 뒤 센다'를 학생이 발명해 덧셈 조건으로 삼음. 선행 이야기에 의존하고 관찰은 짝 발언 듣기 수준.",
+     "total": 71.0
+    },
+    "I0657": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "분모 숫자 비교 요령화를 겨냥한 판별 문항으로 과잉 거르기를 셀 수 있음. 다른 활동의 보완재 성격.",
+     "total": 72.0
+    },
+    "I0016": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "45분과 2/6시간(20분)의 충돌은 선명함. 2/6시간을 20분으로 바꾸는 계산은 교사가 해 줘야 하고 '넷째' 표현도 부담.",
+     "total": 65.0
+    },
+    "I0475": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 4,
+     "note": "다른 분모의 불편을 먼저 겪게 해 같은 분모 덧셈을 해소로 경험시키는 순서 뒤집기. 준비물이 없음. '불편한 점' 모으기가 일부 학생 발언에 그칠 수 있음.",
+     "total": 79.0
+    },
+    "I0024": {
+     "contribution": 5,
+     "evidence": 5,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "자기 예상 2/4와 반쪽 두 개가 한 장이라는 사실이 전원의 손에서 충돌함. 목표 오류를 직접 겨냥하고 이면지 한 장, 1/3+1/3 전이 확인까지 있음.",
+     "total": 94.0
+    },
+    "I0222": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "잘라도 양은 같다는 속임수를 뒤집어 단위 맞추기 방법으로 연결함. 두 진술을 나눠 세는 것은 좋음. 뒤집기 발견은 다수가 스스로 도달하기 어려울 수 있음.",
+     "total": 75.0
+    },
+    "I0088": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 4,
+     "note": "추가로 접은 선이라는 행동 흔적으로 25명을 한눈에 판독함. 지시가 최소라 발견 여지가 큼. 1/2+1/4는 차시 범위를 넘고 띠 두 장씩 필요.",
+     "total": 84.0
+    },
+    "I0225": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "예상 뒤집기로 조각 크기에 주목시키고 공책 한 줄로 셀 수 있으나, 비교 과제라 덧셈·오류 판정까지는 닿지 않는 도입용이다.",
+     "total": 70.0
+    },
+    "I0039": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "전원이 자기 답을 그림으로 검사하고 전후 분포를 비교할 수 있다. 다만 1/2+1/3 그림 검증은 3학년에게 어려워 막힐 위험이 있다.",
+     "total": 80.0
+    },
+    "I0099": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "오류 판정과 새 오류 쪽지가 고정 기준과 직결된다. 짝 역할 규칙이 복잡하고 생일 기준 조정이 번거롭다.",
+     "total": 77.0
+    },
+    "I0363": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "보폭 비유로 단위 크기를 드러내지만 덧셈과의 연결이 약하고, 판별이 발화 관찰에 의존해 25명 확인이 어렵다.",
+     "total": 63.0
+    },
+    "I0083": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "A4 한 장으로 25명의 판정과 이유 그림을 동시에 확인한다. 발견을 일으키는 장치라기보다 점검 도구에 가깝다.",
+     "total": 81.0
+    },
+    "I0218": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "개수만 세는 규칙의 불공정을 학생이 직접 고쳐 쓰고, 조건 포함 여부를 공책에서 센다. 덧셈으로 넘어가는 다리는 따로 필요하다.",
+     "total": 83.0
+    },
+    "I0031": {
+     "contribution": 5,
+     "evidence": 5,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "같은 분모 중심 차시에 맞게 되는 경우와 막히는 경우를 한 장 앞뒤로 대비시킨다. 이면지만 쓰고 전원이 이유를 글로 남긴다.",
+     "total": 94.0
+    },
+    "I0119": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "'5칸'이 종이 양과 맞지 않는 충돌이 강하고 모둠 기록지로 판별한다. 3·6등분 접기가 어렵고 모둠 안 무임승차 우려가 있다.",
+     "total": 80.0
+    },
+    "I0500": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "맥락 전이를 확인하는 타당한 점검이나 발견 활동은 아니며, 차시 밖 아침 시간을 쓴다.",
+     "total": 72.0
+    },
+    "I0698": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 4,
+     "note": "자기 말로 만든 점검 질문을 새 쌍에 적용해 25명을 한 줄로 확인한다. 선행 활동에 의존하고 색종이를 전제한다.",
+     "total": 84.0
+    },
+    "I0300": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "새 분수 쌍과 자기 그림 설명이라는 고정 기준을 그대로 측정한다. 깨달음을 만드는 활동이 아니라 정리·평가 단계다.",
+     "total": 81.0
+    },
+    "I0498": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 4,
+     "note": "교사 말 따라 하기와 자기 이해를 구분하는 판별 설계가 날카롭다. 평가 문항 설계라 발견 자체에는 간접적으로만 기여한다.",
+     "total": 81.0
+    },
+    "I0480": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 5,
+     "note": "우연히 생긴 같은 접기와 다른 접기의 대비로 학생이 직접 막히고 해결한다. 종이띠 준비와 접는 수 분포의 불확실성이 있다.",
+     "total": 88.0
+    },
+    "I0505": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 5,
+     "added": 3,
+     "note": "사전 결정 규칙으로 '다수 도달' 기준을 운영화한 점은 좋다. 학생 활동이 아닌 교사 절차이고 구간 기준은 임의적이다.",
+     "total": 68.0
+    },
+    "I0431": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "'두 장이 한 장'이라는 모순이 선명해 규칙을 반박하기 좋다. 이미 그 규칙을 쓰는 학생이 있어야 하고 2/2 표기가 부담일 수 있다.",
+     "total": 66.0
+    },
+    "I0134": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "합친 컵에 그린 눈금 종류(2·4·6칸)로 오개념을 진단할 수 있다. 3학년이 눈금 그림을 정확히 그리기 어려울 수 있다.",
+     "total": 78.0
+    },
+    "I0084": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "눈 감고 손 모양으로 독립 응답을 받아 좌석표에 기록하는 점은 좋다. 가부 판단만 보이고 이유는 드러나지 않는다.",
+     "total": 67.0
+    },
+    "I0028": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "'2개인데 종이의 얼마인지 정할 수 없다'는 충돌을 전원이 손으로 겪는다. 지시 없이 다시 접는 행동이 판별 지표가 된다.",
+     "total": 89.0
+    },
+    "I0492": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "양의 모순과 규칙 암송을 구분하는 한 문항으로 간편하다. 수업 끝 점검이며 분모 덧셈 오류에만 초점을 둔다.",
+     "total": 75.0
+    },
+    "I0496": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "확신도 별로 후속 지도 대상을 고르는 데 유용하다. 깨달음을 만드는 활동이 아닌 보조 장치다.",
+     "total": 64.0
+    },
+    "I0423": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "한 그림을 키워 가며 전환 손실을 없애 40분에 맞고 전원이 참여한다. 교사 주도 발문이 강하면 스스로 발견한다는 조건이 약해질 수 있다.",
+     "total": 83.0
+    },
+    "I0247": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "개수 세기 오류와 분모 더하기 오류를 한 장면에서 고치게 한다. 3/4 도출은 통분 수준이고 두 오류가 동시에 나와 인지 부담이 있다.",
+     "total": 80.0
+    },
+    "I0346": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 4,
+     "note": "한국어 분수 읽기 구조로 단위가 같아야 한다는 점을 준비물 없이 드러낸다. 합창식이라 개별 판별이 약하고 양감 없이 말에만 머물 수 있다.",
+     "total": 79.0
+    },
+    "I0164": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "언어 장벽 없는 도입으로 접근성이 좋다. 다문화 학생 유무가 확인되지 않았고 엄지 표시만으로는 이유를 알기 어렵다.",
+     "total": 66.0
+    },
+    "I0377": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "이야기와 판결 질문 만들기로 빠진 정보를 찾게 하고 짝 수를 센다. K026과 같은 비교 구조라 덧셈과의 연결이 약하다.",
+     "total": 70.0
+    },
+    "I0384": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "개수와 크기 충돌을 전원 기록으로 끌어내지만 덧셈으로의 연결이 약하고 도입용에 그침.",
+     "total": 66.0
+    },
+    "I0570": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "판 수 투표 뒤 띠 그리기로 판정이 뒤집히는 예측-확인 구조. 판정 변경 수를 세기 쉽고 준비물 없음.",
+     "total": 81.0
+    },
+    "I0503": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "깨달음 유발보다 확인 장치에 가깝다. 동료 판정과 교사 표본 대조는 좋으나 단독 활동으로는 기여가 제한적.",
+     "total": 61.0
+    },
+    "I0045": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 4,
+     "note": "처음 보는 분수 쌍에서 그림으로 이유를 설명한다는 성공 기준과 직결되고 25명 기준 집계 가능. 학생 출제 쌍의 난이도 편차는 위험.",
+     "total": 84.0
+    },
+    "I0342": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 3,
+     "note": "가운데 문항만 예측이 깨지게 한 배치가 좋다. 3세트 접기는 종이와 시간 부담이 있고 5등분 접기는 3학년에게 어렵다.",
+     "total": 75.0
+    },
+    "I0026": {
+     "contribution": 5,
+     "evidence": 5,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 5,
+     "note": "분자·분모 따로 더하기 오류를 답을 몸으로 아는 문제로 학생 스스로 반증하게 한다. 목표 오류를 직접 겨냥하고 X표와 이유 문장으로 판별 가능.",
+     "total": 93.0
+    },
+    "I0230": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 5,
+     "note": "속임수 설계로 단위의 역할을 능동적으로 발견하는 독창적 안. 지시가 3학년에게 모호할 수 있고 덧셈 연결과 집계가 느슨함.",
+     "total": 70.0
+    },
+    "I0660": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "분류 뒤 그려 더해 보며 묶음을 바꾸는지 셀 수 있다. 다만 1/2+1/3+1/4 그리기는 3학년에게 과하고 좌절 위험.",
+     "total": 67.0
+    },
+    "I0502": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 2,
+     "note": "표현과 이해를 가르는 진단 설계는 타당하나 선택지 '나'가 답을 노출하고 다음 날 확인이 필요해 한 차시 범위를 벗어난다.",
+     "total": 59.0
+    },
+    "I0694": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "틀린 규칙을 기계에 외재화해 예측하고 그림으로 대조한다. 두 집계가 분리되고 준비물이 없다. 5/12와 5/6 비교도 같은 분모 차시에 맞음.",
+     "total": 83.0
+    },
+    "I0165": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "세 번째 띠를 다시 접는 시행착오가 단위 맞추기 발견을 행동으로 보여준다. 1인당 띠 3개와 붙이기로 준비·시간 부담이 있음.",
+     "total": 77.0
+    },
+    "I0184": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 5,
+     "note": "단위 없는 보고가 실패하는 경험과 이후 '몇 분의 1짜리'의 자발적 사용 집계가 강하다. 25명을 4인 모둠으로 나누면 남고 역할 관리가 복잡함.",
+     "total": 79.0
+    },
+    "I0663": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "지시문을 '한꺼번에 셀 수 있는 것'으로 바꾼 분단 간 비교는 판별력이 있으나, 활동이라기보다 문구 조정이고 표본이 작다.",
+     "total": 67.0
+    },
+    "I0030": {
+     "contribution": 4,
+     "evidence": 5,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "2/5 오류의 근원인 전체가 바뀌는 문제를 자기 그림에서 드러낸다. 다만 전체를 표시하라는 교사 발문 의존이 크고 25명 개별 확인이 어렵다.",
+     "total": 81.0
+    },
+    "I0234": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "동전 환전 유추가 친숙하고 새 쌍(1/2과 1/8)으로 전이를 확인한다. 다만 '환전 후에야 세라'는 지시가 절차를 미리 알려 줘 자기 발견성이 약해짐.",
+     "total": 81.0
+    },
+    "I0043": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "틀린 생각의 주인을 교사로 옮겨 오개념을 안전하게 검사한다. 전후 인원과 반박 근거 종류를 기록할 수 있고 이면지만 필요.",
+     "total": 83.0
+    },
+    "I0050": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "같은 분모 합치기에서 짝의 8등분과 충돌한 뒤 스스로 한 번 더 접어 해결한다. 종이 1장으로 전원 참여, 관찰 행동이 명확. 순회 확인 부담은 있음.",
+     "total": 86.0
+    },
+    "I0341": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "전원이 움직이며 같은 등분끼리만 셀 수 있음을 체험한다. 3등분 접기 정확도, 이동 중 소란, 25명 발화 관찰의 어려움이 약점.",
+     "total": 73.0
+    },
+    "I0072": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 4,
+     "note": "같은 전체라는 전제를 드러내는 좋은 모순이지만 교사 시범과 문답 중심이라 전원 참여가 약하고, 단위 맞추기 자체보다는 주변 개념.",
+     "total": 73.0
+    },
+    "I0219": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "조각 수와 양의 역전을 학생이 직접 그려 만든다. 등분 수 차이와 문장으로 판별 가능하나 덧셈으로의 연결이 빠져 있다.",
+     "total": 75.0
+    },
+    "I0562": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "짝 다툼에서 다시 나누기를 스스로 제안하게 하고 새 쌍으로 설명 인원을 센다. 공책만 필요. 비교 중심이라 덧셈 연결은 보완 필요.",
+     "total": 81.0
+    },
+    "I0232": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "동전 2개=200원 반박을 분수로 옮기되 교사가 이유를 말하지 않는다. 준비물 없고 공책 기록으로 25명 집계 가능. 유추 전이가 일부에 그칠 위험.",
+     "total": 83.0
+    },
+    "I0462": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "개수는 같고 높이가 다른 충돌은 명확하나, 블록에서 분수로 넘어가는 단계가 간접적이고 곧바로 같은 분모로 가서 충돌 활용이 약함.",
+     "total": 70.0
+    },
+    "I0065": {
+     "contribution": 4,
+     "evidence": 5,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "답을 미리 공개해 선행학습 학생의 답 외치기를 무력화하고, 분모를 왜 안 더하는지에 집중시킨다. '규칙이라서'와 크기 표시를 구별해 셈.",
+     "total": 88.0
+    },
+    "I0098": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "소극 학생의 첫 발화를 확보하는 구조는 근거가 있으나 절차가 복잡하고, 순회하며 13쌍의 첫 발화를 모두 듣기는 어렵다.",
+     "total": 65.0
+    },
+    "I0029": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "예상-확인 기록틀은 오개념을 남기는 데 유용하나 어떤 문제로 충돌을 일으킬지는 비어 있어 발견 자체는 다른 활동에 의존한다.",
+     "total": 70.0
+    },
+    "I0425": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "같은 분모 범위 안에서 규칙 답과 그림 답이 세 번 연속 어긋나 전원이 오류를 체감하나, '왜 단위인가'까지는 추가 질문이 필요하다.",
+     "total": 83.0
+    },
+    "I0410": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "숫자 없는 한 문장은 일반화 여부를 잘 드러내는 정리 도구이지만 발견을 일으키는 활동은 아니다.",
+     "total": 70.0
+    },
+    "I0386": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "달래기 설정이 같은 단위로 바꿔 말하기를 유도하고 분류 기준도 뚜렷하나, 크기 비교에 머물러 덧셈과의 연결이 약하다.",
+     "total": 72.0
+    },
+    "I0515": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "말이 느린 학생도 번호와 물음표로 판단을 보일 수 있어 다수 도달 확인에 유리하며 준비물이 없다. 다만 그림 정확도에 따라 판독이 흔들릴 수 있다.",
+     "total": 81.0
+    },
+    "I0034": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "어림과 계산의 충돌은 오류 자각에 좋으나 3학년 초입 학생의 어림 능력에 의존하고 단위 이유로 직접 이어지지 않는다.",
+     "total": 63.0
+    },
+    "I0383": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "두 판 대조로 '똑같이 나눴는지'라는 조건을 학생이 직접 분리하며 같은 분모 차시에 맞고 전원이 기록한다.",
+     "total": 83.0
+    },
+    "I0032": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "같은 양인데 답이 달라진다는 모순 논증은 강력하나 동치분수와 7분모가 처음 배우는 3학년에게 버겁고 틀린 규칙을 먼저 시켜야 한다.",
+     "total": 62.0
+    },
+    "I0153": {
+     "contribution": 2,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "리듬으로 개수와 길이를 분리하는 발상은 신선하고 준비물이 없으나 분수 덧셈으로의 전이가 멀고 박 길이 지각이 부정확할 수 있다.",
+     "total": 54.0
+    },
+    "I0368": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "고르지 않은 보폭 판정은 전원 응답을 한눈에 확인하게 하지만 수직선 표상이 3학년에게 낯설 수 있고 덧셈보다 등분 개념 확인에 가깝다.",
+     "total": 67.0
+    },
+    "I0509": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "세기가 끊기는 경험에서 큰 조각을 갈라 다시 세는 해결까지 학생이 찾게 해 단위 맞추기의 이유와 방법을 함께 겪는다. 1/2과 1/4 관계라 접근이 쉽다.",
+     "total": 86.0
+    },
+    "I0477": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "항상/가끔/절대 판정은 수준차를 흡수하고 '크기가 같을 때'라는 조건을 학생 말로 끌어내나, 느린 학생은 예 하나에서 멈출 위험이 있다.",
+     "total": 75.0
+    },
+    "I0238": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "분모 더하기 오류를 돈의 말로 옮겨 우스꽝스러움을 스스로 짚게 하며 준비물이 없다. 다만 전원 참여 구조가 명시되지 않았고 비유 전이는 가설이다.",
+     "total": 83.0
+    },
+    "I0506": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "합창 세기가 저절로 끊기는 순간을 교사 설명 없이 만들고 전원이 이유를 한 문장으로 쓴다. 3분, 칠판만으로 가능하나 합창 속 개별 판단이 묻힐 수 있다.",
+     "total": 89.0
+    },
+    "I0066": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "흔한 오류 2/8을 종이 접기로 겹쳐 반박하게 하고 새 오류 전이까지 확인한다. 쪽지와 접기 정확도 부담은 작게 있다.",
+     "total": 80.0
+    },
+    "I0025": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 2,
+     "added": 3,
+     "note": "답이 더한 수보다 작다는 모순은 설득력 있으나 띠를 3등분·5등분으로 접어 칠하는 것이 3학년에게 어렵고 다른 분모 중심이다.",
+     "total": 61.0
+    },
+    "I0096": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 5,
+     "feasible": 4,
+     "added": 3,
+     "note": "20명 기준의 진행/되돌아가기 판정이 명확해 다수 도달 확인에 뛰어나지만 발견 활동이 아니라 점검 장치다.",
+     "total": 71.0
+    },
+    "I0577": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "1/6을 칠하려면 선을 더 그을 수밖에 없어 행동 자체가 단위 맞추기가 된다. 다만 통분에 가까워 차시 범위를 넘고 3등분 그림이 부정확할 수 있다.",
+     "total": 75.0
+    },
+    "I0214": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "그릴 수 없는 분모로 단위와 개수를 분리하는지 보는 출구 과제로, 33/200 오류 수까지 세어 판별력이 좋으나 본 활동은 막연하다.",
+     "total": 70.0
+    },
+    "I0270": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 2,
+     "added": 4,
+     "note": "재료를 통일해야 하는 필요가 자연스럽게 생기지만 4등분·8등분 조각 세트 준비와 모둠 관리 부담이 크고 무임승차 가능성이 있다.",
+     "total": 65.0
+    },
+    "I0212": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "교사가 규칙을 말하지 않고 절차형과 이유형 문장을 분류하는 정리는 판별에 유용하나 발견을 일으키는 원리는 담고 있지 않다.",
+     "total": 70.0
+    },
+    "I0038": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "이면지를 찢어 나눠 가지며 공평함에서 합쳐 보고하기로 이어져 '두 조각'이라는 말의 한계를 전원이 겪는다. 3/4으로 바꿔 말하기까지는 교사 발문이 필요할 수 있다.",
+     "total": 83.0
+    },
+    "I0379": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 4,
+     "note": "계산이 아닌 문장의 모호함을 고쳐 쓰게 해 단위 없는 개수의 무의미함을 드러낸다. 세 갈래 분류가 명확하고 준비물이 없다.",
+     "total": 83.0
+    },
+    "I0237": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "종류와 개수 두 칸 영수증은 분모 유지를 잘 구조화하지만 틀이 답을 미리 정해 줘 스스로 부딪히는 충돌이 약하다.",
+     "total": 66.0
+    },
+    "I0730": {
+     "contribution": 2,
+     "evidence": 2,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "'아직 모르지만 범위는 안다'는 태도는 가치 있으나 다른 분모 어림이 중심이라 단위를 맞추는 이유의 발견과는 거리가 있다.",
+     "total": 52.0
+    }
+   }
+  }
+ },
+ "avg": {
+  "I0024": {
+   "contribution": 4.5,
+   "evidence": 4.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 87.5
+  },
+  "I0025": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 2.0,
+   "added": 3.5,
+   "total": 65.0
+  },
+  "I0477": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 77.5
+  },
+  "I0506": {
+   "contribution": 4.5,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 86.0
+  },
+  "I0509": {
+   "contribution": 5.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 86.0
+  },
+  "I0562": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.5,
+   "total": 80.5
+  },
+  "I0570": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 79.5
+  },
+  "I0026": {
+   "contribution": 5.0,
+   "evidence": 4.5,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 4.5,
+   "total": 91.0
+  },
+  "I0141": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 77.5
+  },
+  "I0029": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 75.5
+  },
+  "I0066": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 3.5,
+   "total": 79.0
+  },
+  "I0098": {
+   "contribution": 3.0,
+   "evidence": 3.5,
+   "discriminate": 3.0,
+   "feasible": 3.0,
+   "added": 3.0,
+   "total": 62.5
+  },
+  "I0342": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 3.5,
+   "added": 3.0,
+   "total": 74.0
+  },
+  "I0553": {
+   "contribution": 4.5,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.5,
+   "total": 83.5
+  },
+  "I0660": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 3.5,
+   "total": 73.5
+  },
+  "I0300": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 72.5
+  },
+  "I0680": {
+   "contribution": 3.0,
+   "evidence": 3.5,
+   "discriminate": 4.5,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 71.5
+  },
+  "I0028": {
+   "contribution": 5.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 89.0
+  },
+  "I0031": {
+   "contribution": 5.0,
+   "evidence": 4.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 91.5
+  },
+  "I0038": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 82.0
+  },
+  "I0050": {
+   "contribution": 5.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 86.0
+  },
+  "I0232": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 83.0
+  },
+  "I0462": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.5,
+   "total": 75.0
+  },
+  "I0475": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 79.0
+  },
+  "I0032": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 3.0,
+   "feasible": 3.0,
+   "added": 4.0,
+   "total": 67.5
+  },
+  "I0052": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 3.0,
+   "feasible": 3.5,
+   "added": 4.0,
+   "total": 74.5
+  },
+  "I0341": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.0,
+   "feasible": 3.0,
+   "added": 4.0,
+   "total": 70.5
+  },
+  "I0480": {
+   "contribution": 5.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 5.0,
+   "total": 88.0
+  },
+  "I0195": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 2.5,
+   "added": 4.0,
+   "total": 70.0
+  },
+  "I0039": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.5,
+   "total": 78.0
+  },
+  "I0096": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 5.0,
+   "feasible": 4.5,
+   "added": 3.0,
+   "total": 78.0
+  },
+  "I0202": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 5.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 87.0
+  },
+  "I0214": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.5,
+   "total": 69.5
+  },
+  "I0218": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.5,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 85.0
+  },
+  "I0379": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 83.0
+  },
+  "I0425": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.5,
+   "total": 80.5
+  },
+  "I0449": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 63.0
+  },
+  "I0495": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.0,
+   "total": 68.5
+  },
+  "I0698": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 5.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 84.0
+  },
+  "I0230": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 3.5,
+   "added": 5.0,
+   "total": 73.5
+  },
+  "I0184": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 3.0,
+   "added": 4.5,
+   "total": 78.0
+  },
+  "I0228": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 3.0,
+   "added": 4.0,
+   "total": 74.5
+  },
+  "I0577": {
+   "contribution": 4.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 80.5
+  },
+  "I0083": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 75.5
+  },
+  "I0212": {
+   "contribution": 3.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 72.5
+  },
+  "I0234": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.5,
+   "total": 78.0
+  },
+  "I0368": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 3.0,
+   "total": 68.5
+  },
+  "I0492": {
+   "contribution": 3.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 74.0
+  },
+  "I0045": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 5.0,
+   "feasible": 4.0,
+   "added": 3.5,
+   "total": 83.0
+  },
+  "I0088": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 5.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 84.0
+  },
+  "I0099": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 3.0,
+   "added": 3.5,
+   "total": 68.5
+  },
+  "I0516": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 3.0,
+   "added": 4.0,
+   "total": 66.0
+  },
+  "I0694": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.5,
+   "added": 4.0,
+   "total": 76.0
+  },
+  "I0119": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 3.5,
+   "added": 4.0,
+   "total": 74.0
+  },
+  "I0165": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 3.0,
+   "added": 4.0,
+   "total": 77.0
+  },
+  "I0270": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 2.5,
+   "added": 4.0,
+   "total": 71.0
+  },
+  "I0016": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 3.5,
+   "added": 4.0,
+   "total": 63.5
+  },
+  "I0030": {
+   "contribution": 4.0,
+   "evidence": 4.5,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 80.5
+  },
+  "I0034": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.5,
+   "total": 64.0
+  },
+  "I0043": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 4.5,
+   "added": 3.5,
+   "total": 73.0
+  },
+  "I0065": {
+   "contribution": 4.0,
+   "evidence": 4.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 84.5
+  },
+  "I0134": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 72.5
+  },
+  "I0140": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 83.0
+  },
+  "I0219": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 76.5
+  },
+  "I0222": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 77.5
+  },
+  "I0225": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 75.5
+  },
+  "I0237": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 66.0
+  },
+  "I0238": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 83.0
+  },
+  "I0247": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 4.0,
+   "added": 3.5,
+   "total": 71.5
+  },
+  "I0253": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 77.5
+  },
+  "I0346": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 79.0
+  },
+  "I0363": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 66.0
+  },
+  "I0377": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 74.0
+  },
+  "I0378": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 3.0,
+   "feasible": 4.5,
+   "added": 4.0,
+   "total": 75.0
+  },
+  "I0383": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 82.0
+  },
+  "I0384": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 74.5
+  },
+  "I0386": {
+   "contribution": 3.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 4.0,
+   "total": 77.5
+  },
+  "I0410": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 70.0
+  },
+  "I0423": {
+   "contribution": 4.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 79.5
+  },
+  "I0431": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 66.0
+  },
+  "I0164": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 66.0
+  },
+  "I0505": {
+   "contribution": 2.0,
+   "evidence": 3.0,
+   "discriminate": 5.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 68.0
+  },
+  "I0494": {
+   "contribution": 2.0,
+   "evidence": 3.0,
+   "discriminate": 5.0,
+   "feasible": 3.5,
+   "added": 3.0,
+   "total": 63.5
+  },
+  "I0498": {
+   "contribution": 2.5,
+   "evidence": 4.0,
+   "discriminate": 4.5,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 75.0
+  },
+  "I0657": {
+   "contribution": 3.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 69.5
+  },
+  "I0072": {
+   "contribution": 3.0,
+   "evidence": 3.5,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 69.5
+  },
+  "I0312": {
+   "contribution": 2.0,
+   "evidence": 2.0,
+   "discriminate": 3.0,
+   "feasible": 3.0,
+   "added": 4.0,
+   "total": 51.0
+  },
+  "I0502": {
+   "contribution": 2.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 2.5,
+   "total": 60.0
+  },
+  "I0515": {
+   "contribution": 3.5,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 78.0
+  },
+  "I0084": {
+   "contribution": 2.5,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 4.5,
+   "added": 3.0,
+   "total": 63.5
+  },
+  "I0503": {
+   "contribution": 2.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 61.0
+  },
+  "I0496": {
+   "contribution": 2.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 64.0
+  },
+  "I0500": {
+   "contribution": 2.5,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 66.5
+  },
+  "I0725": {
+   "contribution": 4.0,
+   "evidence": 4.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 82.5
+  },
+  "I0153": {
+   "contribution": 2.0,
+   "evidence": 2.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 4.0,
+   "total": 54.0
+  },
+  "I0730": {
+   "contribution": 2.5,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.5,
+   "total": 61.0
+  },
+  "I0547": {
+   "contribution": 2.0,
+   "evidence": 4.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 62.0
+  },
+  "I0663": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 3.5,
+   "added": 3.0,
+   "total": 65.5
+  },
+  "I0123": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 63.0
+  },
+  "I0656": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.5,
+   "total": 71.0
+  }
+ },
+ "finals": [
+  "I0031",
+  "I0026",
+  "I0028",
+  "I0480",
+  "I0024",
+  "I0202",
+  "I0050",
+  "I0509",
+  "I0506",
+  "I0218",
+  "I0065",
+  "I0088",
+  "I0698",
+  "I0553",
+  "I0045",
+  "I0140",
+  "I0232",
+  "I0238",
+  "I0379",
+  "I0725",
+  "I0038",
+  "I0383",
+  "I0577",
+  "I0425"
+ ]
+}

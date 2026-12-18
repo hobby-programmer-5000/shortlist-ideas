@@ -1,0 +1,82 @@
+{
+ "K001": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "어림 직관으로 3/8의 모순을 스스로 잡게 하고 준비물 0·전원 참여이나, 원 그림에서 3/8을 정확히 표시하기 어렵고 '왜 단위인가'까지는 모둠 토론에 의존한다."
+ },
+ "K002": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "접힌 금으로 전체 8칸이 유지됨을 몸으로 확인하지만 같은 단위만 다뤄 단위가 다르면 못 센다는 충돌이 없고, 판별도 수업 중 쌍에 한정된다."
+ },
+ "K003": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "25조각은 세지만 양은 말 못 하는 경험이 단위 필요성을 직접 드러내고 홀수 문제도 없으나, 덧셈 식·분모 덧셈 오류와의 연결과 새 분수 쌍 판별이 느슨하다."
+ },
+ "K004": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "말 없이 전원의 판단을 새 그림으로 가르는 판별 도구로는 뛰어나나, 깨달음을 일으키는 활동이라기보다 정리 단계 확인에 가깝다."
+ },
+ "K005": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "반+반=반이라는 모순이 3학년에게 선명하고 종이 한 장으로 끝나며 1/3+1/3 전이 확인도 있으나, 규칙이 틀렸다는 것에서 왜 단위인가로 넘어가는 다리가 약하다."
+ },
+ "K006": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "쓸 수 있는 짝과 못 쓰는 짝의 대비가 교실에 자연히 생겨 단위를 맞출 이유를 학생이 제안하게 되나, 3등분 접기 난이도와 교사 짝 부담, 새 쌍 확인의 부재가 약점이다."
+ },
+ "K007": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 5,
+  "feasible": 3,
+  "added": 4,
+  "note": "목표 오류 3/8을 직접 겨냥해 조각 크기 차이를 눈으로 보게 하고 새 쌍 2/6+3/6 설명까지 확인하나, '네 번 접어 8칸'은 오기(세 번)이고 종이 2장·모둠 편성으로 시간이 빠듯하다."
+ },
+ "K008": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "'칠분의 일 몇 개'라는 말 구조로 단위를 세는 대상으로 붙잡게 하고 앞뒤 비교가 가능하나, 교사가 틀을 주는 방식이라 스스로 부딪히는 갈등이 약하고 순서 효과가 섞인다."
+ },
+ "K009": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "전체가 다르면 같은 1/4도 크기가 다름을 겪게 하는 드문 관점이지만, 첫 도입 차시의 핵심인 분모 덧셈 오류와는 한 걸음 떨어져 있고 3학년에게 혼란을 더할 수 있다."
+ },
+ "K010": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "전체를 둘로 보아 분모를 더하는 원인을 정확히 겨냥하고 띠 개수와 오류의 대조가 가능하나, 띠 하나를 지시하는 교사 주도라 자기 발견이 약하고 교과서 방식과 가깝다."
+ }
+}

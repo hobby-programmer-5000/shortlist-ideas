@@ -1,0 +1,25 @@
+{
+ "scenario": "D02-A",
+ "task": "초등학교 3학년 분수 덧셈을 처음 배우는 수업에서 학생들이 왜 단위를 맞춰야 하는지 스스로 깨달을 수 있는 활동 아이디어를 찾아줘. 꼭 지킬 조건: 40분 수업, 준비물 최소화, 학생 25명.",
+ "scale": "full",
+ "config": {
+  "batches": 40,
+  "per_batch": 25,
+  "ledger": 1000,
+  "top": 80,
+  "rescue": 20,
+  "finals": 24,
+  "final": 10,
+  "score_chunk": 40,
+  "judge_chunk": 25
+ },
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "seed": 20261219,
+ "fake": false,
+ "supplement_rounds": 2,
+ "merge": "sequential",
+ "reused_from": "haiku-full",
+ "discovery_sha256": "07e944aeec7fb90fcfa9a7b3e7c18b7458bff8adfcff7e6071dee7e605e6390c",
+ "started": "2026-12-19T03:44:27+0900"
+}

@@ -1,0 +1,362 @@
+{
+ "I0184": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "조각 수만 보고해 예상이 빗나가는 충돌이 단위 필요성을 직접 겨냥하고 전원이 참여한다. 관찰 지표도 구체적이다.",
+  "chunk": 14
+ },
+ "I0612": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "첫 답을 보존하는 보조 장치다. 발견 자체를 일으키지는 않지만 성찰 문장은 분류할 수 있다.",
+  "chunk": 14
+ },
+ "I0197": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "바꿔 말하기로 단위 맞추기를 유도한다. 조각 세트 준비가 필요하고 1/8과 이분모는 3학년에게 다소 어렵다.",
+  "chunk": 14
+ },
+ "I0094": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "그림 전달로 이해를 확인하는 구조다. 차례를 기다리는 학생이 생기고 발견보다 점검에 가깝다.",
+  "chunk": 14
+ },
+ "I0558": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "조각 크기가 등분 수를 담는다는 단위분수 감각을 준다. 덧셈에서 단위를 맞추는 이유로는 간접적이다.",
+  "chunk": 14
+ },
+ "I0424": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "'더해도 더해도 절반'이라는 반복 모순이 강한 반례다. 다만 틀린 규칙을 교사가 먼저 제시해야 한다.",
+  "chunk": 14
+ },
+ "I0002": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "준비물 없이 대표 오류를 크기 모순으로 반박하게 한다. 전체 문답이라 25명 전원의 도달은 따로 확인해야 한다.",
+  "chunk": 14
+ },
+ "I0519": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "충돌이 뚜렷한 쌍부터 배열하고 전원 신호를 쓴다. 과반이 먼저 외치는 시점을 기록할 수 있으나 이분모가 섞여 있다.",
+  "chunk": 14
+ },
+ "I0593": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "둘러보기 활동의 관찰 질문 보조안이라 단독으로는 불완전하다. 답 차이와 연결 짓는지는 불확실하다.",
+  "chunk": 14
+ },
+ "I0333": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "교과서만으로 역추리를 할 수 있다. 같은 등분으로 그리는지는 보이지만 단위 충돌이 약하다.",
+  "chunk": 14
+ },
+ "I0465": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "공통 단위의 싹을 틔우는 좋은 발상이다. 다만 통분 전 단계로 3학년 첫 차시 범위를 넘을 위험이 있고 모눈이 필요하다.",
+  "chunk": 14
+ },
+ "I0441": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "동생 역할의 질문이 단위 필요성을 직접 겨냥한다. 짝 활동으로 전원이 참여하고 공책 그림으로 확인할 수 있다.",
+  "chunk": 14
+ },
+ "I0432": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "반례를 표로 모아 분모가 변하지 않는다는 점을 학생이 문장으로 만든다. 일반화 단계로 유효하고 이유를 덧붙인 학생 수를 셀 수 있다.",
+  "chunk": 14
+ },
+ "I0724": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "가정 연계 과제의 형평성을 보완하는 안이다. 40분 수업 안의 발견과는 거리가 멀다.",
+  "chunk": 14
+ },
+ "I0065": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "답을 공개해 선행 학생의 답 외치기를 무력화하고 이유 설명으로 과제를 바꾼다. 설명 그림을 분류할 수 있다.",
+  "chunk": 14
+ },
+ "I0551": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "덜어 내기에서도 칸 크기 때문에 막힌다는 점을 경험한다. 덧셈 첫 차시에는 곁가지이고 조작 설명이 복잡하다.",
+  "chunk": 14
+ },
+ "I0004": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "사과·연필 유추는 준비물이 없다. 그러나 '종류'와 '크기'의 차이로 유추가 어긋날 수 있고 전체 문답 형태다.",
+  "chunk": 14
+ },
+ "I0581": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "속도 차이를 재반박 예상으로 흡수한다. 크기 개념에 집중하지만 덧셈과의 연결은 간접적이다.",
+  "chunk": 14
+ },
+ "I0560": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "3개와 5개로 갈리는 충돌이 기준 단위의 필요를 잘 드러낸다. 다만 충돌이 우연히 생겨야 해서 연출할 설계가 필요하다.",
+  "chunk": 14
+ },
+ "I0104": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "정보 분할로 나눈 수가 필요하다는 점을 드러낸다. 좌석 방향 관리가 번거롭고 한쪽만 보게 하는 것이 허술할 수 있다.",
+  "chunk": 14
+ },
+ "I0377": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "이야기와 전원 판정으로 '조각 크기가 같으냐'는 질문을 학생이 만들게 한다. 준비물이 없고 수를 셀 수 있다.",
+  "chunk": 14
+ },
+ "I0654": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "풀지 않고 분류해 분모 기준을 스스로 찾게 한다. 다만 기준이 숫자 모양에 머물 위험이 있다.",
+  "chunk": 14
+ },
+ "I0389": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "애매한 예로 '같은 조각'의 뜻을 크기로 정교화한다. 정리 단계에서 유효하고 문장 변화를 기록할 수 있다.",
+  "chunk": 14
+ },
+ "I0534": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "시간과 분 같은 일상 단위 유추다. 말 중심이라 전원 참여와 분수 그림으로의 전이가 약할 수 있다.",
+  "chunk": 14
+ },
+ "I0456": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "전원이 동시에 답을 들어 답이 모일 때와 갈릴 때의 대비를 본다. 다만 '4분의 1시간'은 3학년에게 부담일 수 있다.",
+  "chunk": 14
+ },
+ "I0200": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "발견 활동이 아니라 평가 장치다. 그러나 새 쌍에서 개인별로 설명하게 해 1단계 판정 기준과 정확히 일치한다.",
+  "chunk": 14
+ },
+ "I0191": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "네 가지 증거 역할로 전원이 책임지고 새 오답을 개인별로 판정한다. 수직선과 도구 안내에 시간 부담이 있다.",
+  "chunk": 14
+ },
+ "I0486": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 4,
+  "note": "라인이 멈추는 장면은 인상적이다. 그러나 역할극 운영이 복잡하고 대기 학생이 생기며 40분 안에 끝내기 어려울 위험이 있다.",
+  "chunk": 14
+ },
+ "I0570": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "판 수로 투표한 뒤 띠를 그려 보면 승패가 뒤집혀 강한 충돌이 생긴다. 공책만 쓰고 전원이 참여하며 판정을 바꾼 학생 수를 셀 수 있다.",
+  "chunk": 14
+ },
+ "I0061": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "학생이 규칙을 스스로 만드는 놀이라 발견 성격이 강하다. 조각 준비가 필요하고 다툼이 실제로 생길지는 불확실하다.",
+  "chunk": 14
+ },
+ "I0629": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "동전 유추는 500원 1개와 100원 2개처럼 단위 구조가 분수 조각과 잘 대응한다. 다만 비교 조건을 관찰하는 방법이 모호하다.",
+  "chunk": 14
+ },
+ "I0299": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "어림 논쟁에서 '똑같이 나눴는가'라는 기준을 끌어낸다. 논쟁이 그림 솜씨로 흐를 위험이 있고 덧셈과의 연결은 간접적이다.",
+  "chunk": 14
+ },
+ "I0033": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "이면지 띠 접기로 2/5 예상을 직접 반증한다. 삼등분과 오등분 접기가 부정확할 수 있고 이분모를 다룬다.",
+  "chunk": 14
+ },
+ "I0344": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "두 컷 그림에서 전체 칸 수가 4인지 8인지로 오개념을 분류하기 쉽다. 표현 과제라 충돌 경험은 약하다.",
+  "chunk": 14
+ },
+ "I0435": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "세 번 그린 그림의 변화로 이해가 정교해지는 과정을 추적한다. 발견을 일으키기보다 기록하는 장치이고 시간이 든다.",
+  "chunk": 14
+ },
+ "I0533": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "소리로 단위를 구분해 '손뼉 몇, 발 몇'으로 보고하게 한다. 참신하고 전원이 참여하지만 크기 개념이 빠져 종류 구분에 그칠 수 있다.",
+  "chunk": 14
+ },
+ "I0039": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "전원의 답 분포를 활동 전후로 비교하고 각자 자기 답을 그림으로 검증한다. 준비물이 최소이고 변화를 측정하기에 뛰어나다.",
+  "chunk": 14
+ },
+ "I0545": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "접은 금의 점을 맞대어 단위가 호환되는지를 발견한다. 동치와 통분 쪽에 가까워 첫 차시의 초점에서 벗어난다.",
+  "chunk": 14
+ },
+ "I0216": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "출구 쪽지로 헷갈림을 유형별로 집계한다. 평가 도구로는 유용하지만 발견 활동은 아니다.",
+  "chunk": 14
+ },
+ "I0496": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "확신도 별로 오개념에 대한 확신과 찍기를 구분한다. 진단을 보조하는 안이고 발견에는 직접 기여하지 않는다.",
+  "chunk": 14
+ }
+}

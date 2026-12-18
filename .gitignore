@@ -1,1 +1,5 @@
 .loop-engineering/
+tests/full_scale/runs/*/calls/*
+!tests/full_scale/runs/*/calls/rejudge__*.json
+!tests/full_scale/runs/*/calls/finals__*_[34]_*.json
+!tests/full_scale/runs/*/calls/compare__*.json

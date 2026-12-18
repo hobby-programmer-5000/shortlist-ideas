@@ -1,0 +1,202 @@
+{
+ "K001": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "목적을 묻는 도입이라 절차 암기 대신 이유를 끌어내며, 목적 진술 여부로 판별할 수 있으나 근거는 관찰 전 가설이다."
+ },
+ "K002": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "종료 쪽지로 전체 이해를 빠르게 확인하지만 수업 중 개념 형성은 직접 돕지 못하고, 수업 전 기록과의 비교가 가능하다."
+ },
+ "K003": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "오답 1/2+1/3=2/5를 보고 이유를 찾게 해 단위 원리를 직접 끌어내며, 새 문제 반복 여부로 전이를 확인할 수 있다."
+ },
+ "K004": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "답의 단위를 말하게 하는 방식이 단위 이유와 연결되지만, 단위를 맞추는 이유를 직접 드러내는 장면은 약하다."
+ },
+ "K005": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "교사가 보인 오답을 학생이 단위 이유로 반박하게 해 절차 용어와 개념 설명을 구별할 수 있으나 K003과 원리가 겹친다."
+ },
+ "K006": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "계산 정답과 단위 이유 문장을 분리해 학생별로 대조할 수 있어 판별력이 높고, 세 문제라는 범위는 40분에 맞는다."
+ },
+ "K007": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 양을 다른 분모로 적게 해 분모가 세는 단위라는 점을 드러내나 학생이 어려워할 위험이 있고 판별 기준이 다소 모호하다."
+ },
+ "K008": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 이름으로 부를 조건을 묻는 발문이 단위 개념을 말로 정리하게 하며, 새 분수 쌍에 같은 방식으로 적용하는지 확인할 수 있다."
+ },
+ "K009": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "틀린 합을 피자 조각으로 비교해 1을 넘는지 판단하게 하지만 조각 준비가 필요하고 단위 이유로 바로 이어지지 않을 수 있다."
+ },
+ "K010": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "분모를 그대로 더한 풀이의 오류를 한 문장으로 쓰게 해 조각 크기나 같은 단위 표현이 나오는지 분류할 수 있다."
+ },
+ "K011": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "두 방향으로 접어 칸 크기가 다름을 몸으로 확인하게 하며 종이만 있으면 되지만 접기 정확도에 따라 시간이 걸릴 수 있다."
+ },
+ "K012": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "문장 틀을 뗀 새 쌍에서 이유를 다시 쓰게 해 틀 의존 여부를 가리므로 전이 판별이 명확하다."
+ },
+ "K013": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 단위 식과 다른 단위 식을 대비시켜 차이를 분모로 지목하는지 보게 하지만 지목 분류의 신뢰도는 중간 정도이다."
+ },
+ "K014": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 2,
+  "note": "수업 목표인 새 분수 쌍 전이를 직접 재는 확인 장면이라 기여와 판별은 높으나 독립된 활동이라기보다 점검 과제에 가깝다."
+ },
+ "K015": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "1/2과 1/4 분할을 겹쳐 경계가 어긋나는 것을 그림으로 보게 해 공통 분모 필요를 드러내지만 25명 모두의 그림 작업에 시간이 든다."
+ },
+ "K016": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "더할 수 있다와 없다를 판정하게 해 계산보다 분모 같음 기준을 묻는 질문에 집중하게 하며 이유 문장으로 판별 가능하다."
+ },
+ "K017": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "학생들이 오답 이유를 스스로 묶어 단위 범주가 떠오르게 하는 집단 분류이나 범주 형성이 교사 유도에 좌우될 수 있다."
+ },
+ "K018": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "짝 토의로 틀린 식의 패턴을 묶게 하지만 틀린 식 카드 준비가 필요하고 개별 이유 기록을 따로 확인해야 한다."
+ },
+ "K019": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "학생마다 띠를 다르게 나눠 칸 수 차이를 보게 하나 띠 준비가 많고 단위 맞추기 이유와의 연결은 간접적이다."
+ },
+ "K020": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "말이 되는 경우를 그림 카드로 고르게 해 같은 조각 조건을 찾게 하지만 카드 제작 준비가 필요하다."
+ },
+ "K021": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "인과 표현을 세는 것은 측정 방법일 뿐 학생의 이해를 키우는 활동이 아니어서 기여가 낮다."
+ },
+ "K022": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "오답을 두 조각 이야기로 읽어 주어 서로 다른 크기를 더한 어색함을 드러내며 따라 읽기와 이해를 구별해야 한다."
+ },
+ "K023": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "말하기 어려운 학생도 카드로 이유를 쓰게 해 참여 범위를 넓히고 카드 수와 정확도를 기록할 수 있다."
+ },
+ "K024": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "그림 없이 조각 이름을 말로 붙여 같은 이름으로 묶지 못하는 이유를 언어로 드러내며 준비물이 거의 없다."
+ },
+ "K025": {
+  "contribution": 5,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "2등분과 3등분 띠를 겹쳐 접힌 선이 맞지 않는 것을 몸으로 확인하게 하며 종이만으로 25명이 함께할 수 있다."
+ }
+}

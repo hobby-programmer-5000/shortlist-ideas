@@ -1,0 +1,202 @@
+{
+ "K026": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 분수를 다르게 나눈 두 그림을 비교해 칸 수 차이를 찾는 활동이라 단위 이유에 직접 닿으며, 종이만 있으면 되고 세기 관찰이 가능하다."
+ },
+ "K027": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "틀린 풀이의 이유를 고르고 쓰게 하므로 설명 능력을 판별할 수 있고 준비물이 적으나, 선수지식이 낮으면 객관식 찍기가 생길 수 있다."
+ },
+ "K028": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "전체 기준으로 조각 크기를 비교하는 방식은 근거가 있으나 단위 이유 설명을 직접 끌어내지 못해 판별력이 약하다."
+ },
+ "K029": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "분자를 가린 조건과 공개 후 손 바꿈을 비교해 분모를 조각 크기 신호로 읽는지 확인할 수 있으며 종이 가리개 정도면 된다."
+ },
+ "K030": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "흔한 오답 2/5를 학생이 직접 고치게 하고 이유를 말하게 하므로 목표와 근거가 잘 맞고 칠판만 있으면 된다."
+ },
+ "K031": {
+  "contribution": 4,
+  "evidence": 2,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "그림 없이 쓴 설명에 같은 크기 나눔이 드러나는지로 판별할 수 있으나 그림 없는 설명의 실제 효과는 관찰되지 않았다."
+ },
+ "K032": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "분자끼리 더한 예측과 실제 조각 수의 차이를 학생이 말하게 하는 설계로 판별 방법이 뚜렷하나 예측 확인 자료 준비가 필요하다."
+ },
+ "K033": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "쌍 구조 문제로 비교하게 하지만 학생이 추가 단계를 떠올린다는 근거가 약하고 설명 기록이 간접적이다."
+ },
+ "K034": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "칸 나누기 종료 신호를 바꾸는 방식이라 단위 이해보다 절차 관리에 가깝고 효과를 직접 연결하기 어렵다."
+ },
+ "K035": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "처음 보는 쌍에서 단위 이유를 빈칸으로 완성하게 하므로 전이 기준과 맞지만 문장 암기로 흐를 위험이 있다."
+ },
+ "K036": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "반 자국과 삼등분 자국의 어긋남에서 공통 단위 필요를 발견하게 하는 점이 독창적이나 정확한 접기 기술이 필요하다."
+ },
+ "K037": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "양손 간격으로 조각 크기를 드러내 말 없는 학생도 표현하게 하지만 설명 내용과 일치하는지는 추가 확인이 필요하다."
+ },
+ "K038": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 종이를 반과 삼분의 일로 접어 조각 개수가 달라 한 이름으로 묶을 수 없음을 보게 하므로 목표에 직접 맞고 종이만 있으면 된다."
+ },
+ "K039": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "말이 적은 학생이 그림으로 단위 차이를 표시하게 하는 방식이라 포용성은 있으나 그림 표시가 이해를 보장하지는 않는다."
+ },
+ "K040": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 1,
+  "added": 2,
+  "note": "한 명씩 칠판에 나와 설명하는 방식이라 25명 모두 참여할 수 없어 실행 조건을 어긴다."
+ },
+ "K041": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "자기 오류의 이유를 쓰게 하여 단위 오해를 드러내며 쓰기만으로 실행 가능하지만 자기 진단 능력의 차이가 클 수 있다."
+ },
+ "K042": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 2,
+  "added": 2,
+  "note": "하루 뒤 유지 확인은 중요하나 40분 수업 안의 활동이 아니고 소수 학생만 대상이라 목표 실행에는 맞지 않는다."
+ },
+ "K043": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "직접 접어 몇 조각인지와 같은 크기인지를 구분하게 하여 분모 의미를 확인할 수 있으나 선수지식 차이가 결과를 흐릴 수 있다."
+ },
+ "K044": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "쓴 이유 문장에 조각 수와 조각 이름이 있는지 점검하게 하여 판별이 가능하고 준비물이 거의 없다."
+ },
+ "K045": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "타이머 리듬으로 분모 맞추기 단계를 익히게 하지만 단위 이유의 이해와는 직접 연결되지 않는다."
+ },
+ "K046": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "수직선 눈금 단위가 달라 합이 어느 눈금인지 묻는 방식이라 단위 개념과 맞으나 칠판 중심이라 참여가 제한된다."
+ },
+ "K047": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "그림 설명과 말 설명을 나란히 비교해 단위 언급 누락을 드러내므로 목표와 판별 방법이 잘 맞고 교과서만 있으면 된다."
+ },
+ "K048": {
+  "contribution": 4,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "잘못된 계산기의 반례를 찾는 게임 요소가 있으나 학생 전원의 참여와 반례 검증 시간 확보가 불확실하다."
+ },
+ "K049": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "O/X 신호로 전원 응답을 받으므로 참여성은 좋지만 이유 설명이 빠져 단위 이해를 판별하기 어렵다."
+ },
+ "K050": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "같은 색이면 같은 단위라는 오해를 경험으로 드러내나 색연필 준비와 칠하기 시간이 필요하다."
+ }
+}

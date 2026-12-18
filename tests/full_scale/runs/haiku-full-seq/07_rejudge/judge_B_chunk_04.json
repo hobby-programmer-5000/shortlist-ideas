@@ -1,0 +1,202 @@
+{
+ "K076": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "'같다고 말할 조건' 발문이 단위 필요를 학생 스스로 떠올리게 하고, 새 쌍 적용으로 판별 가능하다."
+ },
+ "K077": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "예상 답 두 개를 두고 근거를 말하게 하는 방식으로 단위 인식을 드러내며, 근거 발화 수로 측정 가능하다."
+ },
+ "K078": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "크기 예측이 분모 오류를 간접적으로 드러내지만 단위의 이유를 직접 말하게 하지는 않는다."
+ },
+ "K079": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "양의 보존 이유를 묻는 점은 좋으나 3학년에게 변환 개념이 어려워 설명을 못 하는 학생이 많을 우려가 있다."
+ },
+ "K080": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "활동 자체보다 전후 비교를 위한 기준선 설계로 가치가 크나, 학생 수업 목표에 직접 기여하지는 않는다."
+ },
+ "K081": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "종이 두 장으로 경계가 어긋나는 것을 직접 보게 하는 구체적 조작이며, 종이만 있으면 실행 가능하다."
+ },
+ "K082": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "절차 대신 목적을 묻게 바꾸는 도입이라 목표에 맞고, 목적 발화와 절차 발화를 구별할 수 있다."
+ },
+ "K083": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "공통 칸을 찾는 과정이 단위 맞춤의 이유를 드러내고 새 쌍에도 옮길 수 있으나 40분 안에 세 분수 작업은 빠듯하다."
+ },
+ "K084": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "선수지식 확인 문항으로 쓸모는 있으나 단위 이유를 깨닫게 하는 활동은 아니다."
+ },
+ "K085": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "기호 표시에 근거를 함께 쓰게 하여 이해를 확인하나, 기호만으로는 이유가 드러나지 않을 수 있다."
+ },
+ "K086": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "길이 단위의 기존 지식을 분수에 옮기게 하고 1/4과 1/3 같은 새 쌍으로 전이를 확인할 수 있다."
+ },
+ "K087": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "손들기로 두 식을 비교해 판단 변화를 보지만 이유는 확인하기 어렵다."
+ },
+ "K088": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "정답 절차 없이 그림으로 풀게 하는 방식은 흥미롭지만 선수지식이 낮은 학생에게는 막힐 수 있다."
+ },
+ "K089": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "스스로 분할 그림을 그리게 하여 조각 크기 차이를 드러내고, 1/5+1/2 같은 새 쌍으로 판별한다."
+ },
+ "K090": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 위치 두 분수를 비교하게 해 같다고 말할 조건을 묻는 구조가 명확하나, 3학년에게 동치 개념이 낯설 수 있다."
+ },
+ "K091": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "분자가 같은 쌍을 비교하는 발상은 좋지만 손들기로는 이유를 확인하기 어렵다."
+ },
+ "K092": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "조각 수와 조각 크기를 나눠 묻는 질문이 단위 개념을 분리해 드러낸다."
+ },
+ "K093": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "칸 길이가 칸 수에 따라 달라지는 점을 묻는 활동이나 분수 덧셈과의 연결은 교사 설명에 의존한다."
+ },
+ "K094": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "같은 답 여부를 손들기로 묻지만 이유 확인 절차가 약하다."
+ },
+ "K095": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "쉬움 판단을 묻는 구조라 단위의 이유를 설명하는 활동으로는 목표와 거리가 있다."
+ },
+ "K096": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "절차 전에 이유를 먼저 떠올리게 하는 도입으로, 계산 방법 설명 전 발화 수를 셀 수 있다."
+ },
+ "K097": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "색 칠하기 규칙을 스스로 발견하게 하여 칸 크기 개념에 닿고, 색연필과 종이만으로 실행 가능하다."
+ },
+ "K098": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "도입 직후 단위를 근거로 든 발화 비율을 바로 측정할 수 있어 판별 방법이 구체적이다."
+ },
+ "K099": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "짝 활동으로 조각 차이를 말하게 하나 한 장 공유 시 말수가 적은 학생의 이해를 확인하기 어렵다."
+ },
+ "K100": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "학생 활동이 아니라 교사 기록 설계이며 선수지식을 확인하는 데 쓸모가 있다."
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "mode": "sequential",
+ "drafts": 50,
+ "initial": {
+  "label": "initial",
+  "written": 50,
+  "kept": 41,
+  "duplicate": 9,
+  "duplicate_unresolved": 0,
+  "excluded": 0,
+  "unjudged": [],
+  "unprocessed": 0,
+  "steps": [
+   {
+    "chunk": 1,
+    "existing": 0,
+    "kept": 10,
+    "duplicate": 0,
+    "excluded": 0
+   },
+   {
+    "chunk": 2,
+    "existing": 10,
+    "kept": 8,
+    "duplicate": 2,
+    "excluded": 0
+   },
+   {
+    "chunk": 3,
+    "existing": 18,
+    "kept": 8,
+    "duplicate": 2,
+    "excluded": 0
+   },
+   {
+    "chunk": 4,
+    "existing": 26,
+    "kept": 9,
+    "duplicate": 1,
+    "excluded": 0
+   },
+   {
+    "chunk": 5,
+    "existing": 35,
+    "kept": 6,
+    "duplicate": 4,
+    "excluded": 0
+   }
+  ]
+ },
+ "valid_after_merge": 41,
+ "supplements": [
+  {
+   "label": "supplement_1",
+   "written": 10,
+   "kept": 8,
+   "duplicate": 2,
+   "duplicate_unresolved": 0,
+   "excluded": 0,
+   "unjudged": [],
+   "unprocessed": 0,
+   "steps": [
+    {
+     "chunk": 1,
+     "existing": 41,
+     "kept": 8,
+     "duplicate": 2,
+     "excluded": 0
+    }
+   ],
+   "round": 1,
+   "need": 9
+  },
+  {
+   "label": "supplement_2",
+   "written": 10,
+   "kept": 8,
+   "duplicate": 2,
+   "duplicate_unresolved": 0,
+   "excluded": 0,
+   "unjudged": [],
+   "unprocessed": 0,
+   "steps": [
+    {
+     "chunk": 1,
+     "existing": 49,
+     "kept": 8,
+     "duplicate": 2,
+     "excluded": 0
+    }
+   ],
+   "round": 2,
+   "need": 1
+  }
+ ],
+ "groups": {
+  "D01-04": {
+   "members": [
+    "D01-04",
+    "D02-07",
+    "D07-03"
+   ]
+  },
+  "D01-06": {
+   "members": [
+    "D01-06",
+    "D07-04"
+   ]
+  },
+  "D01-07": {
+   "members": [
+    "D01-07",
+    "D02-06",
+    "D05-06"
+   ]
+  },
+  "D02-02": {
+   "members": [
+    "D02-02",
+    "D03-10",
+    "D05-04"
+   ]
+  },
+  "D02-08": {
+   "members": [
+    "D02-08",
+    "D04-08"
+   ]
+  },
+  "D03-02": {
+   "members": [
+    "D03-02",
+    "D03-05",
+    "D06-09"
+   ]
+  },
+  "D03-07": {
+   "members": [
+    "D03-07",
+    "D05-09"
+   ]
+  },
+  "D04-01": {
+   "members": [
+    "D04-01",
+    "D05-03"
+   ]
+  },
+  "D04-09": {
+   "members": [
+    "D04-09",
+    "D06-04"
+   ]
+  }
+ },
+ "excluded": {},
+ "surplus_not_in_ledger": [
+  "D07-02",
+  "D07-05",
+  "D07-06",
+  "D07-07",
+  "D07-08",
+  "D07-09",
+  "D07-10"
+ ]
+}

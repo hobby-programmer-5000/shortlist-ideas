@@ -1,0 +1,83 @@
+{
+ "small": "fable-reduced",
+ "large": "fable-full",
+ "k": 5,
+ "leaks_scrubbed": [],
+ "items": {
+  "P01": {
+   "source": "large",
+   "id": "I0140",
+   "rank": 8
+  },
+  "P02": {
+   "source": "small",
+   "id": "I0025",
+   "rank": 1
+  },
+  "P03": {
+   "source": "small",
+   "id": "I0020",
+   "rank": 5
+  },
+  "P04": {
+   "source": "small",
+   "id": "I0012",
+   "rank": 4
+  },
+  "P05": {
+   "source": "large",
+   "id": "I0218",
+   "rank": 7
+  },
+  "P06": {
+   "source": "large",
+   "id": "I0088",
+   "rank": 5
+  },
+  "P07": {
+   "source": "small",
+   "id": "I0022",
+   "rank": 3
+  },
+  "P08": {
+   "source": "small",
+   "id": "I0011",
+   "rank": 2
+  },
+  "P09": {
+   "source": "large",
+   "id": "I0028",
+   "rank": 2
+  },
+  "P10": {
+   "source": "large",
+   "id": "I0553",
+   "rank": 10
+  },
+  "P11": {
+   "source": "large",
+   "id": "I0480",
+   "rank": 9
+  },
+  "P12": {
+   "source": "large",
+   "id": "I0725",
+   "rank": 4
+  },
+  "P13": {
+   "source": "large",
+   "id": "I0050",
+   "rank": 6
+  },
+  "P14": {
+   "source": "large",
+   "id": "I0024",
+   "rank": 1
+  },
+  "P15": {
+   "source": "large",
+   "id": "I0031",
+   "rank": 3
+  }
+ }
+}

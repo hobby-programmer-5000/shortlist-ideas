@@ -1,0 +1,202 @@
+{
+ "K076": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 단위와 다른 단위 문제를 대비해 이유가 단위 조건에 닿는지 나누어 볼 수 있어 판별이 명확하다."
+ },
+ "K077": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "색연필 칠하기로 규칙을 발견하게 하지만 색연필 준비와 칠하기 시간이 필요하고 학생 25명 확인에 시간이 든다."
+ },
+ "K078": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "답의 단위를 말하게 해 단위가 답에 남는다는 이해를 확인하지만 계산 이후에 적용되어 이유 발견이 늦다."
+ },
+ "K079": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "교사 질문 교대로 근거 발언을 끌어내지만 40분 안에 25명 모두 발언할 시간이 부족할 수 있다."
+ },
+ "K080": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "빈칸 카드로 말하지 않는 학생도 참여시키나 빈칸 문장이 정답을 유도해 스스로 깨달음의 근거가 약하다."
+ },
+ "K081": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "수업 후 새 분수 쌍 전이를 확인하는 측정 장치로 성공 기준과 직접 맞으며 준비물도 거의 없다."
+ },
+ "K082": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "어림으로 단위 필요를 이끄는 발상은 좋으나 크기 차이를 그림 없이 말하게 하는 근거가 부족하다."
+ },
+ "K083": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "계산 전에 비교 기준을 먼저 묻게 해 새 쌍에서의 발화 비율로 판별할 수 있고 준비물이 필요 없다."
+ },
+ "K084": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "25명이 오답 이유를 함께 분류해 단위 범주가 스스로 나오는지 보는 집단 활동으로 참여와 판별을 함께 노린다."
+ },
+ "K085": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "분모를 가리고 그림을 그리게 해 조각 크기 맞춤의 필요를 드러내며 그림 전후 변화로 판별할 수 있다."
+ },
+ "K086": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "같은 단위와 다른 단위 그림 설명을 대비해 차이를 학생 말로 드러내고 종이와 칠판만으로 실행된다."
+ },
+ "K087": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "정답 계산을 빼고 이유 문장만 쓰게 해 계산 능숙함과 단위 이해를 분리해 보므로 목표에 가장 직접적이다."
+ },
+ "K088": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "종이를 두 방향으로 접어 겹치면 칸이 어긋나는 것을 손으로 확인하나 칸 크기 판단이 학생마다 다를 수 있다."
+ },
+ "K089": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 답을 보여 이상함의 이유를 말하게 하고 다음 새 문제에서 반복 여부로 판별하며 준비물이 거의 없다."
+ },
+ "K090": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "분모를 가려 추측하게 하는 방식으로 단위의 역할을 떠올리게 하지만 가림 전후 발화 차이의 관찰 기준이 다소 거칠다."
+ },
+ "K091": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 2,
+  "note": "설명 문장을 새 분수 쌍에 적용하는 네 번째 빈칸으로 전이를 직접 측정하며 종이만 있으면 된다."
+ },
+ "K092": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "나눈 조각을 한 장에 겹쳐 경계가 어긋나는 것을 확인하지만 25명이 각자 종이를 나누는 시간이 필요하다."
+ },
+ "K093": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "공통 등분 수를 찾는 방법을 말하게 해 단위 맞춤의 근거를 드러내지만 공통 배수 개념이 선수지식에 달려 있다."
+ },
+ "K094": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "한 덩어리로 세려면 무엇이 같아야 하냐는 발문으로 조건을 끌어내지만 학생 답이 절차 쪽으로 빠질 수 있다."
+ },
+ "K095": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "교사가 대비 그림을 미리 준비해야 하고 칸 수 차이를 학생이 스스로 말하는지 판단이 주관적이다."
+ },
+ "K096": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "학생 각자가 종이를 접어 크기를 겹쳐 비교하게 해 이유를 말로 찾게 하나 25명 모두 접는 시간이 빠듯하다."
+ },
+ "K097": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "왜 대신 같다고 말할 조건을 묻는 발문으로 단위 조건을 떠올리게 하며 새 쌍 적용으로 판별할 수 있다."
+ },
+ "K098": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "마지막에 학생이 새 쌍을 잘라 맞춰 보게 해 전이를 보지만 가위와 시간이 필요해 40분 안에 여유가 적다."
+ },
+ "K099": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 합을 다른 분모로 표현하게 해 분모가 세는 단위임을 드러내나 덧셈 단위 맞춤과의 거리가 있다."
+ },
+ "K100": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "계산 전에 이유를 먼저 묻는 발문으로 좋으나 25명 각각의 발화를 확인하기 어려워 교사 시간이 많이 든다."
+ }
+}

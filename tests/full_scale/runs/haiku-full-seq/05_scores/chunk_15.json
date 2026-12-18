@@ -1,0 +1,200 @@
+{
+ "I0321": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "칠판 설명과 손가락 짚기로 누락 부분을 드러내며 준비물이 거의 없지만, 분모 개념과의 직접 연결은 약하다.",
+  "chunk": 15
+ },
+ "I0137": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "범주만 바꾼 질문으로 공통 조건을 찾게 하나 분수 단위 이해와의 연결이 간접적이다.",
+  "chunk": 15
+ },
+ "I0448": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 2,
+  "note": "관찰 대상 선정 절차로 판별 설계는 명확하지만 학생이 직접 깨닫는 활동이 아니다.",
+  "chunk": 15
+ },
+ "I0504": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 2,
+  "note": "카드 짝 찾기로 모든 학생 참여를 돕지만 카드 준비가 필요하고 이유 설명을 요구하지 않는다.",
+  "chunk": 15
+ },
+ "I0416": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "틀린 풀이의 이유를 고르고 쓰게 해 분모 합산 오류의 근거를 언어로 드러내며 사전·사후 비교가 가능하다.",
+  "chunk": 15
+ },
+ "I0203": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "개인별 분모로 풀게 해 오류 변화를 볼 수 있으나 이름 글자 수 분모가 개념을 흐릴 위험이 있다.",
+  "chunk": 15
+ },
+ "I0248": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "말 없이 그림과 쪽지로 설명해 말수 적은 학생도 이해를 드러내며 쪽지 대조로 판별이 가능하다.",
+  "chunk": 15
+ },
+ "I0292": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 3,
+  "note": "이야기 규칙으로 같은 크기 조각의 이유를 만들게 하나 규칙 반복과 이해를 구별하기 어렵다.",
+  "chunk": 15
+ },
+ "I0482": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "조각 수와 조각 크기를 나눠 묻게 해 단위 개념을 직접 겨냥하며 칠판만으로 실행 가능하다.",
+  "chunk": 15
+ },
+ "I0177": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "종이 띠 접기로 같은 양이 다른 단위로 표현됨을 보여 주나 덧셈 단위 맞춤과의 거리가 있다.",
+  "chunk": 15
+ },
+ "I0077": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 1,
+  "feasible": 3,
+  "added": 2,
+  "note": "느린 학생에서 시작하는 칠판 쓰기는 단위 이유 이해와 직접 관련이 적고 판별 기준도 불분명하다.",
+  "chunk": 15
+ },
+ "I0152": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "왜라고 한 번 묻는 최소 개입으로 설명을 유도하며 수업 전후 새 쌍 비교가 가능하다.",
+  "chunk": 15
+ },
+ "I0233": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 1,
+  "note": "타이머와 질문 읽기 순서를 다루는 운영 기술이라 단위 개념 깨달음에 직접 기여하지 않는다.",
+  "chunk": 15
+ },
+ "I0223": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "모둠 타이머와 공유 그림으로 시간 조급함은 줄이나 추가 준비물과 개념 확인 효과가 약하다.",
+  "chunk": 15
+ },
+ "I0564": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "결과 분모를 힌트로 준 쌍으로 공통 분모 생각을 드러내며 분모 오류율 변화로 판별할 수 있다.",
+  "chunk": 15
+ },
+ "I0195": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 1,
+  "feasible": 3,
+  "added": 3,
+  "note": "가족 과자 상황은 흥미롭지만 교실 활동으로 옮기기 어렵고 학생 25명 참여 구조가 없다.",
+  "chunk": 15
+ },
+ "I0350": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "익명 문장 선택으로 좋은 이유의 기준을 세우며 교사 기준과의 일치율로 확인할 수 있다.",
+  "chunk": 15
+ },
+ "I0349": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "용어 유무로 문장을 나눠 용어만 외운 설명과 이해를 구별하게 하며 준비물이 거의 없다.",
+  "chunk": 15
+ },
+ "I0318": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 문제를 두 방식으로 설명해 단위 맞춤을 연결 원리로 이해하게 하며 단위라는 말 사용을 확인할 수 있다.",
+  "chunk": 15
+ },
+ "I0556": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "분모가 다른 문제를 연속 배치해 이유를 말할 기회를 만들고 두 번째 문제의 오류율로 판별할 수 있다.",
+  "chunk": 15
+ },
+ "I0048": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 3,
+  "note": "걸음 단위 체험은 개념을 살리나 바닥 줄 준비와 25명 동시 참여 공간이 제약을 넘는다.",
+  "chunk": 15
+ },
+ "I0313": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "핵심 단어를 빈칸으로 만들어 단위의 의미를 떠올리게 하며 빈칸 응답과 새 문제 설명으로 판별할 수 있다.",
+  "chunk": 15
+ }
+}

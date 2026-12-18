@@ -1,0 +1,202 @@
+{
+ "K051": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같다고 말할 조건을 묻는 발문으로 준비물 없이 실행 가능하고 새 쌍 적용을 확인할 수 있으나 선수지식 확인은 안 됨"
+ },
+ "K052": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "첫 확인 순서를 적게 해 단위 확인을 절차로 점검하지만 이유 이해까지는 직접 드러나지 않음"
+ },
+ "K053": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "접은 종이로 크기 차이를 몸으로 비교하고 말로 설명하게 해 목표와 잘 맞으나 종이 준비와 정리 시간이 필요함"
+ },
+ "K054": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "쓰기 카드로 전원의 이유를 모아 셀 수 있어 판별은 명확하나 깨달음을 만드는 활동 자체는 아님"
+ },
+ "K055": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "포개기로 같은 이름의 근거를 손으로 확인하지만 단위 맞춤의 필요보다 이름 붙이기에 초점이 있음"
+ },
+ "K056": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "틀린 계산을 반박하며 단위 차이를 말하게 하는 방식이라 설명 유도가 강하나 교사 답 따라 말하기 구분이 필요함"
+ },
+ "K057": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 컵을 서로 다른 칸으로 나누는 그림이 단위 필요를 보여 주고 새 쌍 전이를 확인할 수 있으나 칠판 그리기 시간이 듦"
+ },
+ "K058": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "분모를 가려 추측하게 하는 방식은 새롭지만 분모 역할을 말하는지 확인하는 기준이 아직 약함"
+ },
+ "K059": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "같은 분모와 다른 분모를 나란히 두는 단순 구조로 실행이 쉽고 새 쌍 확인도 가능하나 기존 대비 수업과 비슷함"
+ },
+ "K060": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 3,
+  "note": "실제 오답을 조각 크기로 설명하게 하는 근거는 좋지만 전후 비교 기준이 교사 메모뿐이라 판별력이 약함"
+ },
+ "K061": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 2,
+  "note": "마지막 새 쌍 점검으로 이해를 판별하기 좋으나 발견을 만드는 활동이 아니라 평가에 가까움"
+ },
+ "K062": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "접은 종이로 조각이 다르다는 것을 체험하고 합칠 수 없음을 드러내나 K053과 중첩되어 차별점이 약함"
+ },
+ "K063": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "예측과 실제 종이 결과의 차이를 설명하게 해 오개념을 직접 건드리나 종이 준비와 예측 설명 시간이 부담임"
+ },
+ "K064": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 3,
+  "note": "판정을 미루는 질문 교대는 발언을 늘리지만 깨달음의 내용을 판별하는 기준이 불분명함"
+ },
+ "K065": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "학생이 직접 조각을 만들어 새 쌍에 적용하게 하여 전이를 보나 자르기 시간과 준비물이 늘어남"
+ },
+ "K066": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 단위와 다른 단위 덧셈을 대비해 1/3+1/4에서 크기 차이를 말하는지 직접 판별할 수 있고 칠판과 연필만으로 실행됨"
+ },
+ "K067": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "수직선 눈금 단위가 다르면 위치를 찍을 수 없다는 필요를 드러내나 칠판 그리기와 학생 설명 연결이 필요함"
+ },
+ "K068": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "같음과 다름을 가르는 질문 찾기는 간단하나 질문 판정이 단위 이유로 이어지는 근거가 약함"
+ },
+ "K069": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "설명 문장을 새 분수 쌍에 옮겨 쓰게 해 본 문제와 새 문제를 구별하며 종이만으로 실행 가능함"
+ },
+ "K070": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 4,
+  "note": "말로 전달된 반 조각이 그림과 어긋나는 장면은 흥미롭지만 모든 학생의 이해를 확인하기 어려움"
+ },
+ "K071": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 전체를 다른 칸 수로 나눈 대비 그림이 기존 그림과 충돌해 단위 통일 이유를 찾게 하고 칸 세기로 확인 가능함"
+ },
+ "K072": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "예상 답 두 개 중 고르고 근거를 말하게 하여 크기 차이 언급을 직접 세며 칠판만으로 실행됨"
+ },
+ "K073": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "칸을 색으로 나눠 칠하며 같은 칸만 세는 규칙을 발견하게 하나 색연필 준비와 색깔 이름 설명에 머물 위험이 있음"
+ },
+ "K074": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 2,
+  "note": "마지막 5분 새 쌍 두 개에 대한 글쓰기로 이유를 판별하기 쉬우나 활동 중 깨달음을 만드는 장치는 아님"
+ },
+ "K075": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "계산 없이 어림하게 하여 조각 크기 차이가 합의 판단을 바꾼다는 점을 드러내지만 어림 기준 확인이 필요함"
+ }
+}

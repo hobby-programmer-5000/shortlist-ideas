@@ -1,0 +1,227 @@
+{
+ "I0006": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "조작 쌍과 그림만 그린 쌍의 단위 맞춤 비율을 비교할 수 있으나 조작 시간이 문제 풀이 시간을 줄이는 점을 조정해야 한다.",
+  "chunk": 1
+ },
+ "I0004": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "접기로 등분할 연습은 되지만 단위의 의미를 설명하는 결과와 직접 연결되지 않는다.",
+  "chunk": 1
+ },
+ "I0027": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "분자끼리 더한 답을 그림으로 검증하게 하여 수업 전후 오류 감소를 직접 비교할 수 있다.",
+  "chunk": 1
+ },
+ "I0002": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "겹쳐 보기로 크기 맞춤을 말하게 하지만 모둠 대화가 정답 다툼으로 흐를 위험이 있다.",
+  "chunk": 1
+ },
+ "I0023": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "25명 동시 참여는 가능하나 대표 교체와 손가락 표시 기록이 복잡해 교사 부담이 크다.",
+  "chunk": 1
+ },
+ "I0017": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "종이 한 장만으로 칸 크기를 말하는지 확인할 수 있고 준비물 조건을 잘 지킨다.",
+  "chunk": 1
+ },
+ "I0001": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "접어서 조각 크기가 다르다는 점을 스스로 발견하게 하고 수업 전후 새 쌍 설명을 직접 확인할 수 있다.",
+  "chunk": 1
+ },
+ "I0042": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "겹친 선에서 공통 단위를 찾는 과정이 단위 개념과 잘 맞으나 3학년에게 두 번 접기가 어려울 수 있다.",
+  "chunk": 1
+ },
+ "I0021": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "발언 순서 조직에는 도움이 되지만 단위의 깨달음과 연결되는 근거가 약하다.",
+  "chunk": 1
+ },
+ "I0024": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "기호 전에 띠를 나누는 행동을 먼저 하게 하여 새 쌍에서 기호만 보고 더하는지 비교할 수 있다.",
+  "chunk": 1
+ },
+ "I0029": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "짝별 반례 그림과 체크리스트로 25명 점검이 가능하나 이해의 깊이는 확인하기 어렵다.",
+  "chunk": 1
+ },
+ "I0025": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 1,
+  "note": "교사 개입 감소는 측정할 수 있지만 단위 이해와의 연결이 거의 없다.",
+  "chunk": 1
+ },
+ "I0030": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "수준 차이에 대응하는 분화 설계가 장점이나 40분 안에 두 단계를 운영하기 복잡하다.",
+  "chunk": 1
+ },
+ "I0032": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "자로 간격만 표시해 시간을 줄이지만 그림을 생략할 때 단위 설명이 약해질 위험이 있다.",
+  "chunk": 1
+ },
+ "I0044": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 2,
+  "note": "확신 없는 학생에게 발표를 부담으로 줄 수 있고 나머지 학생의 표시가 설명을 확인하는지 불분명하다.",
+  "chunk": 1
+ },
+ "I0038": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "만든 단위 조각을 다음 쌍에 대는 행동을 관찰할 수 있으나 조각 보관 준비가 필요하다.",
+  "chunk": 1
+ },
+ "I0018": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 2,
+  "note": "지시를 줄여 진행 부담을 낮추지만 단위 개념을 판별하는 방법은 부족하다.",
+  "chunk": 1
+ },
+ "I0009": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "크기별 분류 후 더하기는 단위 개념과 연결되나 크기가 비슷한 조각을 구분하기 어려울 수 있다.",
+  "chunk": 1
+ },
+ "I0019": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "단위가 다른 조각이 칸에서 어긋나는 경험을 주고 말이나 손짓으로 드러나는지 볼 수 있으나 띠 준비가 필요하다.",
+  "chunk": 1
+ },
+ "I0033": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "짝 반례에서 크기가 다른 곳을 찾는 이유를 말하게 하여 설명과 수정 여부를 기록할 수 있다.",
+  "chunk": 1
+ },
+ "I0011": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "등분할 수준을 확인하는 데 도움이 되나 단위 설명을 끌어내는 장치가 약하다.",
+  "chunk": 1
+ },
+ "I0034": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "이어 붙인 띠의 길이를 읽기 어려운 상황이 단위 필요를 체감하게 하며 자로 표시하는 행동을 관찰할 수 있다.",
+  "chunk": 1
+ },
+ "I0040": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 2,
+  "note": "자로 그린 선분으로 종이 접기 어려움을 우회하지만 등분할 능력과 단위 설명의 연결이 약하다.",
+  "chunk": 1
+ },
+ "I0037": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "전체를 고정해 조각을 맞추게 하는 발상은 좋으나 3학년에게는 복잡할 수 있다.",
+  "chunk": 1
+ },
+ "I0016": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "한 쌍에 그림과 한 문장을 쓰게 하여 설명 확인은 쉬우나 새 분수 쌍으로의 전이 확인이 약하다.",
+  "chunk": 1
+ }
+}

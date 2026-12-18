@@ -1,0 +1,202 @@
+{
+ "K076": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "예상-확인 기록틀은 오개념을 남기는 데 유용하나 어떤 문제로 충돌을 일으킬지는 비어 있어 발견 자체는 다른 활동에 의존한다."
+ },
+ "K077": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 분모 범위 안에서 규칙 답과 그림 답이 세 번 연속 어긋나 전원이 오류를 체감하나, '왜 단위인가'까지는 추가 질문이 필요하다."
+ },
+ "K078": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "숫자 없는 한 문장은 일반화 여부를 잘 드러내는 정리 도구이지만 발견을 일으키는 활동은 아니다."
+ },
+ "K079": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "달래기 설정이 같은 단위로 바꿔 말하기를 유도하고 분류 기준도 뚜렷하나, 크기 비교에 머물러 덧셈과의 연결이 약하다."
+ },
+ "K080": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "말이 느린 학생도 번호와 물음표로 판단을 보일 수 있어 다수 도달 확인에 유리하며 준비물이 없다. 다만 그림 정확도에 따라 판독이 흔들릴 수 있다."
+ },
+ "K081": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "어림과 계산의 충돌은 오류 자각에 좋으나 3학년 초입 학생의 어림 능력에 의존하고 단위 이유로 직접 이어지지 않는다."
+ },
+ "K082": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "두 판 대조로 '똑같이 나눴는지'라는 조건을 학생이 직접 분리하며 같은 분모 차시에 맞고 전원이 기록한다."
+ },
+ "K083": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "같은 양인데 답이 달라진다는 모순 논증은 강력하나 동치분수와 7분모가 처음 배우는 3학년에게 버겁고 틀린 규칙을 먼저 시켜야 한다."
+ },
+ "K084": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "리듬으로 개수와 길이를 분리하는 발상은 신선하고 준비물이 없으나 분수 덧셈으로의 전이가 멀고 박 길이 지각이 부정확할 수 있다."
+ },
+ "K085": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "고르지 않은 보폭 판정은 전원 응답을 한눈에 확인하게 하지만 수직선 표상이 3학년에게 낯설 수 있고 덧셈보다 등분 개념 확인에 가깝다."
+ },
+ "K086": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "세기가 끊기는 경험에서 큰 조각을 갈라 다시 세는 해결까지 학생이 찾게 해 단위 맞추기의 이유와 방법을 함께 겪는다. 1/2과 1/4 관계라 접근이 쉽다."
+ },
+ "K087": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "항상/가끔/절대 판정은 수준차를 흡수하고 '크기가 같을 때'라는 조건을 학생 말로 끌어내나, 느린 학생은 예 하나에서 멈출 위험이 있다."
+ },
+ "K088": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "분모 더하기 오류를 돈의 말로 옮겨 우스꽝스러움을 스스로 짚게 하며 준비물이 없다. 다만 전원 참여 구조가 명시되지 않았고 비유 전이는 가설이다."
+ },
+ "K089": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "합창 세기가 저절로 끊기는 순간을 교사 설명 없이 만들고 전원이 이유를 한 문장으로 쓴다. 3분, 칠판만으로 가능하나 합창 속 개별 판단이 묻힐 수 있다."
+ },
+ "K090": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "흔한 오류 2/8을 종이 접기로 겹쳐 반박하게 하고 새 오류 전이까지 확인한다. 쪽지와 접기 정확도 부담은 작게 있다."
+ },
+ "K091": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 2,
+  "added": 3,
+  "note": "답이 더한 수보다 작다는 모순은 설득력 있으나 띠를 3등분·5등분으로 접어 칠하는 것이 3학년에게 어렵고 다른 분모 중심이다."
+ },
+ "K092": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "20명 기준의 진행/되돌아가기 판정이 명확해 다수 도달 확인에 뛰어나지만 발견 활동이 아니라 점검 장치다."
+ },
+ "K093": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "1/6을 칠하려면 선을 더 그을 수밖에 없어 행동 자체가 단위 맞추기가 된다. 다만 통분에 가까워 차시 범위를 넘고 3등분 그림이 부정확할 수 있다."
+ },
+ "K094": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "그릴 수 없는 분모로 단위와 개수를 분리하는지 보는 출구 과제로, 33/200 오류 수까지 세어 판별력이 좋으나 본 활동은 막연하다."
+ },
+ "K095": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 4,
+  "note": "재료를 통일해야 하는 필요가 자연스럽게 생기지만 4등분·8등분 조각 세트 준비와 모둠 관리 부담이 크고 무임승차 가능성이 있다."
+ },
+ "K096": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "교사가 규칙을 말하지 않고 절차형과 이유형 문장을 분류하는 정리는 판별에 유용하나 발견을 일으키는 원리는 담고 있지 않다."
+ },
+ "K097": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "이면지를 찢어 나눠 가지며 공평함에서 합쳐 보고하기로 이어져 '두 조각'이라는 말의 한계를 전원이 겪는다. 3/4으로 바꿔 말하기까지는 교사 발문이 필요할 수 있다."
+ },
+ "K098": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "계산이 아닌 문장의 모호함을 고쳐 쓰게 해 단위 없는 개수의 무의미함을 드러낸다. 세 갈래 분류가 명확하고 준비물이 없다."
+ },
+ "K099": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "종류와 개수 두 칸 영수증은 분모 유지를 잘 구조화하지만 틀이 답을 미리 정해 줘 스스로 부딪히는 충돌이 약하다."
+ },
+ "K100": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "'아직 모르지만 범위는 안다'는 태도는 가치 있으나 다른 분모 어림이 중심이라 단위를 맞추는 이유의 발견과는 거리가 있다."
+ }
+}

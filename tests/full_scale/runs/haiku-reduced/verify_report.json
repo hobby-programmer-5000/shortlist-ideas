@@ -1,0 +1,331 @@
+{
+ "passed": 28,
+ "failed": 3,
+ "checks": [
+  {
+   "name": "단계 파일이 모두 있음",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "배점 합계 100",
+   "status": "PASS",
+   "detail": "{'contribution': 30, 'evidence': 25, 'discriminate': 20, 'feasible': 15, 'added': 10}"
+  },
+  {
+   "name": "모델이 낸 배점을 그대로 썼는가",
+   "status": "INFO",
+   "detail": true
+  },
+  {
+   "name": "초안 ID가 모두 고유함",
+   "status": "PASS",
+   "detail": "109개 중 고유 109개"
+  },
+  {
+   "name": "첫 5묶음이 각 10개씩 냄",
+   "status": "FAIL",
+   "detail": "묶음 5개, 수량이 다른 묶음: {2: 9}"
+  },
+  {
+   "name": "원장이 정확히 50개",
+   "status": "FAIL",
+   "detail": "실제 45개"
+  },
+  {
+   "name": "원장 ID가 I0001부터 빠짐없이 이어짐",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "원장의 출처 초안이 모두 실제 초안임",
+   "status": "PASS",
+   "detail": "없는 초안: []"
+  },
+  {
+   "name": "한 초안이 원장 두 곳에 들어가지 않음",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "name": "제외된 초안이 원장에 없음",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "원장 행의 세 칸이 모두 채워짐",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "글자까지 같은 중복 행 없음",
+   "status": "PASS",
+   "detail": "중복 0행"
+  },
+  {
+   "name": "원장 전체가 한 번씩 채점됨",
+   "status": "PASS",
+   "detail": "채점 45개 / 원장 45개"
+  },
+  {
+   "name": "1차 점수가 0~5 정수이고 총점이 재계산과 같음",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "총점 상위 16개가 재계산과 같음",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "구제 4개: 상위와 겹치지 않고 원장 소속이며 이유가 있음",
+   "status": "PASS",
+   "detail": "실제 4개"
+  },
+  {
+   "name": "예선 통과가 고유 20개",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "심사자 A가 예선 통과 전부를 한 번씩 채점",
+   "status": "PASS",
+   "detail": "20건"
+  },
+  {
+   "name": "심사자 A 점수가 0~5 정수이고 총점이 재계산과 같음",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "심사자 B가 예선 통과 전부를 한 번씩 채점",
+   "status": "PASS",
+   "detail": "20건"
+  },
+  {
+   "name": "심사자 B 점수가 0~5 정수이고 총점이 재계산과 같음",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "독립 심사 40건",
+   "status": "PASS",
+   "detail": "실제 40건"
+  },
+  {
+   "name": "두 심사자의 제시 순서가 다름",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "재채점 질문에 원장·초안 ID와 이전 점수가 없음",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "name": "평균 상위 10개 결선 명단이 재계산과 같음",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "결선 10건: 옹호·반론·재답변·심사가 모두 있고 점수와 적격 판정이 재계산과 같음",
+   "status": "PASS",
+   "detail": "문제 후보: []"
+  },
+  {
+   "name": "결선의 반론이 재답변에, 재답변이 심사에 실제로 전달됨",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "수렴 병합이 결선 후보 안에서만 일어남",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "적격·병합 뒤 순위가 재계산과 같음",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "최종 5개가 재계산과 같음",
+   "status": "FAIL",
+   "detail": "실제 4개 (적격 4개)"
+  },
+  {
+   "name": "최종 후보가 모두 원장 → 예선 → 결선을 거침",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "최종 표의 ID 순서와 점수가 선발 기록과 같음",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "호출 수",
+   "status": "INFO",
+   "detail": 71
+  },
+  {
+   "name": "실패로 기록된 호출",
+   "status": "INFO",
+   "detail": 0
+  },
+  {
+   "name": "요청한 모델이 아닌 모델이 답한 호출",
+   "status": "INFO",
+   "detail": {
+    "count": 0,
+    "labels": []
+   }
+  },
+  {
+   "name": "토큰(입력/출력/캐시 읽기/캐시 쓰기)",
+   "status": "INFO",
+   "detail": [
+    254756,
+    124835,
+    255690,
+    177239
+   ]
+  },
+  {
+   "name": "비용 USD(하네스 가격표 기준 계산)",
+   "status": "INFO",
+   "detail": 0.1126
+  },
+  {
+   "name": "가짜 응답 실행인가",
+   "status": "INFO",
+   "detail": false
+  },
+  {
+   "name": "병합으로 빠진 초안 / 제외된 초안",
+   "status": "INFO",
+   "detail": [
+    32,
+    1
+   ]
+  },
+  {
+   "name": "병합 방식 / 재사용한 실행",
+   "status": "INFO",
+   "detail": [
+    "single",
+    ""
+   ]
+  },
+  {
+   "name": "보충 회차",
+   "status": "INFO",
+   "detail": [
+    {
+     "round": 1,
+     "need": 17,
+     "written": 20,
+     "kept": 5,
+     "duplicate": 15,
+     "excluded": 0,
+     "unjudged": []
+    },
+    {
+     "round": 2,
+     "need": 12,
+     "written": 20,
+     "kept": 2,
+     "duplicate": 17,
+     "excluded": 1,
+     "unjudged": []
+    },
+    {
+     "round": 3,
+     "need": 10,
+     "written": 10,
+     "kept": 4,
+     "duplicate": 6,
+     "excluded": 0,
+     "unjudged": []
+    },
+    {
+     "round": 4,
+     "need": 6,
+     "written": 10,
+     "kept": 1,
+     "duplicate": 9,
+     "excluded": 0,
+     "unjudged": []
+    }
+   ]
+  },
+  {
+   "name": "상위 선발의 출처 분포",
+   "status": "INFO",
+   "detail": {
+    "n": 16,
+    "묶음_종류": 7,
+    "보충_묶음에서": 3,
+    "원장_뒤쪽_절반에서": 7
+   }
+  },
+  {
+   "name": "구제 선발의 출처 분포",
+   "status": "INFO",
+   "detail": {
+    "n": 4,
+    "묶음_종류": 3,
+    "보충_묶음에서": 1,
+    "원장_뒤쪽_절반에서": 3
+   }
+  },
+  {
+   "name": "결선의 출처 분포",
+   "status": "INFO",
+   "detail": {
+    "n": 10,
+    "묶음_종류": 6,
+    "보충_묶음에서": 3,
+    "원장_뒤쪽_절반에서": 7
+   }
+  },
+  {
+   "name": "최종의 출처 분포",
+   "status": "INFO",
+   "detail": {
+    "n": 4,
+    "묶음_종류": 3,
+    "보충_묶음에서": 0,
+    "원장_뒤쪽_절반에서": 3
+   }
+  },
+  {
+   "name": "구제로 올라와 결선/최종까지 간 수",
+   "status": "INFO",
+   "detail": [
+    1,
+    0
+   ]
+  },
+  {
+   "name": "두 심사자 총점의 상관 / 평균 절대 차",
+   "status": "INFO",
+   "detail": [
+    0.88,
+    3.4
+   ]
+  },
+  {
+   "name": "토론 전후 총점 변화(최대 상승/최대 하락)",
+   "status": "INFO",
+   "detail": [
+    3.5,
+    -20.0
+   ]
+  },
+  {
+   "name": "재채점 순위 5위 안이었다가 최종에서 빠진 수",
+   "status": "INFO",
+   "detail": 4
+  }
+ ]
+}

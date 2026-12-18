@@ -1,0 +1,202 @@
+{
+ "K001": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 그림 방식으로 단위가 같을 때와 다를 때를 대비하고 새 쌍으로 확인할 수 있으나, 교과서 그림 가리기의 실행 부담이 있다."
+ },
+ "K002": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 3,
+  "note": "말로 전달된 단위가 어긋나는 장면은 흥미롭지만 25명 모두의 이해를 확인하기 어렵고 근거가 약하다."
+ },
+ "K003": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "교과서 그림을 가리고 학생이 직접 분할을 구성하게 해 분할선이 합쳐지지 않는 이유가 드러나며, 새 쌍 확인이 명시되어 있다."
+ },
+ "K004": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "12칸 격자로 공통 단위를 찾게 하지만 격자 준비가 필요하고 교사가 칸 수를 정하면 발견이 줄어든다."
+ },
+ "K005": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "사과와 배 비유로 종류가 다른 것끼리 더할 수 없다는 생각을 끌어내나, 종류와 단위 크기를 혼동할 위험이 있다."
+ },
+ "K006": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "실제 오류를 익명으로 다뤄 조각 크기로 설명하게 하지만 전후 비교 기준이 교사 메모뿐이다."
+ },
+ "K007": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "접은 조각으로 합을 추측하게 해 분모가 조각 크기를 정한다는 점을 드러내며 모둠 참여를 높이나 종이 접기 준비가 든다."
+ },
+ "K008": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "새 쌍과 이유를 함께 쓰는 마무리 점검으로 전이를 직접 측정하며 수업 전후 기록과 비교가 가능하다."
+ },
+ "K009": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "쓰기 카드로 말하기가 어려운 학생의 이유까지 확인할 수 있으나 활동 자체의 개념 형성 효과는 가설이다."
+ },
+ "K010": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "두 분할을 겹쳐 경계를 새로 긋는 과정에서 공통 분모가 필요하다는 이유를 그림으로 찾게 한다."
+ },
+ "K011": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "가린 칸으로 추측하는 흥미로운 구조지만 3학년에게 추론이 어렵고 근거 자료가 부족하다."
+ },
+ "K012": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 풀이의 이유를 한 문장으로 쓰게 해 조각 크기 설명이 나오는지 분류할 수 있어 판별이 명확하다."
+ },
+ "K013": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "더할 수 있는지 판정하게 해 계산보다 단위 조건에 주목하게 하나 기존 분모 비교 질문과 겹친다."
+ },
+ "K014": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "두 나눔을 이어 붙인 띠의 끝점에 분수를 붙일 수 없다는 점을 드러내나 학생이 띠를 다시 나누는지는 관찰이 필요하다."
+ },
+ "K015": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 1컵을 분모별로 나누게 하여 새 쌍에서 먼저 같은 컵으로 나누는지 확인할 수 있고 준비가 간단하다."
+ },
+ "K016": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "틀린 식 카드를 짝과 골라 이유를 쓰게 해 패턴을 묶게 하지만 카드 제작과 짝 토의 시간이 필요하다."
+ },
+ "K017": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "여러 줄 풀이에서 분모가 바뀌는 첫 줄을 찾게 해 조각 크기 이유를 떠올리는지 새 쌍으로 확인할 수 있다."
+ },
+ "K018": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "접은 조각 크기 차이를 몸으로 비교하게 하나 말로만 지시하면 학생이 무엇을 기준으로 설명할지 불분명하다."
+ },
+ "K019": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "오답을 조각 개수로 풀어 말해 어색함을 드러내지만 교사가 설명하는 방식이라 학생의 생각을 끌어내기 약하다."
+ },
+ "K020": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 크기 띠만 세어 합칠 수 있다는 원리를 종이로 확인하고 다른 크기 띠와 대비하며 준비가 적다."
+ },
+ "K021": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "같은 분모와 다른 분모 쌍을 나란히 두어 차이를 설명하게 하고 새 쌍에서 확인하나 보편적인 대비 방식이다."
+ },
+ "K022": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "교사가 쓴 오답을 짝이 고치며 이유를 말하게 해 부담을 줄이고, 짝 대화 기록으로 판별한다."
+ },
+ "K023": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "학생 각자 종이를 접어 조각 개수로 비교하게 해 25명 모두 참여하며 두 조각을 한 이름으로 묶을 수 없는 이유를 말이나 그림으로 확인한다."
+ },
+ "K024": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "조각을 포개어 크기가 같은지 확인하게 해 같은 이름의 근거를 손으로 보여 주며 종이와 연필만 필요하다."
+ },
+ "K025": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 길이 단위의 종이띠를 이어 붙여 칸 크기를 맞춰야 한다는 말을 짝 대화로 확인하나 띠 준비가 필요하다."
+ }
+}

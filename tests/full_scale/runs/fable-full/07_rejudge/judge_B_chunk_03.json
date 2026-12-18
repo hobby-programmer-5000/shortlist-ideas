@@ -1,0 +1,202 @@
+{
+ "K051": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "개수와 크기 충돌을 전원 기록으로 끌어내지만 덧셈으로의 연결이 약하고 도입용에 그침."
+ },
+ "K052": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "판 수 투표 뒤 띠 그리기로 판정이 뒤집히는 예측-확인 구조. 판정 변경 수를 세기 쉽고 준비물 없음."
+ },
+ "K053": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "깨달음 유발보다 확인 장치에 가깝다. 동료 판정과 교사 표본 대조는 좋으나 단독 활동으로는 기여가 제한적."
+ },
+ "K054": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "처음 보는 분수 쌍에서 그림으로 이유를 설명한다는 성공 기준과 직결되고 25명 기준 집계 가능. 학생 출제 쌍의 난이도 편차는 위험."
+ },
+ "K055": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "가운데 문항만 예측이 깨지게 한 배치가 좋다. 3세트 접기는 종이와 시간 부담이 있고 5등분 접기는 3학년에게 어렵다."
+ },
+ "K056": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "분자·분모 따로 더하기 오류를 답을 몸으로 아는 문제로 학생 스스로 반증하게 한다. 목표 오류를 직접 겨냥하고 X표와 이유 문장으로 판별 가능."
+ },
+ "K057": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 5,
+  "note": "속임수 설계로 단위의 역할을 능동적으로 발견하는 독창적 안. 지시가 3학년에게 모호할 수 있고 덧셈 연결과 집계가 느슨함."
+ },
+ "K058": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "분류 뒤 그려 더해 보며 묶음을 바꾸는지 셀 수 있다. 다만 1/2+1/3+1/4 그리기는 3학년에게 과하고 좌절 위험."
+ },
+ "K059": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "표현과 이해를 가르는 진단 설계는 타당하나 선택지 '나'가 답을 노출하고 다음 날 확인이 필요해 한 차시 범위를 벗어난다."
+ },
+ "K060": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "틀린 규칙을 기계에 외재화해 예측하고 그림으로 대조한다. 두 집계가 분리되고 준비물이 없다. 5/12와 5/6 비교도 같은 분모 차시에 맞음."
+ },
+ "K061": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "세 번째 띠를 다시 접는 시행착오가 단위 맞추기 발견을 행동으로 보여준다. 1인당 띠 3개와 붙이기로 준비·시간 부담이 있음."
+ },
+ "K062": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 5,
+  "note": "단위 없는 보고가 실패하는 경험과 이후 '몇 분의 1짜리'의 자발적 사용 집계가 강하다. 25명을 4인 모둠으로 나누면 남고 역할 관리가 복잡함."
+ },
+ "K063": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "지시문을 '한꺼번에 셀 수 있는 것'으로 바꾼 분단 간 비교는 판별력이 있으나, 활동이라기보다 문구 조정이고 표본이 작다."
+ },
+ "K064": {
+  "contribution": 4,
+  "evidence": 5,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "2/5 오류의 근원인 전체가 바뀌는 문제를 자기 그림에서 드러낸다. 다만 전체를 표시하라는 교사 발문 의존이 크고 25명 개별 확인이 어렵다."
+ },
+ "K065": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "동전 환전 유추가 친숙하고 새 쌍(1/2과 1/8)으로 전이를 확인한다. 다만 '환전 후에야 세라'는 지시가 절차를 미리 알려 줘 자기 발견성이 약해짐."
+ },
+ "K066": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "틀린 생각의 주인을 교사로 옮겨 오개념을 안전하게 검사한다. 전후 인원과 반박 근거 종류를 기록할 수 있고 이면지만 필요."
+ },
+ "K067": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 분모 합치기에서 짝의 8등분과 충돌한 뒤 스스로 한 번 더 접어 해결한다. 종이 1장으로 전원 참여, 관찰 행동이 명확. 순회 확인 부담은 있음."
+ },
+ "K068": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "전원이 움직이며 같은 등분끼리만 셀 수 있음을 체험한다. 3등분 접기 정확도, 이동 중 소란, 25명 발화 관찰의 어려움이 약점."
+ },
+ "K069": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 전체라는 전제를 드러내는 좋은 모순이지만 교사 시범과 문답 중심이라 전원 참여가 약하고, 단위 맞추기 자체보다는 주변 개념."
+ },
+ "K070": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "조각 수와 양의 역전을 학생이 직접 그려 만든다. 등분 수 차이와 문장으로 판별 가능하나 덧셈으로의 연결이 빠져 있다."
+ },
+ "K071": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "짝 다툼에서 다시 나누기를 스스로 제안하게 하고 새 쌍으로 설명 인원을 센다. 공책만 필요. 비교 중심이라 덧셈 연결은 보완 필요."
+ },
+ "K072": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "동전 2개=200원 반박을 분수로 옮기되 교사가 이유를 말하지 않는다. 준비물 없고 공책 기록으로 25명 집계 가능. 유추 전이가 일부에 그칠 위험."
+ },
+ "K073": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "개수는 같고 높이가 다른 충돌은 명확하나, 블록에서 분수로 넘어가는 단계가 간접적이고 곧바로 같은 분모로 가서 충돌 활용이 약함."
+ },
+ "K074": {
+  "contribution": 4,
+  "evidence": 5,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "답을 미리 공개해 선행학습 학생의 답 외치기를 무력화하고, 분모를 왜 안 더하는지에 집중시킨다. '규칙이라서'와 크기 표시를 구별해 셈."
+ },
+ "K075": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "소극 학생의 첫 발화를 확보하는 구조는 근거가 있으나 절차가 복잡하고, 순회하며 13쌍의 첫 발화를 모두 듣기는 어렵다."
+ }
+}
