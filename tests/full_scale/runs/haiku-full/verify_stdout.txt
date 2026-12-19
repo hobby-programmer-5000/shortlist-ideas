@@ -38,7 +38,7 @@
 [INFO] 비용 USD(하네스 가격표 기준 계산) — 0.9265
 [INFO] 가짜 응답 실행인가 — False
 [INFO] 병합으로 빠진 초안 / 제외된 초안 — [21, 28]
-[INFO] 병합 방식 / 재사용한 실행 — ['single', '']
+[INFO] 병합 방식 / 재사용한 실행 / 이어받은 실행 — ['single', '', '']
 [INFO] 보충 회차 — [{'round': 1, 'need': 47, 'written': 50, 'kept': 5, 'duplicate': 45, 'excluded': 0, 'unjudged': [], 'unprocessed': 0}, {'round': 2, 'need': 42, 'written': 50, 'kept': 15, 'duplicate': 35, 'excluded': 0, 'unjudged': [], 'unprocessed': 0}]
 [INFO] 상위 선발의 출처 분포 — {'n': 80, '묶음_종류': 27, '보충_묶음에서': 1, '원장_뒤쪽_절반에서': 51}
 [INFO] 구제 선발의 출처 분포 — {'n': 20, '묶음_종류': 17, '보충_묶음에서': 1, '원장_뒤쪽_절반에서': 12}

@@ -1,0 +1,202 @@
+{
+ "K001": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "준비물 없이 전원 짝 활동으로 단위 교환을 스스로 찾게 하나, 덧셈과의 연결이 약하고 순회 관찰로 13쌍을 세기는 거칠다."
+ },
+ "K002": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "지연 확인으로 유지 여부를 학생별로 판별하는 측정 설계는 좋으나, 깨달음을 만드는 활동이 아니고 다음 날 시간이 추가로 필요하다."
+ },
+ "K003": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "처음 보는 쌍에서 '셀 수 있다/없다' 판정과 세 무더기 분류가 1단계 기준과 직접 맞고 쪽지만 필요하나, 본 활동 설계는 덜 구체적이다."
+ },
+ "K004": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "개수만으로 양을 알 수 없다는 충돌을 전원이 자기 그림에서 겪고 준비물이 없다. 다만 분수 덧셈으로 잇는 다리가 추가로 필요하다."
+ },
+ "K005": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "이유의 질을 비교하게 하는 점은 좋으나 설명을 교사가 먼저 제시해 자기 발견이 약하고, 재투표는 동조 효과와 구별되지 않는다."
+ },
+ "K006": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "목표 오류 2/5를 자기 그림에서 '합이 더한 것보다 작다'로 스스로 반박하게 하고 새 쌍 전이도 확인한다. 3학년이 3등분·5등분을 정확히 접기 어려운 점이 위험이다."
+ },
+ "K007": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "개수 세기 오류와 분모 더하기 오류를 한 장면에서 각각 짚는지 구별할 수 있고 칠판만 필요하나, 3/4까지 요구하는 것은 첫 차시에 다소 높다."
+ },
+ "K008": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "단위를 붙여 말로 옮기는 과정에서 이름을 통일할 수 없어 멈추게 하는 원리가 단위분수 선수학습과 맞고 공책만으로 전원이 참여한다."
+ },
+ "K009": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "따라 말하기와 자기 이해를 가르는 문항 설계로는 유용하나 활동이 아니라 평가 장치이며, 표현 분류는 교사 주관에 기댄다."
+ },
+ "K010": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "2등분·4등분은 3학년도 접기 쉽고 조작 결과물 자체가 답이 되어 말하기가 부담스러운 학생도 참여한다. 종이띠 75개의 준비와 배부에 시간이 든다."
+ },
+ "K011": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "cm·mm 경험을 분수 단위와 한 틀로 묶어 '단위'의 뜻을 스스로 일반화하게 하고 칠판만 필요하다. 3/8 오류가 같은 종류임을 알아채려면 유추의 폭이 크다."
+ },
+ "K012": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "'못 더함'과 '모르겠음'을 가르는 응답 형식이 판별에 유용하나, 정답으로 인정한다고 미리 알리면 함정이 드러나고 그 자체가 발견 활동은 아니다."
+ },
+ "K013": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "3분, 칠판만으로 전원이 세기가 끊기는 순간을 겪고 공책 문장으로 25명을 셀 수 있다. 합창에서는 동조가 섞이고 덧셈과의 연결이 따로 필요하다."
+ },
+ "K014": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "답을 미리 공개해 선행학습 학생의 답 외치기를 무력화하고 과제를 이유 설명으로 돌린다. '규칙이라서'와 크기 표시를 그림에서 구별해 셀 수 있다."
+ },
+ "K015": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "전원이 동시에 답을 들어 답이 갈리는 것을 학급 전체가 눈으로 보게 한다. 3학년의 '4분의 1시간' 이해가 불확실하고 토론은 일부 학생이 주도할 위험이 있다."
+ },
+ "K016": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 분모 차시의 핵심 오류 3/8을 '피자가 두 판이 된다'는 모순으로 스스로 깨게 한다. 3/8 쪽이 거의 없거나 25명 이동이 길어지면 효과가 줄어든다."
+ },
+ "K017": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "소극 학생의 설명을 받아 적어 13장으로 확인하는 구조가 '다수가 도달하는지' 기준에 맞으나, 정리 단계 장치여서 깨달음 자체는 앞선 활동에 의존한다."
+ },
+ "K018": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "'두 판이 한 판이 된다'는 모순은 선명하나 2/2 표기와 4/4=1을 알아야 하고, 반쪽 사례와 속도를 비교하려면 대조 설계가 따로 필요하다."
+ },
+ "K019": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "처음 보는 쌍에서 이유를 설명하는지 25명 전원을 세는 출구 과제로 기준과 맞으나, 문항이 결론을 전제해 발견을 만드는 부분이 없고 새로움이 작다."
+ },
+ "K020": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 2,
+  "added": 4,
+  "note": "조각을 찢어 재료를 통일하는 행동이 안내 없이 나오는지 볼 수 있어 강하다. 다만 4등분·8등분 조각 세트를 미리 만들어야 하고, 모둠 안에 구경꾼이 생기며 통분에 가까워진다."
+ },
+ "K021": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "분모 숫자 모양만 보는 요령을 걸러내는 반례 문항으로, 잘못 거른 학생을 셀 수 있다. 주 활동을 보완하는 장치이며 단독으로는 발견을 만들지 못한다."
+ },
+ "K022": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "한국어 분수 읽기('4분의 1이 세 개')를 단서로 써 준비물 없이 이름 충돌을 겪게 한다. 합창에서 멈추는지 듣는 방식으로는 개인별 확인이 어렵다."
+ },
+ "K023": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 5,
+  "note": "결론은 맞고 이유가 틀린 주장을 가르는 발상이 독창적이고 '5대 3' 응답은 셀 수 있다. 덧셈이 아닌 비교 과제이며 6등분과 1/2=3/6은 첫 차시에 과하다."
+ },
+ "K024": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "수직선에서 '더했는데 거의 안 갔다'는 모순을 보게 하나, 3학년이 4등분·8등분 수직선을 직접 그리기 어렵고 짝 설명을 듣는 관찰은 거칠다."
+ },
+ "K025": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "우연이 쉬운 짝과 막힌 짝을 만들어 학급 안에 자연 대조가 생기고, 그 차이를 학생들이 조각 크기로 설명하게 된다. 3·5등분처럼 접기 어려운 조합과 종이띠 준비가 변수다."
+ }
+}

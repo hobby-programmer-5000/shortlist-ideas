@@ -966,6 +966,8 @@ def main():
     ap.add_argument("--reuse-drafts-from", default="", help="같은 runs-dir의 다른 실행에서 기준·관점·첫 초안 묶음을 복사해 쓴다")
     ap.add_argument("--continue-from", default="",
                     help="같은 runs-dir의 다른 실행에서 기준·관점·초안 전부와 그 단계의 호출 기록을 복사해, 병합과 보충을 이어 간다")
+    ap.add_argument("--continue-stage", choices=["merge", "score"], default="merge",
+                    help="--continue-from과 함께 쓴다. merge: 병합과 보충을 이어 간다. score: 확정된 원장까지 가져와 채점부터 새로 부른다 (같은 원장의 반복 실행)")
     ap.add_argument("--supplement-oversample", default="1",
                     help="보충 회차별로 모자란 수의 몇 배를 쓸지. 쉼표로 나열하고 마지막 값을 이후 회차에 쓴다 (예: 1,3)")
     ap.add_argument("--supplement-min-rate", type=float, default=0.0,
@@ -987,6 +989,7 @@ def main():
     manifest = dict(scenario=args.scenario, task=task, scale=args.scale, config=run.cfg, model=args.model,
                     effort=args.effort, seed=args.seed, fake=args.fake, supplement_rounds=args.supplement_rounds, merge=args.merge,
                     reused_from=args.reuse_drafts_from, continued_from=args.continue_from,
+                    continue_stage=args.continue_stage if args.continue_from else "",
                     supplement_oversample=args.supplement_oversample, supplement_min_rate=args.supplement_min_rate,
                     require_full_ledger=args.require_full_ledger,
                     discovery_sha256=hashlib.sha256(DISCOVERY.read_bytes()).hexdigest())
@@ -1015,6 +1018,10 @@ def main():
                       *[c for c in sorted((src / "calls").glob("*.json"))
                         if c.name.split("__")[0] in ("criteria", "lenses", "drafts", "merge")]]:
                 save_json(run.p(str(f.relative_to(src))), load_json(f))
+            if args.continue_stage == "score":
+                # 원장이 같으면 섞는 순서와 질문도 같다. 채점 이후의 호출 기록은 가져오지 않으므로 모두 새로 부른다
+                for rel in ("03_merge.json", "04_ledger.json"):
+                    save_json(run.p(rel), load_json(src / rel))
         save_json(run.p("run.json"), dict(manifest, started=time.strftime("%Y-%m-%dT%H:%M:%S%z")))
 
     try:

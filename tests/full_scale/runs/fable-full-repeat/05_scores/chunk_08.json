@@ -1,0 +1,362 @@
+{
+ "I0513": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "리듬 함정은 주의력 실수를 드러낼 뿐 단위 이유의 발견으로 이어질 근거가 약하고 교사 시연 중심이다.",
+  "chunk": 8
+ },
+ "I0001": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "칠판만으로 '2조각'의 무의미함을 드러내 충돌을 만든다. 손든 수 관찰은 다수 도달을 판별하기에 다소 거칠다.",
+  "chunk": 8
+ },
+ "I0304": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "전체 기준 논쟁은 분모 더하기 오류와 닿지만 3학년 첫 차시에 두 답 모두 참이 되어 혼란을 줄 위험이 있다.",
+  "chunk": 8
+ },
+ "I0594": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "말하기 부담을 줄인 표현 수단일 뿐 발견을 일으키는 장치가 아니다. 동그라미 위치로 이해 지점을 가르는 관찰은 구체적이다.",
+  "chunk": 8
+ },
+ "I0045": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "처음 보는 분수 쌍에서 그림으로 이유를 대게 해 고정한 판정 기준과 직접 일치한다. 25명 기준 집계와 교사 대조도 갖췄다.",
+  "chunk": 8
+ },
+ "I0129": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "사물함으로 덩어리와 낱칸의 충돌을 만들 수 있다. 다만 교실 구조에 의존하고 25명이 직접 가리키는 동선 관리가 부담이다.",
+  "chunk": 8
+ },
+ "I0037": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 분모에서 분모까지 더하는 오류를 자기 종이 칸 수로 반박하게 한다. 새 문제에서의 이유 설명 확인도 포함한다.",
+  "chunk": 8
+ },
+ "I0012": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "예상을 남겼다가 끝에 지우는 전후 구조는 유용하지만 발견 자체는 중간 활동에 달려 있다.",
+  "chunk": 8
+ },
+ "I0644": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "합쳐도 조각 크기가 그대로임을 재어 확인하고 3/8을 그림으로 반박한다. 손가락 폭 측정은 부정확할 수 있다.",
+  "chunk": 8
+ },
+ "I0189": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 4,
+  "note": "되던 방법이 안 되는 대비는 강력하다. 그러나 직소 이동 두 번을 40분 안에 3학년 25명으로 운영하기는 빠듯하다.",
+  "chunk": 8
+ },
+ "I0669": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "최소 묶음 제약으로 다른 분모의 벽에 부딪히게 한다. 분류 과제 중심이라 그림으로 이유를 설명하는 단계는 약하다.",
+  "chunk": 8
+ },
+ "I0031": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "이면지 한 장 앞뒤에 되는 경우와 막히는 경우를 대비시켜 전원이 스스로 이유를 쓴다. 차시 중심과 준비물 조건에 모두 맞는다.",
+  "chunk": 8
+ },
+ "I0725": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 분모 차시에 직접 맞닿고 새 문제 5/12 반박 인원을 센다. '임무·집으로' 맥락이 불명확해 실행 범위가 모호하다.",
+  "chunk": 8
+ },
+ "I0514": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "자기 표기를 먼저 지어내게 해 분모 유지 여부가 공책에 드러난다. 앞선 세기 활동의 질에 의존한다.",
+  "chunk": 8
+ },
+ "I0130": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "눈금 없는 조각으로 '몇 등분이냐'는 요구를 끌어낸다. 전체 문답이라 질문하는 소수만 드러날 수 있다.",
+  "chunk": 8
+ },
+ "I0700": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "2/5 오류를 짚는 질문을 전원이 한 줄로 쓰고 크기 언급 여부로 구분한다. 발견보다는 적용·점검 성격이다.",
+  "chunk": 8
+ },
+ "I0628": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "조각 이름 붙이기의 불편으로 단위 이름을 끌어낸다. 불편이 덧셈 질문으로 이어진다는 것은 가설에 머문다.",
+  "chunk": 8
+ },
+ "I0665": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "한글 읽기로 분모가 단위 이름임을 언어로 드러낸다. 표면적 말머리 분류에 그쳐 왜 맞춰야 하는지의 이유로는 약하다.",
+  "chunk": 8
+ },
+ "I0026": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "학생 자신의 규칙을 몸으로 아는 문제에 적용해 모순을 스스로 보게 한다. 목표 오류를 직접 겨냥하고 판정 문장도 구체적이다.",
+  "chunk": 8
+ },
+ "I0243": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "분모 크기 감각을 바로잡는 선행 활동이다. 덧셈에서 단위를 맞추는 이유와는 간접적으로만 이어진다.",
+  "chunk": 8
+ },
+ "I0125": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 3,
+  "note": "막힌 종이를 자료화해 참여 장벽을 낮추는 분위기 장치다. 단위 발견의 구조는 따로 필요하고 칠판 부착 재료가 든다.",
+  "chunk": 8
+ },
+ "I0360": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "'무엇의' 꼬리표는 전체 기준 문제를 다룬다. 조각 크기 단위와는 초점이 다르고 투표로 규칙을 정하면 발견이 얕아질 수 있다.",
+  "chunk": 8
+ },
+ "I0116": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "짝이 두 답을 나눠 맡아 그림으로 겨루므로 전원이 참여한다. 2/8 그림에서 조각이 작아지는 것을 스스로 볼 기회가 있다.",
+  "chunk": 8
+ },
+ "I0632": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "양은 보이는데 이름을 붙일 수 없는 그림으로 보조선의 필요를 끌어낸다. 전체 문답 위주여서 다수 도달 확인이 약하다.",
+  "chunk": 8
+ },
+ "I0696": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "각자 다른 오답을 검사해 구경꾼이 없고 일반 규칙 여부로 판별한다. '기계' 설정이 불명확하고 25명은 4인 모둠으로 딱 나뉘지 않는다.",
+  "chunk": 8
+ },
+ "I0112": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "칸 수만으로는 답할 수 없는 정보 격차로 분모의 필요가 자연스럽게 요구된다. 25명 홀수 짝 처리와 기록 방법이 미정이다.",
+  "chunk": 8
+ },
+ "I0445": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 3,
+  "note": "전원이 수 없이 설명해 단위 표현이 퍼지게 한다. 두 모둠만 표본으로 보고, 엄지 표시는 실제 이해를 보장하지 않는다.",
+  "chunk": 8
+ },
+ "I0584": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "세모·동그라미 집계로 나누기와 답의 관계를 데이터로 보여 준다. 3학년에게 기호 구분과 이동 관리가 부담이다.",
+  "chunk": 8
+ },
+ "I0591": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "답을 가리고 그림만 보게 해 베끼기를 막는다. 예상은 속으로만 해서 관찰하기 어렵다.",
+  "chunk": 8
+ },
+ "I0627": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "세 조각이 한 판이 되는 놀라움은 좋다. 질문 붙이기와 투표의 절차 비용이 크고 초점이 질문 선정으로 분산된다.",
+  "chunk": 8
+ },
+ "I0062": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "몸 모형으로 한 명 몫의 차이를 보여 준다. 줄 준비와 고른 배치의 정밀도가 문제이고 서는 학생 외에는 관찰에 치우친다.",
+  "chunk": 8
+ },
+ "I0261": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "전달 실패로 같은 간격 눈금의 필요를 발명하게 한다. 덧셈과의 연결이 간접적이고 두 차례 전달에 시간이 많이 든다.",
+  "chunk": 8
+ },
+ "I0615": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "쪽지 25장을 세 묶음으로 분류해 다수 도달을 직접 센다. 발견을 일으키는 활동이 아니라 확인 도구다.",
+  "chunk": 8
+ },
+ "I0637": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "도입 질문에 끝에서 답하게 해 낱말 변화를 비교한다. 발견 자체는 중간 활동에 의존한다.",
+  "chunk": 8
+ },
+ "I0505": {
+  "contribution": 2,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "사전 결정 규칙과 구간으로 판별과 후속 조치가 명확하다. 학생 활동이 아니라 교사의 평가 절차다.",
+  "chunk": 8
+ },
+ "I0469": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "매체를 바꿔 구조 전이를 확인한다. 모눈 선행 활동과 색종이가 필요하고 통분 쪽으로 차시 범위를 넘을 수 있다.",
+  "chunk": 8
+ },
+ "I0088": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "띠를 다시 접었는지로 25명의 이해를 한눈에 센다. 지시만 주어 스스로 단위를 맞추게 하지만 다른 분모로 범위가 넓어진다.",
+  "chunk": 8
+ },
+ "I0592": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "한 칸 길이 비교로 같이 셀 수 있는 조건을 끌어낸다. 손가락 너비 기억이 부정확하고 띠 길이 통제가 필요하다.",
+  "chunk": 8
+ },
+ "I0255": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 5,
+  "note": "3+2가 5가 안 되는 사례를 직접 만들어 '같은 크기일 때'라는 조건을 찾게 한다. 발상이 새롭지만 3학년에게 개방도가 높다.",
+  "chunk": 8
+ },
+ "I0003": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "준비물 없이 전원이 예상을 적고 투표한다. 2/8 지지자 수의 전후 변화와 이유를 확인하는 구조가 명확하다.",
+  "chunk": 8
+ }
+}

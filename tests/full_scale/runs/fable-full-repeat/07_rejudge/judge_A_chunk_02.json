@@ -1,0 +1,202 @@
+{
+ "K026": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "공평 나눔 맥락에서 반을 4분의 2로 바꿔야 합이 1이 됨을 종이로 확인하나, 세 명 중 조작하지 않는 학생이 생길 수 있고 새 쌍 전이 확인은 없음"
+ },
+ "K027": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "전원 동시 응답으로 사전 오개념을 드러내고 그림 검증을 시키며 준비물은 이면지뿐이나, 1/2+1/3은 3학년이 그림으로도 풀기 어려워 '틀렸다'까지만 갈 위험"
+ },
+ "K028": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 5,
+  "note": "점수 전략으로 '같은 수로 접자'를 스스로 제안하게 하는 구조가 독창적이나, 규칙 이해에 시간이 들고 요행 점수로 이유 설명 없이 끝날 수 있음"
+ },
+ "K029": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "절차형과 이유형 문장을 분류하는 판별법은 뛰어나지만, 깨달음을 일으키는 본 활동이 없는 정리·평가 장치에 가까움"
+ },
+ "K030": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "분류 기준 충돌 뒤 그려 더하기로 판정하는 구조는 타당하나, 분자 같은 묶음을 그려 더하는 일이 3학년에게 버겁고 발견이 '쉬웠다' 수준에 머물 수 있음"
+ },
+ "K031": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "결말 쓰기가 새 상황 설명 평가를 겸하는 점은 좋으나, 중간 활동이 명시되지 않아 깨달음의 작동 원리가 비어 있음"
+ },
+ "K032": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "예상이 뒤집히며 빠진 정보를 스스로 적게 하는 강한 도입이고 준비가 거의 없으나, 비교에 그쳐 덧셈으로의 연결은 따로 필요함"
+ },
+ "K033": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "언어 장벽 없는 도입으로 접근성은 좋으나, 엄지 표시만으로는 이유 설명을 확인하기 어렵고 다문화 학생 유무도 미확인 가정"
+ },
+ "K034": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "분자·분모 각각 더하는 오류를 같은 분모 범위에서 종이 한 장으로 직접 반박하고, 새 문제 1/3+1/3에서 2/6을 스스로 짚는지 보는 판별이 고정 기준과 정확히 일치"
+ },
+ "K035": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "단위 없는 보고가 실패하는 경험과 '몇 분의 1짜리' 자발 표현 계수는 좋으나, 역할별 등분 수 배정과 가림막 운영이 번거롭고 25명 4인 모둠이 딱 맞지 않음"
+ },
+ "K036": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "통분 전 단계에서 범위로 말하는 정직한 틀은 유용하나, 핵심 목표인 '왜 단위를 맞추는가'가 아니라 어림에 초점이 있음"
+ },
+ "K037": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "'2개'가 2/2인지 2/4인지 정할 수 없는 상황에서 큰 조각을 스스로 다시 접게 하는 구조가 목표에 직결되고 이면지만 필요하나, 판별이 행동 관찰뿐이라 설명 확인이 약함"
+ },
+ "K038": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "길이 단위 혼용 경험에서 한 단위로 말할 필요를 끌어내는 유추는 신선하나, 5/8과의 비교는 3학년 도입 차시에 과하고 활동 형태가 불명확"
+ },
+ "K039": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "'같은 조각'의 뜻을 애매한 예로 다듬어 크기 표현을 끌어내는 좋은 정교화 장치이나, 발견 이후 단계용이고 교사 주도 문답이라 전원 참여가 약함"
+ },
+ "K040": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "공평 판단에서 합쳐 보고하기로 이어져 덧셈과 연결되고 짝 활동으로 전원이 참여하나, '세 조각'으로 바꾸는 도약에 대한 발판이 부족"
+ },
+ "K041": {
+  "contribution": 4,
+  "evidence": 5,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 분모 세 문제에서 규칙 답이 모두 절반이 되는 패턴을 전원이 공책에서 확인하나, '규칙 답'을 교사가 제시해야 하고 틀렸다는 것에서 이유까지 가는 다리가 약함"
+ },
+ "K042": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "스무 명 기준의 진행·되돌아가기 판단은 다수 도달 여부를 재는 뛰어난 점검 장치이나, 발견을 일으키는 활동이라기보다 형성평가에 가까움"
+ },
+ "K043": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "분수를 조각 이름과 개수로 읽게 해 분모가 변하지 않는 이유를 겨냥하고 '열여덟' 등장 수라는 판별이 선명하나, 놀이를 교사가 제시하므로 자기 발견 성격은 약함"
+ },
+ "K044": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "칸 수 동률 판정을 둘러싼 짝 다툼에서 다시 나누기를 스스로 제안하게 하고 새 쌍을 그림으로 설명하는 학생 수를 세어 기준과 일치하나, 덧셈이 아닌 비교 맥락"
+ },
+ "K045": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "말이 되는 경우를 직접 그려 만들며 조각 크기가 숨은 정보임을 전원이 구성하고 공책만 필요하나, 비교 맥락이라 덧셈 연결은 별도 단계 필요"
+ },
+ "K046": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "'답하려면 알아야 할 것'을 학생이 정의하게 하는 구조와 비율 계수는 좋으나, 말 없는 시연이 3학년에게 너무 열려 있어 숫자 답만 쓰고 멈출 위험"
+ },
+ "K047": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 분모 중심 차시에 맞추면서 되는 경우와 막히는 경우를 한 장 앞뒤로 대비시켜 '왜 바로 됐는지'를 쓰게 하는 설계가 목표와 교육과정 가정에 가장 잘 맞음"
+ },
+ "K048": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "예상을 지우지 못하게 해 변화가 남고 4칸 새 문제까지 한 장에 담아 판별이 뛰어나나, 어떤 문제를 쓰는지 없어 인지 충돌의 내용이 비어 있음"
+ },
+ "K049": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "판 수 투표 뒤 띠 그림으로 순위가 뒤집히는 경험이 반복 합산과 연결되고 판서와 공책만 필요하나, 판 크기를 교사가 미리 알려 주어 발견의 폭이 다소 줄어듦"
+ },
+ "K050": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "'셀 수 있게 만들어 보라'는 지시만으로 재접기를 유도하고 머리 위로 든 띠로 25명을 한눈에 판별하나, 띠 50장이 필요하고 접은 이유 설명은 일부만 확인"
+ }
+}

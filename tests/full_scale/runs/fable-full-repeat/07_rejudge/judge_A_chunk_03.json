@@ -1,0 +1,202 @@
+{
+ "K051": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "세기가 끊기는 충돌 뒤 재분할로 해결까지 이어지고 선 긋기 여부로 판별이 분명하나, 3학년 동분모 차시 범위를 다소 넘는다."
+ },
+ "K052": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 3,
+  "added": 3,
+  "note": "발견 활동이 아니라 개인별 확인 도구이며 25명 집계가 뚜렷하지만, 7분 안에 그림·이유 쓰기와 공책 돌려 읽기까지 하기는 빠듯하다."
+ },
+ "K053": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "준비물 없이 전원이 참여하지만 2/6 주장을 교사가 던지고, 회전량을 조각 크기 개념으로 옮기는 연결이 약하다."
+ },
+ "K054": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "접기 오차와 단위 차이를 구별하는 보조 단계로는 유용하나, 덧셈에서 단위를 맞추는 이유에 직접 닿지 않는다."
+ },
+ "K055": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "분모는 종류, 분자는 개수라는 대응이 분모를 더하지 않는 이유를 주지만, 다른 단위와 부딪히는 충돌이 없어 형식 유추에 그칠 수 있다."
+ },
+ "K056": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "눈으로 본 길이 순위와 잘못 더한 숫자 순위의 어긋남이 스스로 드러나는 충돌 구조이나, 띠 준비와 찢기 정확도, 경쟁 관리에 시간이 든다."
+ },
+ "K057": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "목표 오류를 학생 자신의 규칙으로 세워 답을 이미 아는 사례로 스스로 반증하게 하며, 종이 한 장으로 되고 X표와 이유 문장으로 판별이 명확하다."
+ },
+ "K058": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "규칙이라는 말을 금지하고 접기로 설득하게 해 이유 설명을 강제하며 새 오류 지적으로 전이를 확인하나, 오류임이 미리 주어져 발견성은 조금 낮다."
+ },
+ "K059": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "어림과 계산의 충돌은 좋으나 1/2+1/3=2/5처럼 어림으로도 걸러지지 않는 경우가 있고, 조각 크기라는 이유까지 가는 경로가 간접적이다."
+ },
+ "K060": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "새 분수로 분류 수와 오류 지적 이유 수를 따로 세는 평가 설계가 우수하나, 발견을 일으키는 활동이 아니라 정리·평가 도구다."
+ },
+ "K061": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 5,
+  "note": "전체를 고정해야 한다는 관점은 독창적이지만 비율 상황과의 구별은 3학년에게 어렵고, 오히려 2/4가 맞다는 혼란을 굳힐 위험이 있다."
+ },
+ "K062": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "전원의 이유 문장을 분류하고 쪽지 이동으로 변화를 볼 수 있으나, 깨달음을 일으키는 장치가 약하고 쪽지가 필요하며 25명 이동 관리 부담이 있다."
+ },
+ "K063": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "같은 양을 더했는데 답이 달라지는 모순 논증은 날카로우나, 동치분수가 전제되고 추상적이어서 다수 3학년이 도달하기 어려우며 단위 이유로 직접 이어지지 않는다."
+ },
+ "K064": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "횟수와 크기의 혼동을 고쳐 쓰는 과제는 적절하나, 그림을 교사가 제시해 학생이 부딪히는 정도가 약하고 수직선과 여러 단위가 섞여 부담이 있다."
+ },
+ "K065": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "자기 말로 만든 점검 질문을 새 쌍에 적용해 25명 모두 공책 한 줄로 확인할 수 있으나, 앞선 조각 활동에 의존하는 마무리 장치다."
+ },
+ "K066": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "환전 비유와 띠 그림은 직관적이나, 바꾼 뒤에야 세게 하는 절차를 미리 주어 왜 필요한지의 발견이 줄고 통분 범위로 넘어간다."
+ },
+ "K067": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "그림을 식과 말로 번역하고 정정하게 하는 구조는 소극 학생에게 맞지만, 1/2+1/4는 그림으로 그릴 수 있어 곤란이 생긴다는 가정이 약하다."
+ },
+ "K068": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "전체 크기가 다른 1/4 쌍으로 숫자만 보는지를 한눈에 가르는 점이 좋으나, 확인 도구이고 연필 신호는 옆 사람을 따라 할 수 있다."
+ },
+ "K069": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "불편을 먼저 겪고 같은 분모 덧셈을 그 해소로 경험하게 하는 순서 뒤집기가 교육과정에 맞고 준비물이 없으나, 불편을 말로 꺼내는 학생이 일부일 수 있다."
+ },
+ "K070": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "지시 없이 같은 크기끼리 모으는 분류 행동으로 깨달음이 드러나고 쓰기 부담이 없으나, 자르기 준비와 정확도, 반 개를 4분의 1 둘로 바꾸지 않으면 답이 열려 버리는 문제가 있다."
+ },
+ "K071": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "숫자를 금지하고 짝의 그림을 분수 하나로 읽게 해 이름 붙일 수 없는 막힘을 전원이 겪지만, 1/3을 그리기 어렵고 막힘 뒤의 해소 단계가 없다."
+ },
+ "K072": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "종이 한 장으로 같은 단위 합치기부터 충돌, 한 번 더 접어 스스로 해결하기까지 완결되며, 지시 없이 다시 접는 행동으로 판별할 수 있다."
+ },
+ "K073": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "1/2와 1/4 조각 앞에서 '2조각'이 답이 안 되는 충돌은 좋으나, 조각을 가리고 먼저 말하게 하는 장치의 논리가 다소 불명확하고 순회 체크가 13쌍에 미치기 어렵다."
+ },
+ "K074": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "'가끔 맞다'의 조건을 찾는 것이 곧 조각 크기가 같을 때를 발견하는 일이고 준비물 없이 수준차를 흡수하나, 분모를 더하는 오류는 직접 다루지 못할 수 있다."
+ },
+ "K075": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "공책 칸으로 보폭 차이를 드러내 준비가 없으나, 덧셈이 아니라 단위 크기 비교에 머물고 판별 관찰도 발화에 의존해 느슨하다."
+ }
+}

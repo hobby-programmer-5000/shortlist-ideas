@@ -1,0 +1,362 @@
+{
+ "I0649": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "개인 기록 선행으로 전원 참여를 보장하고 공책으로 셀 수 있으나, 단위 충돌을 일으키는 핵심 과제는 다른 활동에 의존한다.",
+  "chunk": 5
+ },
+ "I0554": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 2,
+  "note": "정리 과제가 분류를 끌어내지만 덧셈에서 단위를 맞추는 이유와의 연결이 간접적이고 조각 준비가 전제된다.",
+  "chunk": 5
+ },
+ "I0254": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "눈금 사이에 떨어지는 경험이 단위 불일치를 직접 드러내지만 3학년이 눈금 띠를 정확히 그리는 데 시간과 오차 부담이 있다.",
+  "chunk": 5
+ },
+ "I0461": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "네 컷의 막힘·바꾸기 컷으로 이해를 수거해 확인할 수 있으나 발견 자체는 앞선 시계 활동에 의존하고 마지막에 시간이 빠듯하다.",
+  "chunk": 5
+ },
+ "I0055": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "섞인 조각을 세려면 분류부터 해야 하는 상황이 설명 없이 단위 필요를 행동으로 드러내고 종이만으로 가능하다.",
+  "chunk": 5
+ },
+ "I0431": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "두 장이 한 장이 된다는 모순이 분자·분모 각각 더하기 오류를 종이 두 장만으로 선명하게 반박한다.",
+  "chunk": 5
+ },
+ "I0362": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "판정관 역할 순환으로 헷갈리는 학생의 말하기를 보장하나 모둠별 한 번 듣기로는 25명 확인이 거칠다.",
+  "chunk": 5
+ },
+ "I0266": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "전원이 움직이며 섞인 크기에서 증명이 막히는 충돌을 겪지만 이동 관리와 팀별 증명 관찰이 교사 한 명에게 부담이다.",
+  "chunk": 5
+ },
+ "I0681": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "학생 말만 옮기는 세 칸 판서가 규칙 요약 회귀를 막고 새 쌍 쪽지로 확인하나 예시가 같은 분모뿐이라 충돌 강도가 약하다.",
+  "chunk": 5
+ },
+ "I0506": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "세기가 저절로 끊기는 순간을 3분에 만들고 공책 문장으로 25명 도달 수를 바로 셀 수 있으며 준비물이 없다.",
+  "chunk": 5
+ },
+ "I0730": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "통분 전 단계에서 범위로 말하는 틀은 수준에 맞지만 왜 단위를 맞추는지의 발견보다는 어림 태도에 가깝다.",
+  "chunk": 5
+ },
+ "I0626": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "흐린 선이 재단위화를 돕지만 교사 그림 중심이라 전원 참여 구조가 약하고 선이 답을 미리 보여 줄 수 있다.",
+  "chunk": 5
+ },
+ "I0653": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "계산 전 멈춤과 손가락 동시 표시로 전원을 확인할 수 있으나 이상함을 알아채는 것에서 이유 설명까지는 따로 설계가 필요하다.",
+  "chunk": 5
+ },
+ "I0368": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "고르지 않은 보폭 판정과 이유 한 줄을 동시에 들어 올려 다수 도달 여부를 한눈에 세며 준비물이 없다.",
+  "chunk": 5
+ },
+ "I0375": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "보폭이 바뀌는 순간을 포착하게 하나 I0368과 원리가 겹치고 손 들기는 친구를 따라 할 여지가 있다.",
+  "chunk": 5
+ },
+ "I0078": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "금지어가 절차 언어를 막아 의미 설명을 요구하는 점은 뚜렷하나 주로 선행 학생에게 작용하고 짝별 관찰이 어렵다.",
+  "chunk": 5
+ },
+ "I0182": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "세 오답의 공통점 찾기가 겉모양 답과 의미 답을 구분해 주지만 오류를 교사가 제시하므로 스스로 부딪히는 정도는 낮다.",
+  "chunk": 5
+ },
+ "I0101": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "문장틀이 소극 학생의 발화를 열고 틀 없는 새 문제와 비교하는 설계가 있으나 틀이 이유의 방향을 미리 알려 준다.",
+  "chunk": 5
+ },
+ "I0687": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "판서를 가리고 새 쌍을 설명하게 해 베끼기와 이해를 구별하는 확인 장치로 강하지만 발견 활동 자체는 아니다.",
+  "chunk": 5
+ },
+ "I0706": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "질문 짓기라는 선행 활동이 전제되어 단독으로는 불완전하고 3학년에게 질문의 기능을 평가하게 하는 것은 메타 부담이 크다.",
+  "chunk": 5
+ },
+ "I0590": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "표시의 뜻을 바꿔 위축을 줄이는 정서적 장치이나 선행 활동에 의존하고 공책 세 권을 25명이 함께 보기 어렵다.",
+  "chunk": 5
+ },
+ "I0460": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "비교로의 전이는 이해를 다지지만 첫 차시 핵심에서 벗어난 확장이고 시각 읽기 숙달을 전제한다.",
+  "chunk": 5
+ },
+ "I0466": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "선 긋기 변신을 도구로 익힌 뒤 힌트 유무로 적용 학생 수를 나눠 세는 설계가 구체적이고 공책만으로 가능하다.",
+  "chunk": 5
+ },
+ "I0572": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "분수 크기가 약속이 아님을 다루는 선행 개념 보정으로, 단위를 맞추는 이유와는 간접적이며 게임 맥락에 의존한다.",
+  "chunk": 5
+ },
+ "I0607": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "무엇을 세었는지 묻는 틀이 단위로 주의를 돌리고 낱말 변화를 셀 수 있으나 '달랐다'는 틀이 답의 방향을 일부 알려 준다.",
+  "chunk": 5
+ },
+ "I0401": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 2,
+  "note": "낱말을 통일하면 토의가 정돈되지만 단위 발견에는 보조적이고 관찰 지표가 이해 여부를 가르지 못한다.",
+  "chunk": 5
+ },
+ "I0348": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "되는 경우와 안 되는 경우의 대조에서 규칙 문장을 만들게 하고 '분모가 같으면'과 '같은 전체' 수준을 구분해 기록한다.",
+  "chunk": 5
+ },
+ "I0153": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "박을 바꿔 세는 청각 경험이 준비물 없이 새 통로를 열지만 분수 덧셈으로 옮기는 다리가 따로 필요하고 박 길이 판단이 흔들릴 수 있다.",
+  "chunk": 5
+ },
+ "I0306": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "단위분수를 세는 단위로 보게 하는 찬반 대립이 같은 분모 차시와 정확히 맞으나 일어서기는 개인별 이해 확인이 거칠다.",
+  "chunk": 5
+ },
+ "I0314": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "전체가 다르면 더할 수 없다는 통찰은 값지지만 함정을 넣은 문장제를 직접 만드는 일은 첫 차시 3학년에게 부담이 크다.",
+  "chunk": 5
+ },
+ "I0502": {
+  "contribution": 2,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "쓰기 능력과 이해를 분리하는 설계는 타당하나 선택지가 이유를 알려 주고 다음 날 확인이 한 차시 범위를 넘는다.",
+  "chunk": 5
+ },
+ "I0093": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "모둠 규칙 문장을 동시에 붙여 개입 지점을 빨리 찾지만 모둠 문장이 개인의 이해를 가릴 수 있다.",
+  "chunk": 5
+ },
+ "I0672": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "다툼 분수를 탐구의 출발점으로 삼는 발상은 좋으나 무엇을 분류하는지가 행에 없어 선행 활동에 의존한다.",
+  "chunk": 5
+ },
+ "I0576": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 넓이에 조각 수가 다른 경험이 단위 크기 인식을 주지만 덧셈과의 연결이 약하고 발언 수 세기는 다수 확인에 부족하다.",
+  "chunk": 5
+ },
+ "I0099": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "목표 오류 2/5를 직접 다루고 새 오류 예시 쪽지로 전이를 확인하며 소극 학생의 부담을 낮추나 1/3 그리기는 다소 어렵다.",
+  "chunk": 5
+ },
+ "I0123": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "모양이 아니라 크기가 기준임을 겹쳐 접어 확인해 단위 개념을 정교하게 하고 종이 한 장으로 가능하나 관찰이 발언에 의존한다.",
+  "chunk": 5
+ },
+ "I0656": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "'아직 못 더함'을 정답으로 인정해 단위 불일치 판단을 드러내고 공책으로 셀 수 있으나 사전 예고가 힌트가 될 수 있다.",
+  "chunk": 5
+ },
+ "I0523": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "40분 조건을 구간별로 명시하고 신호로 진행을 정하는 틀이 실용적이나 활동 내용보다 시간 운영안에 가깝다.",
+  "chunk": 5
+ },
+ "I0684": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "지우지 않고 화살표로 생각의 변화를 남기는 판서 기법이라 보조적이며, 화살표 하나를 고른 학생만 확인된다.",
+  "chunk": 5
+ },
+ "I0090": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "스스로 분류하는 퇴실 쪽지로 25장을 빠르게 훑지만 1/2+1/3이 수업에서 다룬 쌍이면 전이 확인이 아니며 구역 이름이 답을 암시한다.",
+  "chunk": 5
+ }
+}

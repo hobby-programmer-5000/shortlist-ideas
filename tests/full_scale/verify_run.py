@@ -181,7 +181,8 @@ def main(run_dir: Path) -> int:
     n_first = cfg["batches"]
     info("병합으로 빠진 초안 / 제외된 초안", [sum(len(g["members"]) - 1 for g in merge["groups"].values()), len(merge["excluded"])])
     info("병합 방식 / 재사용한 실행 / 이어받은 실행",
-         [merge.get("mode", "single"), man.get("reused_from", ""), man.get("continued_from", "")])
+         [merge.get("mode", "single"), man.get("reused_from", ""),
+          " ".join(x for x in (man.get("continued_from", ""), man.get("continue_stage", "")) if x)])
     if "initial" in merge:
         ini = merge["initial"]
         info("초기 병합: 통과/중복/제외/판정 없음", [ini["kept"], ini["duplicate"], ini["excluded"], len(ini["unjudged"])])

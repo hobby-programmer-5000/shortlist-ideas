@@ -1,0 +1,362 @@
+{
+ "I0702": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "금지어로 자기 말 설명을 유도하지만 발견 자체를 만드는 활동은 아니고 보조 규칙에 가깝다.",
+  "chunk": 17
+ },
+ "I0059": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "컵·숟가락 대비가 직관적이고 학생이 직접 예를 만들지만, 교사의 유도 질문이 결론을 거의 알려 주고 분수로 옮기는 고리가 약하다.",
+  "chunk": 17
+ },
+ "I0241": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "허점 찾기와 규칙 고치기로 크기별로 세야 함을 스스로 도출한다. 다만 쿠폰 규칙을 이해하는 부담과 8분의 1 선지식이 필요하다.",
+  "chunk": 17
+ },
+ "I0330": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "교과서 물음을 역순으로 묻는 것만으로 단위 충돌이 생긴다는 보장이 없고 교과서 구성에 좌우된다.",
+  "chunk": 17
+ },
+ "I0655": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "두 가지 대표 오류를 전원이 채점하며 이유를 쓰고, 조각 크기 언급 비율로 판별할 수 있다. 다만 발견보다 진단 성격이 강하다.",
+  "chunk": 17
+ },
+ "I0526": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "'무엇이' 담당이 이름을 정하지 못해 멈추는 순간이 단위 충돌을 드러낸다. 준비물이 없고 전원이 짝 활동으로 참여한다.",
+  "chunk": 17
+ },
+ "I0288": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "등분의 필요는 드러나지만 덧셈에서 단위를 맞추는 문제와는 간접적으로만 이어지고 쌓아서 비교하는 방식이 부정확하다.",
+  "chunk": 17
+ },
+ "I0257": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "cm 유추로 분모가 단위 이름임을 찾게 한다. 새 식에서 '이름이라서'라고 설명하는지로 판별할 수 있으나 1/10 번역은 교사 주도에 가깝다.",
+  "chunk": 17
+ },
+ "I0270": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "큰 조각을 스스로 찢어 재료를 통일하는 행동이 곧 단위 맞추기의 발견이다. 다만 모둠 조각 준비와 40분 운영 부담이 있다.",
+  "chunk": 17
+ },
+ "I0713": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "구호로 줄이기는 정리 기법이고 발견에는 기여가 작다. 동그라미 분포를 세는 판별 방법은 간편하고 뚜렷하다.",
+  "chunk": 17
+ },
+ "I0425": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "전원이 공책에서 규칙 답과 그림 답의 모순을 겪고 인원수로 셀 수 있다. 다만 분자·분모 각각 더하기 오류에 한정되고 '규칙'을 먼저 제시해야 한다.",
+  "chunk": 17
+ },
+ "I0302": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "위치로 입장을 드러내는 점은 좋다. 발언자는 소수이고 25명 이동 관리와 기록이 어렵다.",
+  "chunk": 17
+ },
+ "I0271": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 3,
+  "note": "쉬운 판과 어려운 판의 대비는 유효하다. 조각 묶음을 준비해야 하고 속도 경쟁이 느린 학생을 배제할 위험이 있다.",
+  "chunk": 17
+ },
+ "I0363": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "공책 칸만으로 보폭과 횟수의 충돌을 짝 전원이 경험한다. 새 쌍에서 보폭을 먼저 확인하는 말이 나오는지로 판별한다.",
+  "chunk": 17
+ },
+ "I0179": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "증상·원인·처방 칸으로 오류 사고를 진단하고 돌아가며 써서 전원이 참여한다. 세 사례를 모둠으로 다루기에는 시간이 빠듯하고 발견보다는 분석이다.",
+  "chunk": 17
+ },
+ "I0060": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "책상 배치로 25명의 이해를 글 없이 빠르게 셀 수 있는 확인 장치다. 발견 활동 자체는 아니고 조각이 이미 있어야 한다.",
+  "chunk": 17
+ },
+ "I0218": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "공평성 감각으로 '같은 크기' 조건을 학생이 규칙에 넣게 한다. 공책을 훑어 조건 유무를 셀 수 있으나 덧셈식과의 연결은 보완이 필요하다.",
+  "chunk": 17
+ },
+ "I0323": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "가짜 수직선을 만들고 찾는 과정에서 칸 크기를 의식하게 된다. 다만 3학년이 수직선 문제를 만드는 것은 난도가 있어 시간이 걸릴 수 있다.",
+  "chunk": 17
+ },
+ "I0398": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "동생에게 설명하기로 학생의 말을 스스로 다듬게 한다. 이미 깨달은 뒤의 정교화 단계이고 판별 관찰이 다소 느슨하다.",
+  "chunk": 17
+ },
+ "I0589": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "익명의 오개념 그림은 안전한 자료다. 25명이 한 책상을 도는 동선에 병목이 생기고 물음표만으로는 이해 여부가 불분명하다.",
+  "chunk": 17
+ },
+ "I0403": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "익명 쪽지로 참여 형평성을 높인다. 제출률은 참여 지표일 뿐 단위 이해를 가르지 못한다.",
+  "chunk": 17
+ },
+ "I0365": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "3/8이 출발점에서 거의 나아가지 않는 모순을 공책 수직선에서 직접 확인한다. 같은 분모 차시에 잘 맞고 목표 오류를 직접 겨눈다.",
+  "chunk": 17
+ },
+ "I0224": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "길이 모델은 단위 차이가 한눈에 보이고 눈금을 다시 긋는 행동으로 판별된다. 종이띠 토막을 준비해야 하고 유도 질문이 다소 직접적이다.",
+  "chunk": 17
+ },
+ "I0636": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "선을 더 그어도 된다는 허락이 재분할 발상을 열 수 있다. 다만 발생 여부가 불확실하고 동치 개념 쪽으로 흐를 수 있다.",
+  "chunk": 17
+ },
+ "I0579": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "빨리 끝낸 학생용 확장 과제라 다수가 도달해야 한다는 기준에는 기여가 제한적이다.",
+  "chunk": 17
+ },
+ "I0664": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "외톨이 분수의 이유를 쓰는 것이 단위 필요성 설명과 이어진다. 다만 분모 숫자만 보고 분류해도 통과할 수 있어 깊이가 불확실하다.",
+  "chunk": 17
+ },
+ "I0038": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "이면지를 찢어 반 장과 반의 반 장을 합쳐 보고하는 과정에서 작은 조각 기준 환산이 자발적으로 나올 수 있다. 전원이 짝 활동을 하고 준비가 거의 없다.",
+  "chunk": 17
+ },
+ "I0476": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "A4 한 장으로 하는 개방 과제라 수준차를 흡수한다. 단위 충돌은 빨리 끝낸 학생만 겪을 수 있어 다수 도달이 불확실하다.",
+  "chunk": 17
+ },
+ "I0131": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "자 눈금으로 조각 수와 실제 길이의 어긋남을 확인한다. 1/2+1/10 조합과 10cm를 전체로 보는 설정이 3학년 도입에 다소 복잡하다.",
+  "chunk": 17
+ },
+ "I0380": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "결말 쓰기가 처음 보는 상황에 대한 설명 평가를 겸해 25장을 셀 수 있다. 본 활동의 발견 구조는 다른 활동에 의존한다.",
+  "chunk": 17
+ },
+ "I0097": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "좌석표 사선으로 다수 도달 여부를 기록하는 평가 절차다. 깨달음을 만드는 활동은 아니다.",
+  "chunk": 17
+ },
+ "I0475": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 5,
+  "note": "다른 분모 문제의 불편을 먼저 겪게 해 같은 분모를 필요의 해소로 경험시킨다. 규칙 선제시를 직접 뒤집고 준비물이 없다.",
+  "chunk": 17
+ },
+ "I0529": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "우리말 분수 읽기를 단위 이름으로 바꿔 세는 말놀이다. 섞였을 때 따로 말하는지로 판별하지만 그림이나 양과의 연결이 없으면 말장난에 그칠 수 있다.",
+  "chunk": 17
+ },
+ "I0293": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "불공평하다는 이의에서 등분의 필요가 나온다. 분수 의미 차시에 가깝고 덧셈과의 연결이 약하다.",
+  "chunk": 17
+ },
+ "I0144": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "준비물이 전혀 없고 독창적이다. 엄지와 검지 길이가 달라 전체가 같지 않으므로 '전체가 다르다'와 '단위가 다르다'가 혼동될 수 있다.",
+  "chunk": 17
+ },
+ "I0105": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "그림으로 번역하고 정정하는 과정에서 1/2+1/4를 그리기 곤란한 경험이 단위 충돌을 만든다. 역할이 한쪽에 고정되면 짝의 경험이 달라진다.",
+  "chunk": 17
+ },
+ "I0567": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "겹쳐 보기에서 숫자 표기로 넘어갈 때 같은 칸의 필요가 나온다. '두 땅' 그림의 선행 설정과 겹치기 조작이 번거롭다.",
+  "chunk": 17
+ },
+ "I0025": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "자기 답 2/5가 1/2보다 짧음을 직접 그려 확인해 목표 오류를 정면으로 깨뜨린다. 새 쌍 전이 관찰도 명확하지만 띠에서 3등분·5등분 색칠이 어렵다.",
+  "chunk": 17
+ },
+ "I0437": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "판정하지 않는 규칙이 스스로 깨닫기 조건에 부합한다. 구체 과제가 없는 수업 운영 규범이라 단위 발견이 보장되지 않는다.",
+  "chunk": 17
+ },
+ "I0338": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "정리 문장을 읽은 뒤 교과서 그림을 증거로 고르는 것은 기존 방식의 소폭 보완이며 규칙이 먼저 주어진다.",
+  "chunk": 17
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "K051": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "수직선 모순으로 분모 덧셈 오류를 직접 반박하게 하나 3학년에게 3/8 표시가 부담이고 조각 크기 발견은 간접적이다."
+ },
+ "K052": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "공책만으로 전원 짝 활동이 되고 칸 수 판정 충돌이 단위 문제를 드러내나 덧셈보다 비교 맥락에 머문다."
+ },
+ "K053": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "자기 말인지 가려내는 평가 문항 설계로 판별력은 좋지만 깨달음을 만드는 활동은 아니다."
+ },
+ "K054": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "새 분수 쌍 전이를 전원이 확인하나 학생 출제 쌍의 품질과 짝 O·X의 신뢰도가 불안하다."
+ },
+ "K055": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "찢은 조각을 겹쳐 개수는 같고 양은 다른 모순을 전원이 직접 겪고 2/5 오류 반박으로 이어지는 확인이 있다."
+ },
+ "K056": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "사전 투표 후 띠 그리기로 판정이 뒤집히는 구조와 판정 변경 인원 계수가 명확하고 준비물이 없다."
+ },
+ "K057": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 4,
+  "note": "눈금 충돌 발상은 참신하나 그리는 한 명 외에는 수동적이 되기 쉽고 3학년에게 지시 조율이 복잡해 시간이 위험하다."
+ },
+ "K058": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "이면지 한 장으로 '2개인데 얼마인지 못 정함'을 전원이 겪고 다시 접는 행동을 지시 없이 관찰할 수 있다."
+ },
+ "K059": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "분모 숫자 요령을 막는 문항 설계로 오분류 계수는 뚜렷하나 발견 자체보다는 보완 장치다."
+ },
+ "K060": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "분류 전후 변경 수와 이유 쓰기는 판별력이 있으나 '쉬웠다'는 판정이 단위 이유로 이어진다는 보장이 약하다."
+ },
+ "K061": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "재료 통일을 스스로 추가하게 하는 구조가 좋으나 조각 준비와 모둠 관리 부담이 있고 일부 묻어갈 수 있다."
+ },
+ "K062": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "눈으로 본 순위와 잘못 더한 숫자 순위의 어긋남이 자기 점검이 되나 띠 준비와 경쟁 관리에 시간이 든다."
+ },
+ "K063": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "문제가 달라 베낄 수 없는 개인별 전이 확인으로 판별력은 최상급이나 깨달음을 유발하는 활동은 아니다."
+ },
+ "K064": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "오류의 주인을 교사로 돌려 2/5를 안전하게 검사하게 하고 전후 입장 변화를 셀 수 있으나 다른 분모라 교육과정 범위 확인이 필요하다."
+ },
+ "K065": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "새 쌍 설명을 25명 기준으로 세는 정리 과제로 유용하나 흔한 형식이고 발견 장치가 없다."
+ },
+ "K066": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "그리다 막히는 경험은 유효하나 소극 학생 중심 설계라 전원 적용이 불분명하고 순회 관찰에만 의존한다."
+ },
+ "K067": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "'무슨 짜리 몇 개'로 옮기다 이름을 못 붙이는 충돌이 단위 개념을 정확히 겨냥하고 준비물이 전혀 없다."
+ },
+ "K068": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "진행·되돌림 기준이 수치로 명시된 형성평가이나 한 단어는 이해 깊이를 얕게만 보여 주고 발견 자체는 다른 활동에 의존한다."
+ },
+ "K069": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "표현과 이해를 가르는 진단은 타당하나 선택지가 이유를 미리 알려 주고 다음 날 확인이 한 차시 범위를 넘는다."
+ },
+ "K070": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "준비물 없는 짝 역할극으로 반환 뒤 1/2을 1/4 두 개로 바꾸는 발견을 유도하나 구체물이 없어 말장난에 그칠 위험이 있다."
+ },
+ "K071": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "판정 과제 하나로 수준차를 흡수하고 '크기가 같을 때' 조건을 스스로 찾게 하나 하위 학생은 예 하나에서 멈출 수 있다."
+ },
+ "K072": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "한 전체 안에 다른 크기 조각을 섞어 단위 충돌을 선명히 보이나 학생 질문이 나오길 기다리는 판별이라 전원 확인이 약하다."
+ },
+ "K073": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "달래는 말의 수준을 '네 것이 커'와 단위 변환으로 구분해 세는 점은 좋으나 덧셈보다 비교에 가깝다."
+ },
+ "K074": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "합친 컵 눈금을 2·4·6칸 중 무엇으로 그리는지로 오개념이 공책에 드러나나 6칸 학생이 스스로 고칠 계기가 약하다."
+ },
+ "K075": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "합이 1이 되어야 한다는 자기 검증 장치가 있어 반을 4분의 2로 바꾸는 필요를 학생이 스스로 발견한다."
+ }
+}
