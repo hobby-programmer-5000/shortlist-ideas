@@ -55,7 +55,7 @@ python tests/full_scale/verify_run.py tests/full_scale/runs/fable-full
 | fable-compare-1000 | Fable 5.2 | 비교 | | 5 | | | | | 0.85 |
 | fable-compare-733-1000 | Fable 5.2 | 비교 | | 5 | | | | | 1.07 |
 
-- 비용은 2026-12-19 공식 가격표로 하네스가 계산한 값이다. 청구서와 대조하지 않았다.
+- 비용은 2026-12-19 공식 가격표로 하네스가 계산한 값이다. 12월 18일(UTC)에 부른 몫은 Console의 비용 화면과 대조했다. Fable 5.2는 하네스와 Console 모두 82.92달러이고, Haiku 5.5는 하네스 1.87달러, Console 1.88달러다. 12월 19일(UTC)에 부른 60.58달러는 대조할 때 Console에 아직 표시되지 않았다.
 - haiku-full-seq는 haiku-full의 첫 초안 1,000개를 그대로 쓰고 병합부터 다시 돌렸다. 호출 수와 비용에는 그 초안을 쓴 몫이 빠져 있다.
 - fable-full-1000은 fable-full의 기준, 초안 1,500개, 병합 판정을 그대로 쓰고 보충 2회차부터 이어 갔다. 호출 수와 비용은 새로 부른 몫이다. 가져온 몫(호출 113회, 42.84달러)을 더하면 호출 294회, 87.85달러다.
 - fable-full-repeat은 fable-full의 원장 733개까지 그대로 쓰고 1차 채점부터 새로 불렀다. 호출 수와 비용은 새로 부른 몫이다.
