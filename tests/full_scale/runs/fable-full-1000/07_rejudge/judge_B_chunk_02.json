@@ -1,0 +1,202 @@
+{
+ "K026": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "돈 비유로 분모 더하기 오류를 직접 겨냥하고 준비물도 없지만, 교사가 제시한 우스운 문장을 판정하는 구조라 전원 발견 확인이 약하다."
+ },
+ "K027": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "합창 세기가 끊기는 순간이 '크기가 다르면 못 센다'를 직접 겪게 하고 공책 문장으로 25명을 셀 수 있다. 다만 3분 도입이라 새 쌍 전이는 별도 확인이 필요하다."
+ },
+ "K028": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "처음 보는 쌍에서 이유를 그림으로 답하게 해 판정 기준과 정확히 맞는다. 그러나 발견 활동이 아니라 정리·점검 단계이고 짝이 낸 문제의 질이 들쭉날쭉할 수 있다."
+ },
+ "K029": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "판관 설정과 눈 감은 판정으로 전원 참여와 전후 변화 계수가 가능하다. 조각 크기 질문까지는 가나 덧셈과의 연결은 간접적이다."
+ },
+ "K030": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "예상을 지우지 못하게 해 오개념 변화를 종이에 남기고 3칸 문장 분류가 명확하다. 다만 기록 틀일 뿐 충돌을 일으킬 과제 자체는 정해져 있지 않다."
+ },
+ "K031": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 분모 두 번 뒤 1/2+1/4로 전원의 응답이 갈리는 순간을 탐구 질문으로 삼고 새 쌍 1/3+1/6으로 전이를 확인한다. 30초 그림은 3학년에게 빠듯할 수 있다."
+ },
+ "K032": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "공책만으로 전원이 '같은 2칸이 다른 양'임을 겪는다. 다만 각자 직사각형 크기가 달라 전체 크기 혼동이 섞일 수 있고 새 쌍 확인이 없다."
+ },
+ "K033": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "지시 없이 같은 크기끼리 모으는 분류 행동으로 쓰기 느린 학생의 이해도 드러난다. 조각 접어 자르기와 12~13쌍 동시 순회 관찰이 부담이다."
+ },
+ "K034": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "자기 평가와 실제 설명의 차이를 세는 점검은 뚜렷하다. 그러나 평가 장치일 뿐 단위를 깨닫게 하는 활동이 아니며 같은 분모 쌍만 쓴다."
+ },
+ "K035": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "개수는 맞는데 양이 다른 모순을 전원이 직접 겹쳐 확인하고 1/2+1/3=2/5 반박까지 판정 기준에 그대로 닿는다. 찢은 조각의 크기 정확도가 변수다."
+ },
+ "K036": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "합이 1이 되어야 한다는 조건이 반을 4분의 2로 바꿀 이유를 스스로 만들게 한다. 다만 동치분수 개념이 필요해 3학년 첫 차시에는 다소 높을 수 있다."
+ },
+ "K037": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "답은 맞고 이유가 틀린 연기로 분모가 왜 그대로인지를 학생 그림으로 끌어낸다. '멈춰' 반응은 전원 계수가 어렵고 눈치로 따라 할 수 있다."
+ },
+ "K038": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "공책 두 칸 대조로 세 문제 모두 그림은 1인데 규칙 답은 절반이 되는 모순을 전원이 겪는다. 틀린 규칙의 반증에는 강하나 조각 크기라는 이유까지는 추가 질문이 필요하다."
+ },
+ "K039": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "말 없는 제시로 언어 장벽을 낮추고 준비물도 없다. 그러나 엄지 표시는 이유를 드러내지 못하고 교사가 그린 그림을 판정하는 데 그친다."
+ },
+ "K040": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "분으로 바꾸는 경험이 같은 단위의 필요를 학생 말로 끌어낼 수 있다. 다만 '4분의 1시간'이 3학년에게 낯설 수 있고 통분 쪽으로 넘어가 차시 범위를 벗어난다."
+ },
+ "K041": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "등분 수를 빼고 전달하면 실패하는 놀이로 조각 크기가 필수 정보임을 짝 전원이 발견하고 두 번째 판 발화로 셀 수 있다. 덧셈과의 연결은 후속 질문이 필요하다."
+ },
+ "K042": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 3,
+  "note": "앞선 달력 비유를 전제하는 점검 단계라 단독으로 쓰기 어렵다. 유추의 반례를 만드는 일은 3학년에게 과하게 추상적이다."
+ },
+ "K043": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "새 쌍과 틀린 풀이 5/12에 그림과 이유를 쓰게 해 세 더미로 나누는 판별이 가장 선명하다. 다만 출구 점검이지 발견 활동은 아니다."
+ },
+ "K044": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "동생에게 쓰는 그림 편지로 새 쌍에서 이유 설명을 25명 단위로 셀 수 있다. K043과 기능이 겹치고 오답 대면이 없어 판별력이 조금 낮다."
+ },
+ "K045": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "양보한 학생의 가짜 합의를 드러내는 장치로는 날카롭다. 그러나 선행 과제에 의존하고 30초 순회로 모든 짝을 확인하기 어렵다."
+ },
+ "K046": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "두 장이 한 장으로 나오는 모순은 선명하다. 하지만 4/4=1 인식과 합이 1을 넘는 상황이 필요하고 조각 크기 이유보다 규칙 반증에 머문다."
+ },
+ "K047": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "그럴듯한 속임수 그림을 폭로하게 해 2/5 오류를 스스로 짚는 기준과 직결된다. 다만 다른 분모 쌍이라 첫 차시 학생에게는 난도가 있다."
+ },
+ "K048": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "공책 줄만으로 횟수와 보폭을 구분하게 한다. 수직선 표상이 3학년 분수 도입에 익숙하지 않을 수 있고 발화 관찰을 전원에게 하기 어렵다."
+ },
+ "K049": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "번호와 물음표 표시로 말이 느린 학생의 판단도 공책에서 판별된다. 다만 세기가 끊기는 과제를 전제한 보조 장치라 단독 발견력은 제한적이다."
+ },
+ "K050": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "불공평 지적을 넘어 '같은 크기로 자른 뒤 센다'를 학생이 발명해 덧셈의 조건으로 삼는 흐름이 좋다. 1부 이야기에 의존하고 30초 상의 후 발표라 일부만 말할 수 있다."
+ }
+}

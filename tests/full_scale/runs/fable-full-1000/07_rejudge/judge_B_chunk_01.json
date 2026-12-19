@@ -1,0 +1,202 @@
+{
+ "K001": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "규칙 금지·종이 접기로 2/8과 2/4를 직접 겹쳐 비교하게 하고 새 오류로 전이까지 확인함. 준비는 쪽지와 종이뿐임."
+ },
+ "K002": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "동조 표를 걸러내는 측정 장치로는 유용하나 단위 발견을 일으키는 활동 자체가 아님."
+ },
+ "K003": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "규칙 전달형과 이유 유도형의 분류가 명확한 출구 과제. 발견 유도보다 확인용이며 3학년에게 질문 쓰기는 다소 어려움."
+ },
+ "K004": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "전원이 움직이며 같은 등분끼리만 셀 수 있음을 몸으로 겪음. 띠 길이 통일과 25명 이동 관찰의 정밀도가 약점임."
+ },
+ "K005": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "단위와 개수를 분리해 쓰는지와 33/200 오류를 함께 세는 좋은 전이 문항. 본 활동 설계가 얇고 100은 3학년에게 큰 수임."
+ },
+ "K006": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "둘 다 참일 수 있는 조건을 찾다 조각 크기에 부딪힘. 전후 거수로 판별 가능하나 덧셈으로 이어지는 다리가 필요함."
+ },
+ "K007": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "조작 결과물이 곧 답이 되고 시행착오를 관찰할 수 있음. 띠 75장과 붙이기 때문에 시간·준비 부담이 있고 이분모라 차시 범위를 넘을 수 있음."
+ },
+ "K008": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "칸 수는 같아도 길이가 다르다는 말을 새 쌍에서 확인함. 눈 감고 만지는 요소의 필요성이 약하고 1/3 접기가 어려움."
+ },
+ "K009": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "사전 결정 규칙으로 다수 도달 여부를 엄격히 판정함. 학생 활동이 아니라 교사의 후속 판단 도구임."
+ },
+ "K010": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "3/4 대 3/8 대립이 목표 오류를 직접 겨냥하고 이동 인원과 근거 발언으로 판별함. 동조 이동과 한쪽 쏠림의 위험이 있음."
+ },
+ "K011": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "서로 다른 새 쌍으로 묻어가기를 차단해 25명 개인별 확인이 가능함. 발견보다 평가 장치이며 7분은 빠듯함."
+ },
+ "K012": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "불공평한 '2조각' 규칙을 고쳐 쓰며 같은 크기 조건을 스스로 넣게 됨. 칠판만으로 가능. 덧셈과의 연결은 간접적임."
+ },
+ "K013": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "교과서만으로 가능하고 현행 방식의 순서만 뒤집음. 서로 다른 답이 나와야 작동하고 그림이 답을 알려 줘 발견의 깊이가 얕을 수 있음."
+ },
+ "K014": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "'3조각이 무엇의 3인가'로 단위 명명을 끌어냄. 반쪽과 8등분의 환산은 3학년 첫 차시에 다소 무거움."
+ },
+ "K015": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "문장 고쳐 쓰기라 전원이 공책만으로 참여하고 세 유형 분류가 선명함. 작은 조각으로 바꿔 세는 학생이 적을 위험이 있음."
+ },
+ "K016": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "숫자 모양만 보는 요령을 가려내는 문항 설계로 판별은 명확함. 단독 발견 활동이라기보다 보조 장치임."
+ },
+ "K017": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "'아직 못 더함'과 '모르겠음'의 구분이 단위 이유를 드러냄. 응답 형식의 개선일 뿐 발견을 일으키는 힘은 제한적임."
+ },
+ "K018": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "판서를 가리고 새 쌍을 설명하게 해 따라 쓰기와 구별함. 순수 확인 절차로 활동 기여가 낮음."
+ },
+ "K019": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "각자 다른 상상 그림에서 개수만으론 양을 모른다는 충돌이 생김. 준비물 없음. 발화 청취에 의존해 판별이 느슨하고 덧셈과의 연결이 필요함."
+ },
+ "K020": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "더했는데 작아진다는 어림 근거는 좋음. 0/4+0/4 문항이 3학년에게 혼란스럽고 손 신호는 동조에 취약함."
+ },
+ "K021": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "전체가 바뀌는 오개념의 뿌리를 자기 그림에서 보게 함. 이분모 예시라 차시 범위와 어긋나고 개별 지도 부담이 있음."
+ },
+ "K022": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "사과에서 다른 크기 조각으로 이어지는 3단 그림으로 망설임을 유발하고 손가락 수로 즉시 집계함. 도입 3분용이라 깊이는 후속 활동에 달림."
+ },
+ "K023": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "반쪽 둘이 한 장인데 2/4는 반 장이라는 모순을 이면지 한 장으로 전원이 직접 만남. 1/3+1/3으로 전이까지 확인함."
+ },
+ "K024": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "예상이 뒤집힌 뒤 빠진 정보를 쓰게 해 집계가 쉬움. 비교 맥락이어서 덧셈 오류와의 연결은 추가 설계가 필요함."
+ },
+ "K025": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "생활 맥락에서 3/4 대 3/8을 대립시키고 전원이 원을 그림. 3/8 쪽이 적을 수 있고 모순 발견을 관찰에만 의존함."
+ }
+}

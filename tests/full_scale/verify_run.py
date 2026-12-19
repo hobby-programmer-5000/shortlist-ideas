@@ -180,7 +180,8 @@ def main(run_dir: Path) -> int:
     # 분석: 규모가 결과에 기여했는지 보는 숫자
     n_first = cfg["batches"]
     info("병합으로 빠진 초안 / 제외된 초안", [sum(len(g["members"]) - 1 for g in merge["groups"].values()), len(merge["excluded"])])
-    info("병합 방식 / 재사용한 실행", [merge.get("mode", "single"), man.get("reused_from", "")])
+    info("병합 방식 / 재사용한 실행 / 이어받은 실행",
+         [merge.get("mode", "single"), man.get("reused_from", ""), man.get("continued_from", "")])
     if "initial" in merge:
         ini = merge["initial"]
         info("초기 병합: 통과/중복/제외/판정 없음", [ini["kept"], ini["duplicate"], ini["excluded"], len(ini["unjudged"])])

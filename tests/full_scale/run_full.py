@@ -61,6 +61,10 @@ class BudgetExceeded(RuntimeError):
     pass
 
 
+class LedgerShort(RuntimeError):
+    """보충을 멈추기로 한 조건에 닿았다. 받은 답은 calls/에 남아 있어 --continue-from으로 이어 갈 수 있다."""
+
+
 # ---------- 출력 형식 ----------
 
 class Criteria(BaseModel):
@@ -519,7 +523,7 @@ def absorb(run: Run, ctx: str, entries: list, surplus: list, excluded: dict, new
         )
         rr = run.rng(f"absorb{label}-{ci}")
         chk = run.ask("merge", f"{label}_{ci:02d}", inst, NewChecks, lambda: NewChecks(checks=[
-            NewCheck(id=d["id"], verdict="duplicate" if before and rr.random() < 0.05 else "keep",
+            NewCheck(id=d["id"], verdict="duplicate" if before and rr.random() < run.args.fake_dup_rate else "keep",
                      duplicate_of="E0000" if before else "", reason="[가짜]") for d in part]),
             max_tokens=32000, prefix=prefix)
         verdicts = {c.id: c for c in chk.checks if c.id in new_by_id}
@@ -621,11 +625,13 @@ def stage_ledger(run: Run, ctx: str, drafts: list) -> list:
     # (b) 모자라면 덜 탐색한 영역에서 보충한다 (--supplement-rounds 회까지)
     lenses = load_json(run.p("01_lenses.json"))
     next_batch = run.cfg["batches"] + 1
+    factors = [float(x) for x in run.args.supplement_oversample.split(",")]
     for rnd in range(1, run.args.supplement_rounds + 1):
         need = size - len(entries)
         if need <= 0:
             break
-        n_l = max(1, math.ceil(need / run.cfg["per_batch"]))
+        factor = factors[min(rnd, len(factors)) - 1]  # 회차별 초과 작성 배수. 마지막 값을 이후 회차에 계속 쓴다
+        n_l = max(1, math.ceil(need * factor / run.cfg["per_batch"]))
         used = "\n".join(f"- {x['user']} / {x['stage']} / {x['constraint']} / {x['question']}" for x in lenses)
         new_lenses = ask_lenses(run, f"supplement_{rnd}", ctx, n_l,
                                 f"유효 후보가 {need}개 모자라 보충한다. 아래는 이미 쓴 관점이다. 여기서 덜 탐색한 영역만 고른다.\n{used}")
@@ -635,8 +641,17 @@ def stage_ledger(run: Run, ctx: str, drafts: list) -> list:
         next_batch += len(new_lenses)
         new = [d for rec in recs for d in rec["drafts"]]
         log = absorb(run, ctx, entries, surplus, excluded, new, f"supplement_{rnd}", size, 50)
-        log.update(round=rnd, need=need)
+        judged = log["kept"] + log["duplicate"] + log["excluded"]
+        log.update(round=rnd, need=need, oversample=factor, judged=judged,
+                   keep_rate=round(log["kept"] / judged, 3) if judged else None)
         merge_log["supplements"].append(log)
+        if judged and log["kept"] / judged < run.args.supplement_min_rate and len(entries) < size:
+            save_json(run.p("03_merge_partial.json"), dict(merge_log, valid_so_far=len(entries)))
+            raise LedgerShort(f"보충 {rnd}회차 통과율 {log['kept']}/{judged}이 기준 {run.args.supplement_min_rate} 미만. "
+                              f"원장 후보 {len(entries)}개에서 멈춤")
+    if run.args.require_full_ledger and len(entries) < size:
+        save_json(run.p("03_merge_partial.json"), dict(merge_log, valid_so_far=len(entries)))
+        raise LedgerShort(f"보충 {run.args.supplement_rounds}회 뒤에도 원장 후보 {len(entries)}개 (목표 {size}개)")
     merge_log["groups"] = {e["sources"][0]: dict(members=e["sources"]) for e in entries if len(e["sources"]) > 1}
     merge_log["excluded"] = excluded
     merge_log["surplus_not_in_ledger"] = [e["sources"][0] for e in surplus]
@@ -949,6 +964,14 @@ def main():
     ap.add_argument("--merge", choices=["sequential", "single"], default="sequential",
                     help="sequential: 묶음을 차례로 기존 후보와 대조. single: 초안 전체를 한 호출이 병합")
     ap.add_argument("--reuse-drafts-from", default="", help="같은 runs-dir의 다른 실행에서 기준·관점·첫 초안 묶음을 복사해 쓴다")
+    ap.add_argument("--continue-from", default="",
+                    help="같은 runs-dir의 다른 실행에서 기준·관점·초안 전부와 그 단계의 호출 기록을 복사해, 병합과 보충을 이어 간다")
+    ap.add_argument("--supplement-oversample", default="1",
+                    help="보충 회차별로 모자란 수의 몇 배를 쓸지. 쉼표로 나열하고 마지막 값을 이후 회차에 쓴다 (예: 1,3)")
+    ap.add_argument("--supplement-min-rate", type=float, default=0.0,
+                    help="보충 한 회차의 통과율이 이 값보다 낮으면 원장을 확정하지 않고 멈춘다")
+    ap.add_argument("--require-full-ledger", action="store_true", help="보충을 다 돌고도 원장이 목표 수량에 못 미치면 멈춘다")
+    ap.add_argument("--fake-dup-rate", type=float, default=0.05, help="--fake에서 병합 판정이 중복으로 나오는 비율 (시험용)")
     ap.add_argument("--key-file", default=str(DEFAULT_KEY_FILE))
     ap.add_argument("--runs-dir", default=str(Path(__file__).resolve().parent / "runs"))
     ap.add_argument("--no-fallback", action="store_true", help="Fable에서 거절 시 서버 측 대체 모델을 쓰지 않는다")
@@ -963,7 +986,9 @@ def main():
     run = Run(args)
     manifest = dict(scenario=args.scenario, task=task, scale=args.scale, config=run.cfg, model=args.model,
                     effort=args.effort, seed=args.seed, fake=args.fake, supplement_rounds=args.supplement_rounds, merge=args.merge,
-                    reused_from=args.reuse_drafts_from,
+                    reused_from=args.reuse_drafts_from, continued_from=args.continue_from,
+                    supplement_oversample=args.supplement_oversample, supplement_min_rate=args.supplement_min_rate,
+                    require_full_ledger=args.require_full_ledger,
                     discovery_sha256=hashlib.sha256(DISCOVERY.read_bytes()).hexdigest())
     if run.has("run.json"):
         old = load_json(run.p("run.json"))
@@ -979,6 +1004,17 @@ def main():
                 sys.exit(f"초안을 가져올 실행과 설정이 다름: {same}")
             for rel in ["00_criteria.json", "01_lenses.json"] + [f"02_drafts/batch_{b:02d}.json" for b in range(1, run.cfg["batches"] + 1)]:
                 save_json(run.p(rel), load_json(src / rel))
+        if args.continue_from:
+            src = Path(args.runs_dir) / args.continue_from
+            old = load_json(src / "run.json")
+            same = [k for k in ("scenario", "task", "scale", "model", "effort", "discovery_sha256", "seed") if old.get(k) != manifest[k]]
+            if same:
+                sys.exit(f"이어받을 실행과 설정이 다름: {same}")
+            # 같은 질문에는 저장된 답을 다시 쓰므로, 앞 단계의 호출 기록을 함께 가져오면 그 몫은 다시 과금되지 않는다
+            for f in [src / "00_criteria.json", src / "01_lenses.json", *sorted((src / "02_drafts").glob("batch_*.json")),
+                      *[c for c in sorted((src / "calls").glob("*.json"))
+                        if c.name.split("__")[0] in ("criteria", "lenses", "drafts", "merge")]]:
+                save_json(run.p(str(f.relative_to(src))), load_json(f))
         save_json(run.p("run.json"), dict(manifest, started=time.strftime("%Y-%m-%dT%H:%M:%S%z")))
 
     try:
@@ -996,6 +1032,10 @@ def main():
         sel = stage_selection(run, ctx, entries, rejudge, w)
         stage_report(run, ctx, entries, rejudge, sel)
         print(f"최종 {len(sel['final'])}개 (적격 {sel['eligible']}개)", flush=True)
+    except LedgerShort as e:
+        print(f"멈춤: {e}\n누적 호출 {run.calls}회, ${run.spent:.2f}. 조건을 바꿔 이어 가려면 새 --run-id에 "
+              f"--continue-from {args.run_id}를 준다.", file=sys.stderr)
+        sys.exit(2)
     except (CallFailed, BudgetExceeded) as e:
         print(f"멈춤: {e}\n누적 호출 {run.calls}회, ${run.spent:.2f}. 같은 명령으로 이어서 실행할 수 있다.", file=sys.stderr)
         sys.exit(2)

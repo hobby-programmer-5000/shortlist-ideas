@@ -1,0 +1,202 @@
+{
+ "K076": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "준비물 없이 3분, 전원이 세다 멈추는 충돌을 겪고 공책 문장으로 인원을 셀 수 있으나 도입용이라 새 문제 전이까지는 약함"
+ },
+ "K077": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "두 장이 한 장이 된다는 모순은 선명하나 2/2 표기와 4/4=1 해석이 3학년 첫 차시에 부담이고 '틀린 규칙'을 먼저 줘야 함"
+ },
+ "K078": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "한 전체 안에 크기 다른 조각을 섞어 개수 세기를 막고 선 더 긋기 제안을 유도함. 판별이 자발 질문 발생에 의존해 전원 확인은 약함"
+ },
+ "K079": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "규칙 전달형/이유 유도형 분류가 명확한 평가 도구지만 깨달음을 만드는 활동이 아니라 확인 장치이고 3학년에게 질문 쓰기는 어려움"
+ },
+ "K080": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "전체 크기가 같아야 한다는 전제를 실물 모순으로 드러내지만 핵심인 조각 크기 문제와는 옆길이고 교사 시연 중심"
+ },
+ "K081": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "3학년 같은 분모 차시의 대표 오류를 이면지 접기로 직접 겨냥하고 새 문제 2/6+3/6으로 전이를 확인함. 다소 안내형"
+ },
+ "K082": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "새 분수 쌍 개인 출구 쪽지 25장으로 다수 도달 여부를 직접 셀 수 있음. 발견 활동 자체는 아니고 4분은 빠듯함"
+ },
+ "K083": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 5,
+  "note": "기호 없이 조각 이름을 학생이 짓게 해 단위 개념을 스스로 만들게 하는 점이 독창적이나 조각 준비와 15분 뒤 기호 연결 시간이 부담"
+ },
+ "K084": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "오답 식을 조각 말로 번역해 모순을 스스로 찾고 새 오답에도 적용하는지 봄. 선행된 '자기 기록법' 활동에 의존함"
+ },
+ "K085": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "전원이 움직이며 같은 등분끼리만 짝이 되는 경험을 함. 3등분 접기 정확도와 이동 중 25명 관찰의 어려움, 짝 못 찾는 학생 발생이 약점"
+ },
+ "K086": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 크기로 자른다는 해결책을 학생이 발명하게 하나 앞선 이야기 활동에 의존하고 짝 30초로는 일부만 도달할 우려"
+ },
+ "K087": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "공책만으로 전원이 '2칸'의 양이 다름을 비교하게 됨. 직사각형 크기가 제각각이면 전체 크기 혼란이 섞일 수 있음"
+ },
+ "K088": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "분류 기준을 스스로 이름 붙이게 하고 '아래 숫자'와 '조각 크기' 답을 구분해 세는 판별이 기준 문장과 정확히 맞음. 칠판만 필요"
+ },
+ "K089": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "분자는 모두 3인데 양이 다른 대조가 시각적으로 강함. 토의에서 먼저 말한 소수 발화에 판별이 의존하고 6등분 접기가 까다로움"
+ },
+ "K090": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "세던 이름이 끊기는 경험으로 단위를 의식하게 하고 오기/빈칸 학생 수를 셀 수 있음. '반 칸' 지시가 혼동될 수 있음"
+ },
+ "K091": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "어림으로 오답을 가려내는 전원 손 신호는 좋으나 '작아져서'는 단위 이유가 아니고 0/4+0/4 문항은 3학년에게 혼란"
+ },
+ "K092": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "동전 비유가 분모 덧셈 오류를 직관적으로 우습게 만들지만 교사가 비유를 제공하는 구조이고 분수 조각으로의 전이는 가설"
+ },
+ "K093": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "조작 결과물이 곧 답이 되고 다시 접는 시행착오가 관찰됨. 25명×띠 3개 준비와 붙이기 시간이 준비물 최소화에 부담"
+ },
+ "K094": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "개수 투표 후 띠를 그려 판정이 뒤집히는 인지 갈등을 전원이 겪고 바꾼 학생 수를 셀 수 있음. 칠판과 공책만 필요"
+ },
+ "K095": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "판결 전 물어야 할 질문을 만들게 해 크기 조건을 끌어내고 짝 수를 셀 수 있으나 이야기 구조가 복잡하고 덧셈과의 연결이 간접적"
+ },
+ "K096": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "자기평가와 실제 설명의 차이를 재는 진단 도구로는 명확하나 깨달음을 만드는 활동이 아니며 본 활동 설계가 비어 있음"
+ },
+ "K097": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "교사가 규칙을 말하지 않고 절차형/이유형 문장 비율을 새 쌍과 함께 확인함. 정리 단계 장치라 발견 자체는 다른 활동에 의존"
+ },
+ "K098": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "답을 미리 공개해 선행학습자의 답 외치기를 무력화하고 과제를 이유 설명으로 바꿈. 충돌 경험 없이 '왜'를 그리기 어려운 학생이 있을 수 있음"
+ },
+ "K099": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "똑같이 나누지 않으면 분수 이름을 못 붙인다는 선행 개념을 겪게 하나 덧셈 이전 내용이고 그리기 지시가 복잡하며 1/2+1/3 전이는 범위 밖일 수 있음"
+ },
+ "K100": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "전원이 규칙 답과 그림 답의 불일치를 세 번 반복 확인하고 공통점 기록을 셀 수 있음. 틀린 규칙을 먼저 제시해야 하고 2/4=절반 인식이 전제"
+ }
+}
