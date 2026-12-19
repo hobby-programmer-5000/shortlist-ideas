@@ -1,0 +1,362 @@
+{
+ "I0189": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "게임 후 조건을 다음 시간에 이어 쓰지만 단위 이해를 직접 확인하지 못한다",
+  "chunk": 17
+ },
+ "I0080": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "두 줄 답안으로 같은 크기 조각 여부를 표시하게 해 분모 오류 점검 근거가 있다",
+  "chunk": 17
+ },
+ "I0506": {
+  "contribution": 1,
+  "evidence": 1,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 1,
+  "note": "시간 관리 중심이라 단위 개념과 직접 연결되지 않는다",
+  "chunk": 17
+ },
+ "I0832": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "계량 생활 장면으로 단위 불일치를 느끼게 하며 말로 설명할 수 있어 판별도 가능하다",
+  "chunk": 17
+ },
+ "I0858": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "학생 문장에서 분모의 의미 포함 여부를 수업 전후로 세어 비교할 수 있다",
+  "chunk": 17
+ },
+ "I0828": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "전체 이름을 칠판에 모아 기준이 다르면 비교가 안 된다는 점을 드러내지만 25명 게시에 시간이 든다",
+  "chunk": 17
+ },
+ "I0713": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "빠진 조건을 찾는 활동으로 단위 맞춤을 학생이 말하게 하며 쪽지로 소극적 학생도 확인한다",
+  "chunk": 17
+ },
+ "I0823": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 2,
+  "note": "장면 발표는 단위 설명을 끌어내지만 25명 발표에 시간이 부족하고 꾸며낸 장면을 구분하기 어렵다",
+  "chunk": 17
+ },
+ "I0777": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "새 쌍에 이전 설명을 옮기는지로 전이를 구분할 수 있어 목표와 직접 맞는다",
+  "chunk": 17
+ },
+ "I0207": {
+  "contribution": 1,
+  "evidence": 1,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 1,
+  "note": "계산 속도를 높이는 규칙으로 단위 이해보다 절차 암기에 가깝다",
+  "chunk": 17
+ },
+ "I0885": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "틀린 식의 양 비교를 그림으로 설명하게 해 조각 크기 차이 표시를 세어 볼 수 있다",
+  "chunk": 17
+ },
+ "I0892": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "손으로 조각을 보여 주게 해 말하지 않는 학생의 판단도 확인할 수 있다",
+  "chunk": 17
+ },
+ "I0716": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "화살표 옆 설명 기록으로 단계별 이유를 볼 수 있으나 근거 자료가 적다",
+  "chunk": 17
+ },
+ "I0572": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "말과 그림의 일치를 확인하지만 기존 설명 방식과 차이가 작다",
+  "chunk": 17
+ },
+ "I0286": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "학생이 만든 질문에서 단위 차이를 세는 방법은 있으나 질문 카드 준비 부담이 있다",
+  "chunk": 17
+ },
+ "I0865": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 분모와 다른 분모를 대비해 조건을 말하게 하며 대칭 설명 여부로 판별한다",
+  "chunk": 17
+ },
+ "I0256": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "설명 문장이 이유인지 단계 나열인지 나눠 세며 다음 쪽지와 비교할 수 있다",
+  "chunk": 17
+ },
+ "I0743": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "틀린 설명 찾기로 단위 규칙을 점검하지만 흥미 효과는 별도 관찰이 필요하다",
+  "chunk": 17
+ },
+ "I0209": {
+  "contribution": 1,
+  "evidence": 1,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 1,
+  "note": "색 규칙 정리는 시각 정리이고 단위가 왜 필요한지와 직접 연결되지 않는다",
+  "chunk": 17
+ },
+ "I0796": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "토론 태도 개선은 좋지만 분수 단위 이해를 확인하는 장치가 약하다",
+  "chunk": 17
+ },
+ "I0170": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "같은 분모만 합치는 카드 게임으로 조건을 발견하게 하나 카드 준비가 필요하다",
+  "chunk": 17
+ },
+ "I0896": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "틀린 대사를 고쳐 쓰게 해 단위 언급 여부를 확인하며 교사 설명 부담이 적다",
+  "chunk": 17
+ },
+ "I0279": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 3,
+  "note": "역할 대화로 단위 맞춤 합의를 끌어낼 수 있으나 25명 전원 참여 구조가 불분명하다",
+  "chunk": 17
+ },
+ "I0969": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "답을 옮겨 쓰는 활동은 분모와 분자 구분만 부분적으로 드러난다",
+  "chunk": 17
+ },
+ "I0294": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "교사 설명 없이 불일치 문제를 학생끼리 맞추게 해 분모 차이를 비교하게 한다",
+  "chunk": 17
+ },
+ "I0891": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "성공한 설명을 다른 단위에 옮기게 해 조각 크기 조건을 학생이 찾는지 직접 볼 수 있다",
+  "chunk": 17
+ },
+ "I0055": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "같은 크기 띠를 고르는 과제로 조각 크기를 확인하나 종이 접기 준비가 필요하다",
+  "chunk": 17
+ },
+ "I0548": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "상대 그림을 글로 옮기며 단위 표시를 읽게 하고 교사가 대조할 수 있다",
+  "chunk": 17
+ },
+ "I0194": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "두 수직선에 결과를 표시해 단위 차이로 위치가 어긋남을 보게 하며 종이만 필요하다",
+  "chunk": 17
+ },
+ "I0063": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "같은 전체 카드 고르기로 전체 기준을 확인하나 카드 제작이 필요하다",
+  "chunk": 17
+ },
+ "I0629": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "분모와 분자 구분은 다루지만 단위 맞춤의 이유로 이어지는 근거가 약하다",
+  "chunk": 17
+ },
+ "I0367": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "서로 다른 방향의 칸을 겹쳐 단위가 다르다는 점을 종이만으로 보여 준다",
+  "chunk": 17
+ },
+ "I0417": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "분모 차이에 따른 오답 변화를 세지만 단위 이유 설명을 직접 끌어내지 않는다",
+  "chunk": 17
+ },
+ "I0428": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "그림과 수식 문제의 오류 차이를 비교해 표현 방식의 영향을 확인할 수 있다",
+  "chunk": 17
+ },
+ "I0373": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "틀린 카드를 종이 접기로 걸러 근거를 쓰게 하지만 카드 준비와 분류 시간이 든다",
+  "chunk": 17
+ },
+ "I0126": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "학생이 새 쌍을 종이로 다시 잘라 맞추는지 보아 전이와 자율 적용을 함께 확인한다",
+  "chunk": 17
+ },
+ "I0851": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "계산 전 합칠 수 있는지 이유를 쓰게 해 수업 전후 비교가 가능하다",
+  "chunk": 17
+ },
+ "I0929": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "마지막 새 쌍에 이유를 쓰게 해 수업 전 기록과 직접 비교할 수 있어 목표 확인에 가장 가깝다",
+  "chunk": 17
+ },
+ "I0289": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 답이 깨지는 조건을 말하게 해 단위 차이를 세는 방법이 있다",
+  "chunk": 17
+ },
+ "I0632": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "같은 길이의 젓가락을 단위로 삼아 조각을 재게 하나 준비와 25명 동시 확인에 시간이 든다",
+  "chunk": 17
+ }
+}

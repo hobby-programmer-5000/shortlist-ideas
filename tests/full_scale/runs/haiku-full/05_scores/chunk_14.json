@@ -1,0 +1,362 @@
+{
+ "I0324": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "칸 종이 짝 활동은 준비가 간단하나 말이 적은 학생의 이해 확인이 약하다",
+  "chunk": 14
+ },
+ "I0219": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "색 수와 칸 수를 분리하는 표는 단위 개념과 연결되지만 직접 단위 이유를 드러내지는 않는다",
+  "chunk": 14
+ },
+ "I0229": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "쉬운 쌍의 이유 비교는 판별 가능하나 활동 효과는 가설이다",
+  "chunk": 14
+ },
+ "I0051": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "그림 카드 분류는 새 카드 확인이 가능하나 카드 제작 준비가 필요하다",
+  "chunk": 14
+ },
+ "I0904": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "그림을 학생이 직접 구성하게 하여 분할선 불일치를 드러내고 새 쌍으로 확인할 수 있다",
+  "chunk": 14
+ },
+ "I0250": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "칠판 문장 공유는 실행이 쉬우나 교사 문장에 의존해 학생 이해가 가려질 수 있다",
+  "chunk": 14
+ },
+ "I0908": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 단위와 다른 단위 문제를 대비시켜 1/3+1/4의 설명 차이를 직접 판별할 수 있다",
+  "chunk": 14
+ },
+ "I0232": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 2,
+  "note": "쪽지 빈도는 생각 흐름을 보지만 단위 이해와의 연결 근거가 약하다",
+  "chunk": 14
+ },
+ "I0212": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "벽 확인은 같은 색 칸 규칙을 보나 발표 없는 이해의 근거가 부족하다",
+  "chunk": 14
+ },
+ "I0352": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "대충 나눈 조각으로 불편을 느끼게 하는 설계는 새롭지만 색종이 준비가 필요하다",
+  "chunk": 14
+ },
+ "I0877": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 2,
+  "note": "비유 문장은 쉽게 실행되나 비유만 쓰고 원리를 빼는 경우를 구분하기 어렵다",
+  "chunk": 14
+ },
+ "I0171": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "짝 카드 게임은 단위 기준을 드러내지만 25명 전원 참여와 카드 준비 확인이 필요하다",
+  "chunk": 14
+ },
+ "I0315": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "사과와 배의 유추를 분모 단위 이름으로 옮기는 과정이 단위 이유를 스스로 설명하게 한다",
+  "chunk": 14
+ },
+ "I0957": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 크기로 접는 활동은 준비가 적으나 나눗셈 용어 없는 설명의 효과는 가설이다",
+  "chunk": 14
+ },
+ "I0124": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "말 대신 경계 표시와 화살표로 설명하게 해 말이 적은 학생의 이해를 확인할 수 있다",
+  "chunk": 14
+ },
+ "I0522": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "시선 관찰은 흥미롭지만 25명 수업에서 세 명만 보는 구조라 기여가 작다",
+  "chunk": 14
+ },
+ "I0316": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 전체를 가로와 세로로 나누어 칠하는 설계가 단위 확인과 새 쌍 검증을 함께 준다",
+  "chunk": 14
+ },
+ "I0570": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 3,
+  "note": "조건이 없을 때의 결과를 묻는 질문은 쉬우나 학생 답변의 판별 기준이 흐릿하다",
+  "chunk": 14
+ },
+ "I0717": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "○와 ×에 근거를 적게 하는 방식은 준비물이 적고 판단 이유를 드러낸다",
+  "chunk": 14
+ },
+ "I0813": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "잘못된 규칙의 반례를 찾는 탐구는 단위 조건을 발견하게 하나 40분 안에 시간이 빠듯하다",
+  "chunk": 14
+ },
+ "I0175": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 3,
+  "note": "25명 릴레이는 전원 참여가 되나 개인별 판단 기회가 적어 이해 확인이 약하다",
+  "chunk": 14
+ },
+ "I0606": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "체크 표시는 간단하나 단위 이해보다 질문 관리에 가까워 기여가 낮다",
+  "chunk": 14
+ },
+ "I0510": {
+  "contribution": 1,
+  "evidence": 1,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 1,
+  "note": "박수 신호는 시작 시점 차이를 다루지만 단위 이해와 직접 연결되지 않는다",
+  "chunk": 14
+ },
+ "I0006": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 답 2/7을 조각 크기로 따지게 하여 단위 불일치를 스스로 설명하게 한다",
+  "chunk": 14
+ },
+ "I0834": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 길이 종이띠를 짝과 이어 붙이며 칸 크기 맞춤의 필요를 직접 보게 한다",
+  "chunk": 14
+ },
+ "I0915": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "그림 설명과 말 설명을 비교해 단위 언급 누락을 드러내며 준비물이 거의 없다",
+  "chunk": 14
+ },
+ "I0905": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 전체를 다르게 나눈 두 그림을 비교해 같은 크기로 다시 나눠야 한다는 말을 끌어낸다",
+  "chunk": 14
+ },
+ "I0710": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "칠판 세 칸 비교는 실행이 쉬우나 단위 이해가 말로 정리되는지 확인이 필요하다",
+  "chunk": 14
+ },
+ "I0018": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 길이 막대의 두 분할을 비교해 모양과 조각 크기의 차이를 말하게 한다",
+  "chunk": 14
+ },
+ "I0867": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 2,
+  "note": "좋은 이유 문장을 고르는 활동은 기준 세우기에 도움이 되나 단위 이해를 직접 보지 못한다",
+  "chunk": 14
+ },
+ "I0454": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "손들기 두 번의 차이 비교는 쉬우나 이유 설명과 개념 이해로 이어지는 근거가 약하다",
+  "chunk": 14
+ },
+ "I0569": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "종이접기로 같은 크기 조각을 만드는 체험은 단위 필요를 보여 주나 종이 준비가 필요하다",
+  "chunk": 14
+ },
+ "I0434": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "분모 순서 선택은 흥미롭지만 단위 맞춤 이유와 직접 연결되는 관찰이 약하다",
+  "chunk": 14
+ },
+ "I0497": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "미완성 표시 이어 그리기는 시간 관리 중심이며 단위 이해 확인은 간접적이다",
+  "chunk": 14
+ },
+ "I0031": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "접은 선에서 단위 조각을 고르게 하여 기준 조각 개념을 드러내나 접기 준비가 필요하다",
+  "chunk": 14
+ },
+ "I0225": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "말풍선 대사로 조각 이름과 크기 차이를 쓰게 하여 이유를 구체화하기 쉽다",
+  "chunk": 14
+ },
+ "I0551": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 2,
+  "note": "재질문으로 이유의 지속성을 보나 단위 이해를 새로 만드는 활동은 아니다",
+  "chunk": 14
+ },
+ "I0663": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "낯선 오답 분석은 방어 없는 평가를 주지만 쪽지 준비와 분모 이유 판별 절차가 필요하다",
+  "chunk": 14
+ },
+ "I0520": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "수업 후 구두 회상은 기억 구분에는 쓸 수 있으나 수업 중 깨달음을 돕지는 않는다",
+  "chunk": 14
+ },
+ "I0956": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "정답 없이 그림으로 판정하게 하여 칸을 세는지 식 모양을 보는지 구별할 수 있다",
+  "chunk": 14
+ }
+}

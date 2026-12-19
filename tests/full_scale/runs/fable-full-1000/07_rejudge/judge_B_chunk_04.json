@@ -1,0 +1,202 @@
+{
+ "K076": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "항상/가끔/절대 판정으로 조건을 학생이 찾게 하고 수준차도 흡수하나, 3학년이 '가끔'의 조건을 그림으로 증명하기는 일부에게 어려울 수 있음."
+ },
+ "K077": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "서로 다른 등분 칸을 모아 '5칸'의 모순을 겪게 하는 충돌이 강하나, 3등분 접기와 모둠 관리에 시간이 들고 기록은 모둠 단위라 개인 이해 확인이 약함."
+ },
+ "K078": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "사각형 하나로 전환 없이 진행해 실행성이 높고 새 사각형 전이 관찰도 명확하나, 선 추가가 교사 유도로 흐르면 자기 발견이 약해짐."
+ },
+ "K079": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "더할 수 있는/없는 그림을 스스로 그리려면 이미 개념이 있어야 해서 발견 유발 장치로는 약함. 새 쌍 분류 확인은 유효."
+ },
+ "K080": {
+  "contribution": 2,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "따라 말하기와 자기 이해를 가르는 평가 문항으로는 탁월하나, 깨달음을 일으키는 활동 자체는 아니어서 목표 기여는 간접적."
+ },
+ "K081": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "연필·지우개 측정으로 '8은 무엇이 8개인가'를 묻는 유추가 단위 개념에 직결되고 준비물이 없음. 다만 연결 문장을 듣는 방식은 25명 전원 확인이 어려움."
+ },
+ "K082": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "두 이야기에서 달라진 한 가지를 전원이 적게 해 조건을 학생이 분리해 냄. 준비물 없이 가능하고 비율 관찰도 명확하나 새 분수 쌍 전이 확인은 빠져 있음."
+ },
+ "K083": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "기호 없이 '몇 개면 다 차는 조각'으로 이름 짓게 해 분모의 의미를 세움. 조각 자르기와 관리 부담이 있고 '멈칫'은 관찰 기준으로 모호함."
+ },
+ "K084": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "교사의 순서 효과 실험에 가깝고 학생의 깨달음 설계가 약함. 반으로 나눠 진행하면 교란이 많고 수업 시간을 소모함."
+ },
+ "K085": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "교사 요약 없이 출구 쪽지로 규칙을 절차형과 이유형으로 분류하는 것은 판별력이 좋으나, 정리 단계 장치여서 발견 자체는 본 활동에 의존함."
+ },
+ "K086": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "다른 분모 문제의 불편을 먼저 겪고 같은 분모를 그 해소로 경험하게 하는 순서 뒤집기가 목표에 직결됨. 준비물이 없고 새 쌍에서 대비를 쓰는지도 확인함."
+ },
+ "K087": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "학생 자신의 규칙을 몸으로 답을 아는 1/2+1/2에 적용해 2/4와 종이 한 장의 모순을 스스로 확인하게 함. 오류 자기 반박이라는 판정 기준에 정확히 맞고 이면지만 필요함."
+ },
+ "K088": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "측정 오류와 분수 오류를 한 틀로 묶는 발상은 좋으나 cm와 mm 환산이 3학년에게 부담일 수 있고, 3/8 오류는 단위 불일치보다 분모 더하기여서 유추가 다소 어긋남."
+ },
+ "K089": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "'2개'가 2/2인지 2/4인지 정할 수 없는 상황을 직접 겪고 다시 접는 해법을 스스로 찾게 함. 이면지만 필요하고 지시 없는 재접기 행동이 관찰 가능함."
+ },
+ "K090": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "세기가 끊기는 경험에서 큰 조각을 다시 나누는 해결까지 나아가고 인원 비교도 명확함. 다만 답이 5/4로 1을 넘어 첫 도입 차시에는 부담일 수 있음."
+ },
+ "K091": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "합이 더한 수 하나보다 작다는 모순으로 2/5 오류를 스스로 짚게 함. 그러나 띠를 3등분·5등분하는 접기와 그리기가 3학년에게 부정확하고, 왜 단위를 맞추는지보다 틀렸음을 보여 주는 데 그침."
+ },
+ "K092": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "판 수로 투표한 뒤 띠를 그려 보면 승패가 뒤집히는 구조가 몰입과 충돌을 모두 줌. 판정을 바꾼 학생 수를 셀 수 있으나 덧셈보다 비교 맥락에 가까움."
+ },
+ "K093": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "교육과정의 같은 분모 덧셈과 3/8 오류에 정확히 대응하고 새 문제 설명도 확인함. 다만 서로 다른 단위의 충돌 경험은 없어 '왜 맞추는가'는 절반만 다룸."
+ },
+ "K094": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "자기 점검 질문을 지어 새 쌍에 적용하게 하는 것은 전이 확인에 좋고 전원 확인이 가능하나, 3분짜리 마무리 장치이고 앞선 색종이 활동에 의존함."
+ },
+ "K095": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "그림을 먼저 보이고 식을 나중에 써 '분모는 왜 6이 안 됐지'를 묻는 것은 유효하나, 칠판 중심이라 전원 참여와 스스로 부딪히는 정도가 약함."
+ },
+ "K096": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "답을 동시에 들어 사전 생각 분포를 파악하고 그림으로 검증하게 한 뒤 전후 분포를 비교함. 1/2+1/3을 그림으로 검사하는 일은 3학년에게 어려워 일부가 막힐 수 있음."
+ },
+ "K097": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "한 장 앞뒤로 되는 경우와 막히는 경우를 대비시켜 '앞면은 왜 바로 됐는지'를 쓰게 함. 이면지 한 장으로 전원이 참여하고 비율 확인이 쉬우며 교육과정에도 맞음."
+ },
+ "K098": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "짝의 그림을 분수 하나로 읽지 못해 막히는 경험이 참신하고 준비물이 없음. 그림 품질에 따라 결과가 달라지고, 여러 쌍의 발화를 교사 혼자 포착하기 어려움."
+ },
+ "K099": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "엉터리 광고 고치기는 흥미롭고 두 오류를 구분해 관찰할 수 있으나, 오류가 이미 제시되어 발견이 유도적이고 3/4를 구하려면 선행 이해가 필요함."
+ },
+ "K100": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "답을 미리 공개해 선행학습 학생의 답 외치기를 무력화하고 이유 설명으로 과제를 바꿈. 이유형과 '규칙이라서'의 구분이 명확하나 다른 단위와 충돌하는 경험은 없음."
+ }
+}

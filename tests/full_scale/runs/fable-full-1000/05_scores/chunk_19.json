@@ -1,0 +1,362 @@
+{
+ "I0426": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "1/2+1/2=2/4 모순을 장면 만화로 스스로 설명하게 해 핵심 오류를 겨냥하지만 판별이 말풍선 한 번에 그침",
+  "chunk": 19
+ },
+ "I0184": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "단위 없이 개수만 보고하다 길이 불일치를 만나는 충돌이 강하고 후속 과제에서 단위 자발 표기를 셀 수 있으나 종이띠·모둠 운영 부담이 있음",
+  "chunk": 19
+ },
+ "I0836": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "같은 분모 덧셈이 자연스럽게 나오고 6+6=12 오류 인원을 셀 수 있으나 단위가 다를 때의 충돌이 없어 '왜'의 발견은 약함",
+  "chunk": 19
+ },
+ "I0590": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "위축 학생 배려용 보조 장치로 선행 활동에 의존하며 단위 발견을 직접 일으키는 힘은 제한적",
+  "chunk": 19
+ },
+ "I0677": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "크기 기준 분류가 합에서 막히는 경험은 유효하나 2/5·4/6 등 다른 분모 쌍이 3학년 첫 도입에 어렵고 분류 목록 준비가 필요",
+  "chunk": 19
+ },
+ "I0197": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "한 장 만들기 설명에서 바꿔 말하기가 필요해지고 모자란 양을 같은 단위로 말하는지 확인 가능하나 조각 준비와 1/8 수준이 부담",
+  "chunk": 19
+ },
+ "I0094": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "그림 전달 릴레이는 전달 확인 수단일 뿐이고 맨 앞 학생 외에는 대기 시간이 길어 전원 발견으로 이어지기 어려움",
+  "chunk": 19
+ },
+ "I0751": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "한 종류 칸으로 통일해 접는 주문 놀이가 단위 맞추기를 요구하나 확장 단계용이고 1/3+1/6은 첫 차시에 과함",
+  "chunk": 19
+ },
+ "I0424": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "틀린 규칙을 연속 적용해 '더해도 절반'이라는 누적 모순을 만나게 하고 1/4 사슬로 전이까지 확인하며 준비물은 띠 그림뿐",
+  "chunk": 19
+ },
+ "I0613": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "자기 수정 기록에서 공통 말을 뽑아 새 쌍에 적용하게 해 전이 판별은 뚜렷하나 선행 활동이 있어야 작동하는 정리 장치",
+  "chunk": 19
+ },
+ "I0002": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "가장 선명한 반례를 준비물 없이 제시하나 교사 주도 전체 문답이라 다수 도달 여부 확인이 약함",
+  "chunk": 19
+ },
+ "I0519": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "충돌이 뚜렷한 쌍부터 배열하고 과반이 먼저 반박하는 문항 번호를 기록하는 판별이 구체적이며 전원 신호로 참여 보장",
+  "chunk": 19
+ },
+ "I0811": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "손가락 종류로 단위를 드러내는 발상은 준비물이 없으나 손가락 크기와 분수 크기의 대응이 자의적이어서 오개념 우려",
+  "chunk": 19
+ },
+ "I0333": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "교과서 그림만으로 거꾸로 추리하게 해 실행은 쉬우나 다르게 나누는 학생이 나와야 충돌이 생겨 발견이 우연에 의존",
+  "chunk": 19
+ },
+ "I0688": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "시간 관리와 판서 틀로 정리 시간 확보에는 도움이 되나 단위 발견을 일으키는 활동 자체는 아님",
+  "chunk": 19
+ },
+ "I0465": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "공통 작은 블록 발견은 통분의 싹으로 가치가 있으나 모눈 띠 준비가 필요하고 같은 분모 중심 첫 차시 범위를 넘을 수 있음",
+  "chunk": 19
+ },
+ "I0441": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "동생 역할 질문이 단위의 필요를 직접 겨냥하고 공책 그림으로 확인 가능하며 준비물 없이 짝 전원 참여",
+  "chunk": 19
+ },
+ "I0432": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "반례들을 표로 모아 변하지 않는 분모를 학생이 찾고 이유를 덧붙이는 인원을 셀 수 있으나 반례 생성 활동이 선행되어야 함",
+  "chunk": 19
+ },
+ "I0990": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "표결 전 그림 그리기는 참여의 질을 높이는 장치이나 '조항' 맥락에 의존하고 단위 발견과의 연결이 간접적",
+  "chunk": 19
+ },
+ "I0065": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "답을 미리 공개해 과제를 '왜 분모는 안 더하나'로 바꾸고 '규칙이라서'와 크기 설명을 구별해 세는 판별이 뚜렷함",
+  "chunk": 19
+ },
+ "I0758": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "뼘 측정 유추로 단위가 같아야 더할 수 있음을 분류하게 하나 분수로의 전이가 한 단계 떨어져 있고 시간 소모 위험",
+  "chunk": 19
+ },
+ "I0004": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "사과·연필 유추는 준비물 없이 쉽지만 종류 차이와 크기 차이가 다르고 교사가 유추를 이끌어 스스로 발견이 약함",
+  "chunk": 19
+ },
+ "I0798": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "손가락으로 4분의 1을 세다 2분의 1에서 어긋나는 충돌이 준비물 없이 생기나 손가락 두 개로 바꾸는 이유 설명까지는 유도가 필요",
+  "chunk": 19
+ },
+ "I0769": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "무언 설득은 토의 방식 장치로 참신하나 어떤 그림에서 답이 갈리는지에 의존하고 발견 내용 자체는 제공하지 않음",
+  "chunk": 19
+ },
+ "I0104": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "정보 분할로 나눈 수의 필요를 드러내고 변형 문제에서 '못 더해' 모둠 수를 세지만 좌석 방향 이용 등 운영이 까다로움",
+  "chunk": 19
+ },
+ "I0377": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "원님 재판 이야기로 '조각 크기가 같으냐'는 질문을 학생이 만들게 하고 판정 변화 인원을 셀 수 있으며 준비물 없이 전원 참여",
+  "chunk": 19
+ },
+ "I0889": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "짝이 그림만 보고 읽어야 통과하므로 크기가 다르면 못 센다는 사실을 스스로 부딪히고 다시 그리는 행동으로 판별됨",
+  "chunk": 19
+ },
+ "I0389": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "애매한 예로 '같은 조각'의 뜻을 크기 중심으로 고쳐 쓰게 해 규칙 문장 변화를 기록할 수 있으나 정리 단계 보완책 성격",
+  "chunk": 19
+ },
+ "I0738": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "동시 들기와 진영 간 질문으로 전원 확인과 답 변경 인원 집계가 가능하나 5/4 등 1을 넘는 합이 첫 차시에 어렵고 5분 한정",
+  "chunk": 19
+ },
+ "I0534": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "시간·분 등 일상 단위 목록에 분수 덧셈을 넣을지 판단하게 해 유추가 적절하나 말 중심 활동이라 전원 도달 확인이 약함",
+  "chunk": 19
+ },
+ "I0456": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 단위 문제는 답이 모이고 다른 단위 문제는 갈리는 대비를 학급 전체가 눈으로 보고 변화를 기록하며 준비물은 공책뿐",
+  "chunk": 19
+ },
+ "I0200": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "새 분수 쌍으로 개인별 이유 설명을 25명 단위로 세는 방식이 1단계 판정 기준과 정확히 일치하나 발견을 일으키기보다는 확인 장치",
+  "chunk": 19
+ },
+ "I0191": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "틀린 계산을 네 도구로 검증하고 새 오답을 개인별로 판정하게 해 전이까지 보지만 수직선 등 도구별 난이도 차와 시간 부담",
+  "chunk": 19
+ },
+ "I0486": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 4,
+  "note": "라인이 멈추는 충돌은 인상적이나 줄별 역할 운영이 복잡하고 대기 학생이 생겨 40분·전원 참여 조건이 위태로움",
+  "chunk": 19
+ },
+ "I0782": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "자기 오답을 만화로 되짚는 성찰은 의미 있으나 종이띠 활동이 선행되어야 하고 오답을 내지 않은 학생에게는 과제가 성립하지 않음",
+  "chunk": 19
+ },
+ "I0061": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "규칙 없는 채우기 놀이에서 다툼을 통해 크기 맞추기 규칙을 스스로 정하게 하나 조각 준비가 필요하고 다툼 발생이 불확실",
+  "chunk": 19
+ },
+ "I0833": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "달력 유추로 분모가 변하지 않는 이유를 하루 크기로 설명하게 하나 가분수·대분수 표현은 첫 차시 범위를 넘음",
+  "chunk": 19
+ },
+ "I0915": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "제3의 단위에 이름 붙이기는 참신하나 '둘 다 아니다'를 교사가 유도하고 통분 개념이라 3학년 첫 도입 수준을 넘음",
+  "chunk": 19
+ },
+ "I0571": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "모둠 표와 개인 표의 환산으로 단위 차이를 끌어내는 맥락은 흥미롭지만 분수 덧셈과의 연결이 한 단계 간접적",
+  "chunk": 19
+ },
+ "I0299": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "어림 불일치 논쟁에서 판정 기준을 스스로 정하게 하나 논쟁이 그림 솜씨 문제로 흘러 '같은 크기' 기준에 이르지 못할 수 있음",
+  "chunk": 19
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "K051": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "칠판 말 표기만 쓰므로 준비물이 적고 조각 이름의 언어적 차이를 발화로 확인할 수 있으나, 이해 효과는 관찰되지 않은 가설이다."
+ },
+ "K052": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "분모 합산 예측과 종이 접기 결과의 충돌을 직접 겪게 해 단위의 필요를 드러내며, 종이 한 장이면 실행 가능하다."
+ },
+ "K053": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "피자 조각 준비가 필요해 준비물 제약에 걸리며, 합이 1보다 작다는 근거는 단위 이유와 간접적으로만 연결된다."
+ },
+ "K054": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "오답 2/5가 무엇을 센 것인지 따지게 하여 단위 개념에 닿으며, 칠판과 말만으로 진행된다."
+ },
+ "K055": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "서로 다른 그림의 같은 값을 비교하지만 단위 차이를 드러내는 장치가 약하고 교사 그림 준비가 필요하다."
+ },
+ "K056": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 분모와 다른 분모 식을 나란히 대비해 조건을 말로 세우게 하며, 새 분수 쌍 설명으로 전이를 확인할 수 있다."
+ },
+ "K057": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 3,
+  "note": "두 나눔을 겹쳐 경계선을 세는 활동은 단위 차이를 보여 주지만, 설명을 생략한 그림만으로는 이해를 판별하기 어렵다."
+ },
+ "K058": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "덧셈 전 어림 점검으로 합이 줄어드는 모순을 드러내며, 답을 고친 학생 수로 바로 판별할 수 있다."
+ },
+ "K059": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "설명의 질을 인과어 비율로 재는 방식은 측정은 가능하나 학생이 단위를 깨닫게 하는 활동이 아니다."
+ },
+ "K060": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "학생이 스스로 그림을 그리며 셀 수 없음을 만나게 하는 구조이나, 그림 시간이 길어 40분 안에 25명이 모두 끝내기 어렵다."
+ },
+ "K061": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "조건 카드를 고르는 선택이 단위 조건을 드러내 판별하기 좋으나, 그림 카드 제작 준비가 필요하다."
+ },
+ "K062": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "틀린 식을 반박하게 하여 단위 근거를 요구하지만, 교사가 준 답을 따라 말하는 학생과 구별하기 어렵다."
+ },
+ "K063": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "첫 확인 항목을 적게 하여 분모 비교가 절차의 첫 단계로 나타나는지 학생별로 셀 수 있다."
+ },
+ "K064": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "가능과 불가능 카드 선택은 판단을 빠르게 보지만 이유를 말하게 하지 않아 개념 이해를 확인하기 어렵다."
+ },
+ "K065": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "종이띠 나누기는 분모가 칸 수라는 뜻을 보여 주나, 학생별 띠 준비와 비교 시간이 필요하다."
+ },
+ "K066": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "수직선에서 눈금 단위를 맞춰야 위치를 찍을 수 있다는 필요를 느끼게 하며, 칠판으로 실행 가능하다."
+ },
+ "K067": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 이름이 되려면 어떤 조건이 필요한지 묻는 발문으로 단위 조건을 말하게 하며, 새 쌍 적용으로 확인할 수 있다."
+ },
+ "K068": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 식의 타당성을 손 들기와 이유 설명으로 나눠 세므로 판별이 쉽고 준비물이 거의 없다."
+ },
+ "K069": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "종이 띠를 접어 맞대 보며 같은 크기 조각만 셀 수 있음을 직접 확인하고, '같은 크기'라는 말로 판별할 수 있다."
+ },
+ "K070": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "절차를 지우고 목적을 묻는 도입 변경으로 준비 비용이 없으나, 학생이 목적을 말하는지 판정 기준이 단순하지 않다."
+ },
+ "K071": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "새 분수 쌍에서 이유를 글로 쓰게 하여 전이를 직접 재므로 수업 전후 비교가 명확하나, 마지막 5분은 시간이 빠듯하다."
+ },
+ "K072": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 설명의 반례를 고치는 과정에서 단위 차이를 이유로 드는지 확인할 수 있으며 말만으로 실행된다."
+ },
+ "K073": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 분모와 다른 분모 문제의 차이를 조각 크기로 말하게 하며, 교사가 이유를 먼저 말하지 않아도 되어 실행이 쉽다."
+ },
+ "K074": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "전체 칸 수가 설명에 필요해지는 전달 과제로 단위의 필요를 드러내나, 칸 종이와 짝 준비가 필요하다."
+ },
+ "K075": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "가상 답안의 단위 일치를 판정하고 근거를 한 문장으로 쓰게 하여 설명을 직접 확인하며 준비물이 거의 없다."
+ }
+}

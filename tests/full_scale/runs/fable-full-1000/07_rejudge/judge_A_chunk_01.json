@@ -1,0 +1,202 @@
+{
+ "K001": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "조각 수와 양의 불일치를 학생이 직접 구성하게 하고 공책만으로 전원 참여가 가능하나, 덧셈 자체와의 연결은 추가 단계가 필요하다."
+ },
+ "K002": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "분모가 그대로인 이유를 묻는 점은 좋으나 교사 연기 중심이라 전원의 발견 여부가 불확실하고 '멈춘 학생 수' 측정이 거칠다."
+ },
+ "K003": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "이면지만으로 '2개인데 이름을 못 붙임' 충돌을 전원이 겪고, 지시 없이 다시 접는 행동이라는 뚜렷한 관찰 지표가 있다."
+ },
+ "K004": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "한 그림을 키워 가 전환 손실이 없고 마지막 새 사각형으로 전이를 보지만, 교사 질문 주도라 스스로 발견하는 정도가 약해질 수 있다."
+ },
+ "K005": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "보폭 비유로 단위 크기를 드러내나 '한 번씩 뛰기' 비교에서 덧셈의 단위 맞추기로 넘어가는 고리가 약하고 수직선은 3학년 도입에 부담이다."
+ },
+ "K006": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "목표 오류(분자·분모 따로 더하기)를 학생이 답을 몸으로 아는 문제에서 스스로 반증하게 해 1단계 판정 기준과 직접 맞닿는다."
+ },
+ "K007": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "개수 세기와 분모 더하기 두 오류를 한 장면에서 짚게 하고 구별 관찰도 있으나, 4분의 3이라는 답 도출은 첫 차시에 다소 높다."
+ },
+ "K008": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "공평함 직관과 이면지 찢기로 충돌을 만들고 '세 조각으로 바꿔 말하기'를 관찰하나, K003과 원리가 겹쳐 추가 가치는 보통이다."
+ },
+ "K009": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "한 과제로 수준차를 흡수하지만 크기 다른 조각의 충돌은 빨리 끝낸 학생만 만나기 쉬워 다수 도달 기준에 못 미칠 위험이 있다."
+ },
+ "K010": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "규칙을 고쳐 쓰게 하고 '같은 크기' 조건 유무를 25명 공책에서 나눠 세는 지표가 명확하나, 덧셈보다 공평 분배에 머무를 수 있다."
+ },
+ "K011": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "cm·mm 오류와 분수 오류를 한 이유로 묶게 해 단위 개념을 일반화하나, 길이 단위 환산 선수 지식에 의존하고 조작 경험이 없다."
+ },
+ "K012": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "말이 느린 학생도 번호·물음표로 판단을 드러낼 수 있어 포용적이지만, 발견 활동이라기보다 표현·확인 수단에 가깝다."
+ },
+ "K013": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "세 문제 연속으로 전원 직관을 드러내고 갈린 응답을 탐구 질문으로 삼으며 새 쌍 전이도 보지만, 이후 탐구 자체는 비어 있다."
+ },
+ "K014": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "연필·지우개로 잰 값의 합이 무의미함을 체험해 분수로 유추하게 하나, 유사점 연결을 '듣는' 방식이라 25명 판별이 느슨하다."
+ },
+ "K015": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "입장 이동과 인원 변화는 셀 수 있으나 25명 이동의 소란과 소수 발언자 주도 위험이 있고, 같은 분모 문제라 단위 충돌이 약하다."
+ },
+ "K016": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "교과서만으로 가능해 부담이 없지만 서로 다른 답이 나온다는 전제가 불확실하고 그림 대조가 단순 확인에 그칠 수 있다."
+ },
+ "K017": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "교사의 순서 효과 실험이지 학생이 단위를 깨닫는 활동이 아니며, 반을 나눈 한 번의 비교로는 결론도 약하다."
+ },
+ "K018": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "분모 숫자 모양만 보는 요령 학습을 막는 문항 설계로 판별력은 좋지만, 깨달음을 일으키는 주 활동이 아닌 보조 장치다."
+ },
+ "K019": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "O/X와 이유 단어로 30초 안에 전원을 점검하고 진행·회귀 기준까지 명확하나, 발견 자체를 만드는 활동은 아니다."
+ },
+ "K020": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "재료 통일의 필요를 모둠이 스스로 만나게 하는 구조가 좋으나, 조각 배분 준비와 모둠 내 무임승차·시간 관리 부담이 있다."
+ },
+ "K021": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 3,
+  "added": 3,
+  "note": "학생별 2×2 지연 비교는 판별력이 높지만 다음 날까지 필요해 한 차시 범위를 벗어나고 활동이 아닌 평가 설계다."
+ },
+ "K022": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "준비물 없이 서로 다른 상상을 비교해 '개수만으론 모른다'에 부딪히게 하나, 도입용으로 짧고 덧셈 연결은 별도 필요하다."
+ },
+ "K023": {
+  "contribution": 2,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "핵심 낱말을 뺀 문항으로 따라 말하기와 자기 이해를 가르는 평가 장치로는 뛰어나나, 깨달음을 만드는 활동은 아니다."
+ },
+ "K024": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "학급 언어로 규칙을 세우고 새 쌍에서 그 말의 사용을 세는 정리 기법이나, 빈칸 틀이 답의 형태를 미리 준다는 한계가 있다."
+ },
+ "K025": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "찢은 조각을 겹쳐 '수는 맞는데 양이 다른' 모순을 전원이 직접 확인하고, 2/5 오류 반박으로 전이까지 점검한다."
+ }
+}

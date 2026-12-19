@@ -1,0 +1,202 @@
+{
+ "K051": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "이면지 한 장 앞뒤 대비로 같은 분모 덧셈이 되는 이유를 스스로 쓰게 하며 전원 참여·준비물 최소. 새 쌍 전이 확인은 약함."
+ },
+ "K052": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "0을 더했는데 변한다는 충돌은 분모 유지 발견에 유효하나 0/4 표기가 3학년에게 낯설고 '조각 크기' 이해보다 규칙 반박에 가깝다."
+ },
+ "K053": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "판서를 가리고 새 쌍으로 설명하게 해 따라 쓰기와 이해를 구별하는 점검은 강하나 발견 활동 자체는 아니다."
+ },
+ "K054": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "사전 결정 규칙은 판별·후속 조치에 유용하지만 학생의 깨달음을 만드는 활동이 아니며 구간 기준은 임의적이다."
+ },
+ "K055": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "예상이 뒤집히는 경험으로 조각 크기에 주목하게 하고 칠판 그림만 필요. 비교 상황이라 덧셈으로의 연결은 별도 단계가 필요."
+ },
+ "K056": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "양보로는 답이 안 나오는 구조와 '다시 나눈 선' 관찰이 좋다. 다만 1/2+1/3 재분할은 3학년 첫 차시에 어려워 다수가 막힐 위험."
+ },
+ "K057": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "일기 문장 고쳐 쓰기는 전원 참여·무준비이고 세 유형 분류로 판별이 명확. 1/2과 1/4라 작은 조각으로 바꿔 세기도 접근 가능."
+ },
+ "K058": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "세기가 끊기는 지점에서 1/2을 갈라 다시 세는 해결까지 가며 공책만 필요. 통분 방향이라 차시 범위를 약간 넘을 수 있다."
+ },
+ "K059": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "2/5 오류의 원인인 전체 변경을 자기 그림에서 드러내는 점이 정확하나 '전체 표시' 요구가 교사 유도에 가깝고 개별 확인 부담이 있다."
+ },
+ "K060": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "둘 다 참인 증언 설계로 '같은 두 조각이라도 크기가 다르다'를 스스로 찾게 하고 전후 거수로 판별. 덧셈 연결은 추가 필요."
+ },
+ "K061": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "띠종이 접기와 새 쌍 전이 관찰은 좋으나 눈 감고 접힌 자국 세기는 크기 차이 인식에 꼭 필요하지 않고 1/3 접기는 까다롭다."
+ },
+ "K062": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "짝끼리 새 쌍을 내고 그림으로만 반박하게 해 전이를 본다. 학생이 낸 쌍의 난이도 편차와 짝 O·X의 신뢰도가 약점."
+ },
+ "K063": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "양보한 학생의 실제 이해를 드러내는 점검으로 타당하나 보조 장치이고 25명 순회 확인을 30초 안에 하기 어렵다."
+ },
+ "K064": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "더할 수 있는/없는 그림을 직접 만들고 짝이 제목을 붙여 학급 언어를 만드는 점이 좋다. 발견 이후를 전제로 하는 표현 단계 성격."
+ },
+ "K065": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "숫자 금지 그림을 짝이 분수 하나로 읽지 못해 막히는 구조가 단위 필요를 직접 드러낸다. 그림 부정확성으로 논점이 흐려질 위험."
+ },
+ "K066": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "불편을 먼저 겪고 같은 분모를 해소로 경험하게 하는 순서 뒤집기가 차시 목표와 정확히 맞고 준비물이 없다. 전원 참여 장치는 보완 필요."
+ },
+ "K067": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "눈금 없는 조각으로 등분 정보의 필요를 느끼게 하는 도입은 간단하나 몇 명의 질문에 의존해 다수의 도달을 확인하기 어렵다."
+ },
+ "K068": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 3,
+  "note": "후보만으로는 달력 비유가 무엇인지 불명확하고, 유추의 반례 만들기는 3학년 첫 차시에 과도하게 어렵다."
+ },
+ "K069": {
+  "contribution": 5,
+  "evidence": 5,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "자기 답 2/5가 1/2보다 짧다는 모순을 스스로 확인해 목표 오류를 직접 겨냥하고 새 쌍 전이 관찰도 명시. 3·5등분 접기 정확도가 변수."
+ },
+ "K070": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "비공개 거수는 동조 표를 걸러 다수 이해를 재는 데 유용하나 거수만으로는 이유 설명을 확인할 수 없고 발견 활동이 아니다."
+ },
+ "K071": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "그림 먼저, 식 나중으로 분모가 6이 안 되는 이유를 묻는 흐름이 차시에 맞다. 칠판 중심이라 전원 활동성이 약하고 교과서 방식과 가깝다."
+ },
+ "K072": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "새 쌍과 틀린 풀이에 그림·이유를 쓰게 하는 쪽지와 세 더미 분류는 고정 기준의 판정법과 정확히 일치. 점검 도구이지 발견 활동은 아니다."
+ },
+ "K073": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "모둠이 서로 다른 등분 칸을 모아 '5칸'의 모순을 토의로 찾는다. 3·6등분 접기와 모둠 관리, 주도 학생 쏠림이 부담."
+ },
+ "K074": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "동전 유추는 3학년에게 친숙하고 반박을 분수로 옮기게 하며 준비물이 없다. 유추 전이가 일부 학생에게만 일어날 수 있어 공책 기록으로 보완."
+ },
+ "K075": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "두 판 대비로 '똑같이 나눴는지'를 학생이 분리해 내고 전원 기록. 같은 분모 덧셈으로 자연스럽게 이어지나 분모가 다른 경우의 충돌은 약하다."
+ }
+}

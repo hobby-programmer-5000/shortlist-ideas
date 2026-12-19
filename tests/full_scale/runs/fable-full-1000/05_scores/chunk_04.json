@@ -1,0 +1,362 @@
+{
+ "I0125": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 3,
+  "note": "막힘을 자료로 삼아 참여 안전감을 높이나, 단위 이유 발견은 간접적이고 판별 관찰이 새 쌍 설명까지 닿지 않는다.",
+  "chunk": 4
+ },
+ "I0092": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "쪽지 한 장으로 전원의 구분 능력을 집계할 수 있으나, 발견을 일으키기보다 확인하는 도구이고 '왜'는 드러나지 않는다.",
+  "chunk": 4
+ },
+ "I0620": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "조각 수와 양의 어긋남이 공평함 직관과 충돌해 단위 문제를 학생이 먼저 제기하게 하나, 대립 발생 기록은 전원 도달을 재기 어렵다.",
+  "chunk": 4
+ },
+ "I0320": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "한 군데만 바꾸는 제약이 분모의 역할을 드러내지만, 처음 배우는 3학년에게 함정 만들기는 메타 수준이 높아 다수 도달이 불확실하다.",
+  "chunk": 4
+ },
+ "I1000": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "같은 '한 조각'이 다른 양일 수 있음을 역추리로 구성하게 하고 두 해를 나눠 세는 관찰이 뚜렷하나, 덧셈 자체와의 연결은 한 단계 더 필요하다.",
+  "chunk": 4
+ },
+ "I0418": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "필통 물건만으로 단위 차이를 체험하나, 지우개가 연필에 딱 떨어지지 않아 측정 오차가 핵심을 흐릴 위험이 크다.",
+  "chunk": 4
+ },
+ "I0260": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 2,
+  "added": 4,
+  "note": "어긋난 자국이 공통 단위의 필요를 보여 주나, 삼등분 접기와 6등분 찾기는 3학년 첫 차시 수준과 40분에 부담이 크다.",
+  "chunk": 4
+ },
+ "I0957": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "여러 표현에서 같은 막힘을 비교해 일반화를 돕지만, 분단별 한 표현만 그리므로 개인의 발견 강도는 약하다.",
+  "chunk": 4
+ },
+ "I0559": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "표기와 전체의 필요를 느끼게 하나 덧셈에서 단위를 맞추는 이유와는 거리가 있고 찢기와 기다림에 시간이 든다.",
+  "chunk": 4
+ },
+ "I0329": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "교과서만으로 가능하고 분모 더하기 오류를 스스로 대조하게 하나, 정답 식이 곧 공개되어 발견이 얕아질 수 있다.",
+  "chunk": 4
+ },
+ "I0366": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "빈 수직선에서 등분부터 그리는지를 새 문제로 판별할 수 있으나, 같은 분모 안에 머물러 다른 단위와의 충돌은 약하다.",
+  "chunk": 4
+ },
+ "I0165": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "세 번째 띠를 어떻게 접어야 읽히는지 전원이 손으로 부딪히며 찾고 시행착오가 관찰되나, 띠 세 장과 붙이기에 시간이 든다.",
+  "chunk": 4
+ },
+ "I0951": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "준비물 없이 전원의 직관을 동시에 드러내고 갈린 응답을 탐구 질문으로 삼으며, 새 쌍 1/3+1/6으로 전이까지 확인한다.",
+  "chunk": 4
+ },
+ "I0796": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "덧셈을 단위분수 세기로 연결하는 근거는 분명하나 교사 발문 중심이라 학생이 스스로 부딪히는 정도가 약하다.",
+  "chunk": 4
+ },
+ "I0874": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "공지 유무 대비로 단위 합의의 필요를 느끼게 하지만, 전달 놀이의 구체 방식이 불명확하고 전원 참여 구조가 불확실하다.",
+  "chunk": 4
+ },
+ "I0503": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "동료 ○× 판정과 교사 표본 대조로 25명의 설명을 측정하는 방법은 탁월하나, 발견 활동이 아니라 확인 도구다.",
+  "chunk": 4
+ },
+ "I0122": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "이면지 띠만으로 끝점이 작은 눈금으로만 읽힌다는 것을 발견하게 하나, 관찰이 눈금 선택에 그쳐 새 쌍 전이 확인이 빠져 있다.",
+  "chunk": 4
+ },
+ "I0638": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "단위 없는 '셋'의 불편함을 학생 질문으로 끌어내며 준비물이 없고 질문 수·시간을 기록할 수 있으나, 일부만 질문할 수 있다.",
+  "chunk": 4
+ },
+ "I0810": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 3,
+  "note": "손가락과 약속의 대응이 추상적이라 3학년이 헷갈리기 쉽고, 단위를 맞추는 이유와의 연결이 느슨하다.",
+  "chunk": 4
+ },
+ "I0651": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "자막으로 기호와 뜻의 연결을 유지하고 수정 흔적으로 판별하나, 발견보다 유지 단계의 장치이며 자기 기록법이 선행되어야 한다.",
+  "chunk": 4
+ },
+ "I0217": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "출구 과제에서 거꾸로 설계해 분모도 더한 그림의 충돌에 시간을 몰아 주지만, 비교 대상 반의 자료가 없으면 대조가 약해진다.",
+  "chunk": 4
+ },
+ "I0501": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "1단계 기준의 분자·분모 각각 더하기 오류를 논리 수준에서 반박하게 하고 동의 학생 수를 세나, 말미 문항이라 발견 자체는 다른 활동에 의존한다.",
+  "chunk": 4
+ },
+ "I0764": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "크기 차이를 단계적으로 키워 망설임의 경계를 찾는 진단은 참신하나, 그 뒤 이유 구성은 후속 토의에 맡겨져 있다.",
+  "chunk": 4
+ },
+ "I0088": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "띠 두 장과 '셀 수 있게 만들라'는 지시만으로 전원이 단위 맞추기를 손으로 찾고, 추가 접은 선으로 25명을 한눈에 판별한다.",
+  "chunk": 4
+ },
+ "I0597": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 3,
+  "note": "앉은 채 전원이 참여하는 접근성 배려는 좋으나, 공책에 무엇을 하는지 불분명해 단위 이유 발견과의 연결이 약하다.",
+  "chunk": 4
+ },
+ "I0117": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "소극 학생의 설명을 받아 적기로 수집하고 새 쌍과 함정을 따로 세어 판별력이 높으나, 정리 단계 확인 장치이고 절반의 학생만 설명한다.",
+  "chunk": 4
+ },
+ "I0273": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "다른 크기 호출의 혼란이 충돌을 만들지만, 조각 준비와 빙고 규칙 설명에 시간이 들고 2/12 같은 칸은 설계 의존적이다.",
+  "chunk": 4
+ },
+ "I0920": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 전체와 같은 조각을 차례로 만나게 하는 구분은 가치 있으나, 한 차시에 두 조건을 모두 다루면 핵심이 분산될 수 있다.",
+  "chunk": 4
+ },
+ "I0468": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "정보가 보존되는 식을 가려내는 발상은 새롭지만, 탑 높이와 분수 덧셈의 연결이 멀고 일부 공책만 칠판에 오른다.",
+  "chunk": 4
+ },
+ "I0986": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "새 쌍 손가락 답과 그림 대조에 5명 기준까지 명확하나, 학급 조항 만들기 활동이 선행되어야 하고 답 일치가 이유 설명을 보장하지 않는다.",
+  "chunk": 4
+ },
+ "I0156": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "준비물 없이 몸으로 단위 차이를 느끼나 3/2 같은 가분수가 나오고 박에서 분수 덧셈으로의 연결이 멀며 박 맞추기가 어렵다.",
+  "chunk": 4
+ },
+ "I0317": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "힌트 그림 선택으로 등분된 전체의 중요성이 드러나고 그림 유형으로 구분이 가능하나, 다수가 그 선택에 스스로 도달할지는 불확실하다.",
+  "chunk": 4
+ },
+ "I0635": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "조각 수와 양이 역전된 그림에 짝마다 질문을 써서 들어 전원 참여와 빠른 집계가 가능하나, 질문 생성이 이유 설명까지 가려면 후속이 필요하다.",
+  "chunk": 4
+ },
+ "I0249": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "사전·사후 투표로 변화가 수로 드러나지만, 동전 유추는 조각 크기 차이를 직접 겪는 경험이 아니어서 전이 근거가 약하다.",
+  "chunk": 4
+ },
+ "I0178": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "3/8과 3/4을 종이로 겹쳐 분모 더하기 오류가 손해임을 직접 확인하게 하나, 8등분 접기와 편지 쓰기를 함께 넣으면 시간이 빠듯하다.",
+  "chunk": 4
+ },
+ "I0823": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "통역 유추가 추상적이고 동치분수 개념을 전제해 분수 덧셈 첫 차시 수준을 넘으며 발견보다 정리 성격이다.",
+  "chunk": 4
+ },
+ "I0517": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "전원이 몸으로 모순을 드러내는 구조는 좋으나, 합이 1보다 큰지와 오답 분수의 크기 판단이 첫 차시 3학년에게 버겁다.",
+  "chunk": 4
+ },
+ "I0705": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "자기 실수에서 질문을 짓게 해 깨달음을 굳히지만, 선행 충돌 활동에 의존하는 성찰 장치다.",
+  "chunk": 4
+ },
+ "I0443": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "번갈아 그리기가 단위 합의를 협동의 전제로 만드나, 같은 분모 과제라 한 명이 6등분하면 충돌 없이 끝날 수 있다.",
+  "chunk": 4
+ },
+ "I0747": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "공 크기 차이로 '두 개'라는 말의 불공평함을 감각으로 느끼나, 뭉치면 전체와의 관계가 사라져 분수 표기와의 연결이 약해진다.",
+  "chunk": 4
+ }
+}

@@ -1,0 +1,590 @@
+{
+ "judges": {
+  "A": {
+   "codes": {
+    "K001": "I0019",
+    "K002": "I0023",
+    "K003": "I0006",
+    "K004": "I0031",
+    "K005": "I0012",
+    "K006": "I0027",
+    "K007": "I0001",
+    "K008": "I0022",
+    "K009": "I0043",
+    "K010": "I0030",
+    "K011": "I0024",
+    "K012": "I0015",
+    "K013": "I0042",
+    "K014": "I0034",
+    "K015": "I0016",
+    "K016": "I0007",
+    "K017": "I0028",
+    "K018": "I0017",
+    "K019": "I0014",
+    "K020": "I0035"
+   },
+   "scores": {
+    "I0019": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "같은 단위 띠끼리는 칸이 맞고 다른 단위는 어긋나 단위의 필요성을 몸으로 확인하며, 말이나 손짓 관찰로 판별 가능하나 띠 교환 방식이 개인 설명 확인과 거리가 있다.",
+     "total": 75.0
+    },
+    "I0023": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 3,
+     "note": "모둠 대표가 띠를 대보는 방식은 25명 동시 참여가 가능하고 설명 비율을 기록할 수 있으나, 대표 교체의 실행 부담과 개별 이해 확인의 한계가 있다.",
+     "total": 64.0
+    },
+    "I0006": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 2,
+     "note": "조작과 그림 쌍의 정답률을 비교해 전이를 확인할 수 있어 시간 절충을 잘 다루지만, 기존 풀이 반복과의 차별성이 제한적이다.",
+     "total": 65.0
+    },
+    "I0031": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 3,
+     "note": "익명 오답을 학급이 그림으로 판정해 얕은 규칙 암기를 드러내고 사후 오류율로 검증할 수 있으나, 다수결 검증과 그림 작업에 시간이 많이 든다.",
+     "total": 75.0
+    },
+    "I0012": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "1/2+1/3=2/5 예측은 흔한 오개념이며 예측과 실제 칸 수를 비교해 학생이 예측을 고치는지 바로 판별할 수 있고 준비물도 적다.",
+     "total": 78.0
+    },
+    "I0027": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "교과서 오답을 학생이 직접 그림으로 검증하게 하며 분모가 다른 확인 문제로 수업 전후를 비교할 수 있어 목표와 직접 맞닿는다.",
+     "total": 78.0
+    },
+    "I0001": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 3,
+     "added": 4,
+     "note": "조각 크기 차이가 합칠 수 없는 이유를 드러내고 새 분수 쌍에서 먼저 같은 크기로 맞추는지 확인하는 판별이 명확하나, 삼등분 접기가 3학년에게 어려울 수 있다.",
+     "total": 87.0
+    },
+    "I0022": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 2,
+     "note": "A4 띠로 색종이 부족을 보완하는 실용성은 있으나 접은 조각의 재접기 여부를 판별하는 기준이 약하고 기존 띠 활동과 차이가 작다.",
+     "total": 61.0
+    },
+    "I0043": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "2/5라는 답이 불가능한 이유를 그림으로 설명하게 해 단위의 필요성을 드러내며, 설명 기록으로 판별이 쉬우나 교사 제시 답의 선택 근거는 추가 확인이 필요하다.",
+     "total": 75.0
+    },
+    "I0030": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "학급 수준 편차라는 미확인 가정에 대응하는 분화 활동이지만, 목표인 단위 설명 확인은 과제 완료 시간과 설명 기록에 의존해 판별력이 중간이다.",
+     "total": 68.0
+    },
+    "I0024": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "기호 전 띠 나누기 행동과 새 쌍에서의 전이를 비교할 수 있어 판별이 뚜렷하나 띠 준비와 자 사용 시간이 든다",
+     "total": 78.0
+    },
+    "I0015": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 4,
+     "note": "규칙 없이 그림으로 맞춰 보게 하는 점은 좋으나 학생의 등분할 선수 지식을 확인하지 못했고 한 문장 수집만으로는 이유 확인이 약하다",
+     "total": 74.0
+    },
+    "I0042": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "분모가 다른 쌍의 공통 단위 발견과 답 수정을 직접 보게 하지만 정사각형 접기와 겹쳐 보기의 정확도가 실행을 좌우한다",
+     "total": 83.0
+    },
+    "I0034": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "길이 측정 필요로 단위 개념을 체감하게 하나 띠 자르기와 자 표시 시간이 40분 안에 들어갈지 확인이 필요하다",
+     "total": 66.0
+    },
+    "I0016": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 2,
+     "note": "수준 차이 대응과 문장 수 기록은 실용적이나 단위를 맞춰야 하는 이유를 깨닫게 하는 장치는 약하다",
+     "total": 68.0
+    },
+    "I0007": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "라벨만 보고 합치려는 오해를 크기 어긋난 조각으로 직접 드러내 전체 개수 세기로 판별할 수 있으나 교사의 조각 사전 준비가 필요하다",
+     "total": 77.0
+    },
+    "I0028": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 2,
+     "note": "2/5 오류를 직접 겨냥하고 확인 문제 전후 비교가 가능하나 교과서 그림 활용이라 기존 방식과 차이가 제한적이다",
+     "total": 76.0
+    },
+    "I0017": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 3,
+     "note": "종이 한 장으로 가능한 점은 강점이나 같은 분모 예시라 다른 분모로의 전이를 판단하기 어렵다",
+     "total": 66.0
+    },
+    "I0014": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "동그라미 분포로 수업 전후 이해 변화를 빠르게 보는 점은 교사 부담이 낮으나 설명은 한 칸 그림에 머물러 깊이가 얕다",
+     "total": 70.0
+    },
+    "I0035": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "수업에서 가르치지 않은 새 쌍으로 단위 맞춤의 전이를 직접 확인하지만 1/6 접기의 정확도와 시간 부담이 실행 위험이다",
+     "total": 83.0
+    }
+   }
+  },
+  "B": {
+   "codes": {
+    "K001": "I0014",
+    "K002": "I0042",
+    "K003": "I0035",
+    "K004": "I0016",
+    "K005": "I0015",
+    "K006": "I0028",
+    "K007": "I0006",
+    "K008": "I0007",
+    "K009": "I0022",
+    "K010": "I0023",
+    "K011": "I0027",
+    "K012": "I0001",
+    "K013": "I0012",
+    "K014": "I0019",
+    "K015": "I0043",
+    "K016": "I0031",
+    "K017": "I0017",
+    "K018": "I0024",
+    "K019": "I0034",
+    "K020": "I0030"
+   },
+   "scores": {
+    "I0014": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 5,
+     "added": 3,
+     "note": "분포 변화를 세는 빠른 확인은 교사의 설명 확인 부담과 맞지만, 고르기만 해서 단위 이해 자체는 간접적으로만 드러난다.",
+     "total": 75.0
+    },
+    "I0042": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "분모가 다른 분수를 같은 분모처럼 계산하는 습관을 겹친 선의 공통 단위로 직접 겨냥하며, 답을 다시 쓰는지로 판별할 수 있다.",
+     "total": 78.0
+    },
+    "I0035": {
+     "contribution": 5,
+     "evidence": 4,
+     "discriminate": 5,
+     "feasible": 3,
+     "added": 3,
+     "note": "수업에서 다루지 않은 1/4, 1/6 쌍에서 단위를 먼저 맞추는지 보는 것이 목표 기준과 정확히 맞으나 1/6 접기는 준비가 어렵다.",
+     "total": 85.0
+    },
+    "I0016": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 2,
+     "note": "수준 차이를 고려한 설명 확인은 실행이 쉽지만 새 쌍에서의 전이를 확인하지 않아 목표 기여가 제한적이다.",
+     "total": 64.0
+    },
+    "I0015": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 4,
+     "note": "규칙 없이 그림으로 시작해 단위 판단을 먼저 보게 하는 점은 기존 방식과 달라 가치가 크지만, 같이 놓을 수 없다는 판단이 단위 인식인지 불분명하다.",
+     "total": 71.0
+    },
+    "I0028": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 2,
+     "note": "2/5 오류를 반례로 드러내는 근거가 분명하나, 교과서 그림 방식과 가까워 기존 방식에 더하는 가치가 낮다.",
+     "total": 73.0
+    },
+    "I0006": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "조작과 그림 쌍의 정답 비율을 직접 비교할 수 있어 판별은 좋지만, 시간 배분 근거가 교사의 실제 수업 속도에 의존한다.",
+     "total": 67.0
+    },
+    "I0007": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 4,
+     "note": "크기가 어긋난 조각으로 전체 개수 세기를 막게 하여 단위의 필요성을 드러내며, 재분할 여부로 판별할 수 있다.",
+     "total": 80.0
+    },
+    "I0022": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "종이띠로 단위를 확인하는 방식은 색종이 부족 조건에 맞지만 접기 정확도와 조각 대조가 3학년에게 어려울 수 있다.",
+     "total": 60.0
+    },
+    "I0023": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 3,
+     "note": "모둠 대표 방식은 교사의 개별 확인 부담을 줄이나 개인 설명을 직접 확인하지 못하고 교체 시간이 40분 제약에 부담을 준다.",
+     "total": 54.0
+    },
+    "I0027": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "분자끼리 더한 답을 그림으로 검증하게 해 규칙 암기를 깨고, 분모가 다른 확인 문제의 오류율 변화로 판별할 수 있다.",
+     "total": 78.0
+    },
+    "I0001": {
+     "contribution": 5,
+     "evidence": 5,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "1/2와 1/3을 같은 크기로 접게 하여 단위 필요성을 직접 드러내고 새 분수 쌍에서의 행동 변화를 셀 수 있다. 3등분 접기는 정확도 문제가 있다.",
+     "total": 88.0
+    },
+    "I0012": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "예측과 겹쳐 본 결과를 비교하게 해 틀린 예측을 고치는지로 판별할 수 있으나, 같은 크기 종이 준비가 전제된다.",
+     "total": 78.0
+    },
+    "I0019": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 3,
+     "added": 4,
+     "note": "모둠 간 띠 교환으로 단위 불일치를 몸으로 확인하는 점은 새롭지만, 25명 규모의 교환 관리와 1/3띠 준비가 부담이다.",
+     "total": 62.0
+    },
+    "I0043": {
+     "contribution": 4,
+     "evidence": 3,
+     "discriminate": 4,
+     "feasible": 4,
+     "added": 3,
+     "note": "틀린 답 2/5를 그림으로 만들게 해 조건 위반을 설명하게 하므로 확인 가능하나, 3학년에게 반례 그림 만들기는 어려울 수 있다.",
+     "total": 73.0
+    },
+    "I0031": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "익명 오답을 학급이 그림으로 판정하게 해 표현 변화와 오류율을 함께 볼 수 있으나, 40분 안에 여러 답을 검증하기엔 시간이 빠듯하다.",
+     "total": 77.0
+    },
+    "I0017": {
+     "contribution": 2,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 5,
+     "added": 2,
+     "note": "종이 한 장으로 준비가 가장 간단하지만 분모가 같은 경우만 다뤄 단위 차이를 드러내지 못한다.",
+     "total": 58.0
+    },
+    "I0024": {
+     "contribution": 4,
+     "evidence": 4,
+     "discriminate": 4,
+     "feasible": 3,
+     "added": 4,
+     "note": "기호 전에 띠를 나누는 순서를 바꿔 새 쌍에서 띠로 확인하는지 비교할 수 있으나, 40분 안에 띠 나누기 시간을 확보해야 한다.",
+     "total": 77.0
+    },
+    "I0034": {
+     "contribution": 3,
+     "evidence": 3,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "이어 붙인 길이는 조각 크기와 무관하게 잴 수 있어 단위 필요성 근거가 약하다. 자와 종이띠로 실행은 쉽다.",
+     "total": 63.0
+    },
+    "I0030": {
+     "contribution": 3,
+     "evidence": 4,
+     "discriminate": 3,
+     "feasible": 4,
+     "added": 3,
+     "note": "학급 수준 편차라는 확인되지 않은 가정에 대응하고 완료 시간 차이로 판별할 수 있으나, 단위 깨달음 자체를 직접 키우지는 않는다.",
+     "total": 68.0
+    }
+   }
+  }
+ },
+ "avg": {
+  "I0001": {
+   "contribution": 5.0,
+   "evidence": 4.5,
+   "discriminate": 4.5,
+   "feasible": 3.0,
+   "added": 4.0,
+   "total": 87.5
+  },
+  "I0027": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 78.0
+  },
+  "I0015": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 4.5,
+   "added": 4.0,
+   "total": 72.5
+  },
+  "I0012": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 78.0
+  },
+  "I0024": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 3.5,
+   "added": 3.5,
+   "total": 77.5
+  },
+  "I0019": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 3.5,
+   "added": 4.0,
+   "total": 68.5
+  },
+  "I0035": {
+   "contribution": 5.0,
+   "evidence": 4.0,
+   "discriminate": 4.5,
+   "feasible": 3.0,
+   "added": 3.5,
+   "total": 84.0
+  },
+  "I0028": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 3.5,
+   "added": 2.0,
+   "total": 74.5
+  },
+  "I0034": {
+   "contribution": 3.5,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 3.5,
+   "added": 3.0,
+   "total": 64.5
+  },
+  "I0007": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 3.5,
+   "added": 4.0,
+   "total": 78.5
+  },
+  "I0042": {
+   "contribution": 4.5,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 3.5,
+   "added": 3.5,
+   "total": 80.5
+  },
+  "I0017": {
+   "contribution": 2.5,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 5.0,
+   "added": 2.5,
+   "total": 62.0
+  },
+  "I0016": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 5.0,
+   "added": 2.0,
+   "total": 66.0
+  },
+  "I0031": {
+   "contribution": 4.0,
+   "evidence": 4.0,
+   "discriminate": 4.0,
+   "feasible": 3.0,
+   "added": 3.5,
+   "total": 76.0
+  },
+  "I0014": {
+   "contribution": 3.0,
+   "evidence": 3.5,
+   "discriminate": 4.0,
+   "feasible": 5.0,
+   "added": 3.0,
+   "total": 72.5
+  },
+  "I0006": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 2.5,
+   "total": 66.0
+  },
+  "I0030": {
+   "contribution": 3.0,
+   "evidence": 4.0,
+   "discriminate": 3.0,
+   "feasible": 4.0,
+   "added": 3.0,
+   "total": 68.0
+  },
+  "I0043": {
+   "contribution": 4.0,
+   "evidence": 3.0,
+   "discriminate": 4.0,
+   "feasible": 4.0,
+   "added": 3.5,
+   "total": 74.0
+  },
+  "I0022": {
+   "contribution": 3.0,
+   "evidence": 3.0,
+   "discriminate": 3.0,
+   "feasible": 3.5,
+   "added": 2.5,
+   "total": 60.5
+  },
+  "I0023": {
+   "contribution": 2.5,
+   "evidence": 3.0,
+   "discriminate": 3.5,
+   "feasible": 3.0,
+   "added": 3.0,
+   "total": 59.0
+  }
+ },
+ "finals": [
+  "I0001",
+  "I0035",
+  "I0042",
+  "I0007",
+  "I0012",
+  "I0027",
+  "I0024",
+  "I0031",
+  "I0028",
+  "I0043"
+ ]
+}

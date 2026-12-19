@@ -1,0 +1,202 @@
+{
+ "K026": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "오답 복원은 단위 이유를 끌어낼 수 있으나, 복원 정확도가 개념 이해를 대신하지는 않는다."
+ },
+ "K027": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 전체를 2등분·3등분하는 체험으로 단위 필요를 드러내며, 칠판 수준의 준비물로 실행된다."
+ },
+ "K028": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "종이 접기로 조각 크기 차이를 직접 확인하고, 겹쳐 보기 발화로 이해 여부를 가릴 수 있다."
+ },
+ "K029": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "학생 발화로 만든 조각 목록을 크기별로 묶게 하나, 묶은 이유를 말하는 근거 확인이 필요하다."
+ },
+ "K030": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "길이 단위를 직접 맞추는 원리는 명확하나 25명분 띠 절단과 준비 시간이 부담이다."
+ },
+ "K031": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 단위 식과 다른 단위 식을 대비해 분모를 학생이 지목하는지로 바로 판별할 수 있다."
+ },
+ "K032": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "사과와 배의 일상 경험을 분모 단위 이름으로 옮기는 유추 전이라 새 분수 쌍 판별과 잘 맞는다."
+ },
+ "K033": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "그림을 자기 점검 도구로 쓰게 하는 질문이 오답 수정을 이끌지만, 고친 이유를 확인하는 절차가 필요하다."
+ },
+ "K034": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 1,
+  "note": "단위 확인을 고정 순서로 말하게 하나 판단 이유보다 절차 습관을 기르는 데 그친다."
+ },
+ "K035": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "자기 자리에서 띠를 접어 겹쳐 보면 접힌 선 불일치로 단위 차이를 몸으로 확인하며 준비물도 종이 띠뿐이다."
+ },
+ "K036": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 위치의 1/2와 2/4를 구별하게 하고 확인 절차를 발문으로 끌어내며 칠판만 있으면 된다."
+ },
+ "K037": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "종료 쪽지는 이해 수준을 빠르게 재지만 학습 활동 자체가 아니라 평가 도구에 가깝다."
+ },
+ "K038": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 단위에서 성공한 설명을 다른 단위에 옮기게 하여 조각 크기 조건을 찾는지 직접 볼 수 있다."
+ },
+ "K039": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "문장 빈칸은 이유 표현을 끌어내지만 틀에 기대는 답과 이해를 구별하기 어렵다."
+ },
+ "K040": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "그림 설명과 말 설명을 나란히 두어 단위 언급이 빠지는 경우를 드러내는 비교가 명확하다."
+ },
+ "K041": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "모둠 간 띠 이어 붙이기로 칸 크기 필요를 느끼게 하나, 여러 종류 띠 준비와 정리 부담이 크다."
+ },
+ "K042": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 1,
+  "note": "같음과 다름을 가르는 질문이 모호하고 구체적 활동 절차가 부족하다."
+ },
+ "K043": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "분자끼리 더한 예상 답과 다른 답을 비교하게 하여 근거가 크기 차이로 이어지는지 바로 볼 수 있다."
+ },
+ "K044": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "3등분과 4등분 종이를 겹쳐 보며 이름이 달라 합칠 수 없다는 근거를 짝과 함께 말하게 한다."
+ },
+ "K045": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "예측과 실제 차이를 확인하는 구조는 강하나 종이 확인 단계가 시간을 많이 쓴다."
+ },
+ "K046": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "양 비교 그림에서 조각 크기 차이 표시 여부로 판별하지만 학생 그림의 해석 기준이 필요하다."
+ },
+ "K047": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "식을 말로 바꾸는 활동이 조각 크기 떠올림으로 이어지는지 근거가 약하다."
+ },
+ "K048": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "교사가 보인 오답을 단위 이유로 반박하는지 세어 절차 암기와 개념 이해를 구별할 수 있다."
+ },
+ "K049": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "문장 틀로 이유 표현을 끌어내고, 틀을 뗀 새 분수 쌍에서 재사용하는지 판별할 수 있다."
+ },
+ "K050": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "분모 합과 분자 합 오답 중 조각 크기가 바뀐 쪽을 고르게 하여 단위 판단을 직접 드러낸다."
+ }
+}

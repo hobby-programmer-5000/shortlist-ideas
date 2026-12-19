@@ -1,0 +1,362 @@
+{
+ "I0735": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "분모를 더하는 오류의 출처(8=두 네모 칸 수)를 직접 겨냥하고 공책만으로 가능하나, 식과 번호 붙이기를 교사가 주도해 발견 폭은 좁음",
+  "chunk": 20
+ },
+ "I0033": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "1/2+1/3이 2/5보다 훨씬 김을 접기로 확인해 오류를 스스로 철회하게 하나, 3학년에게 삼등분·오등분 접기는 부정확하고 시간 소요 큼",
+  "chunk": 20
+ },
+ "I0344": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "칸 수 4 유지와 8 증가 분류는 명확하나 표현 형식 중심이라 단위 충돌을 일으키는 장치가 약함",
+  "chunk": 20
+ },
+ "I0435": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "그림 변화 기록은 진단에 유용하나 단위를 맞추는 이유를 깨닫게 하는 원리가 아니며 다른 활동에 의존함",
+  "chunk": 20
+ },
+ "I0533": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "손뼉과 발 구르기를 따로 보고하게 되는 충돌은 참신하나 소리에는 조각 크기가 드러나지 않아 약속에 따른 구분에 그칠 위험",
+  "chunk": 20
+ },
+ "I0039": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "전원 사전 답 공개 후 그림 검증, 전후 답 분포 비교로 25명 변화가 보이나 1/2+1/3 그림 검사는 3학년에게 어려울 수 있음",
+  "chunk": 20
+ },
+ "I0545": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "접은 금의 일치와 어긋남으로 단위 관계를 보게 하나 덧셈과의 연결이 간접적이고 동치분수 쪽으로 흐를 수 있음",
+  "chunk": 20
+ },
+ "I0216": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "출구 쪽지는 새 쌍으로 진단하는 도구로는 좋으나 같은 분모 문제라 이유 설명을 끌어내지 못하고 발견 활동이 아님",
+  "chunk": 20
+ },
+ "I0496": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "확신도 별 표시로 확신 오답과 찍은 정답을 가르는 진단은 예리하나 깨달음을 만드는 활동은 아님",
+  "chunk": 20
+ },
+ "I0509": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "세기가 끊기는 충돌에서 1/2을 갈라 다시 세는 해결을 학생이 찾는 구조로 목표에 직결되며, 선 긋기 여부로 전원 판별이 가능하고 공책만 필요",
+  "chunk": 20
+ },
+ "I0967": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "말로 그림을 예측하는 정리 단계는 의미 있으나 '그림 금지' 선행 활동에 의존하고 단독으로는 충돌이 약함",
+  "chunk": 20
+ },
+ "I0394": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "침묵 쓰기로 다수가 자기 말을 만들게 해 '다수 도달' 기준에 기여하나 발견 자체는 선행 활동에 의존함",
+  "chunk": 20
+ },
+ "I0187": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "'조각 3개'만으로는 재현이 어긋나 크기 표현의 필요가 드러나나, 모둠 간 주고받기와 색종이 준비, 덧셈으로 잇는 시간이 부담",
+  "chunk": 20
+ },
+ "I0282": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "같은 분모 문제 하나라 충돌이 약하고, 접기 선택 이유가 '정확해서'에 머물 수 있음",
+  "chunk": 20
+ },
+ "I0580": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 전체의 필요를 토론으로 드러내는 점은 좋으나 초점이 비교여서 덧셈의 단위 맞춤과는 한 걸음 떨어져 있음",
+  "chunk": 20
+ },
+ "I0472": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "뺄셈 예측으로 전이를 재는 정리 문항으로는 유용하나 깨달음을 일으키는 활동은 아님",
+  "chunk": 20
+ },
+ "I0213": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "합이 1을 넘는 경우 5/4와 5/8을 구분하는 좋은 진단 과제이나 출구 문항 수준이고 교사가 '조각 크기 그대로'를 강조하는 설계임",
+  "chunk": 20
+ },
+ "I0595": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 2,
+  "note": "다수·소수 여부를 숫자로 알려 주는 방식은 단위 이해와 무관하고 다수 추종을 낳을 위험이 있으며 절차도 모호함",
+  "chunk": 20
+ },
+ "I0220": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "자르고 고르기 전이를 조건까지 따져 제시했으나 균등 분할 동기가 공정성에서 나와 '세기 위해서'로의 연결이 교사 질문에 의존함",
+  "chunk": 20
+ },
+ "I0407": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "한 줄 표지판이 단위 일치 조건을 압축하게 하고 짝의 해석으로 확인할 수 있으나 정리용 표현 활동임",
+  "chunk": 20
+ },
+ "I0997": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "등분선 복원으로 같은 크기라야 셀 수 있음을 겪게 하나 원 그림 정밀도가 낮고 덧셈과의 연결이 간접적이며 판서나 인쇄 자극이 필요",
+  "chunk": 20
+ },
+ "I0240": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "1/4을 1/8 두 장으로 바꾸자는 발견은 강하나 충돌을 직접 겪는 것은 한 모둠뿐이라 나머지는 구경할 위험",
+  "chunk": 20
+ },
+ "I0594": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "친구 그림을 따라 그리고 차이에 동그라미 치는 표현 수단일 뿐이며, 동그라미 위치로 이해를 가르는 판별은 해석 여지가 큼",
+  "chunk": 20
+ },
+ "I0258": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "'숫자 뒤에 조각 이름' 점검은 단위 언어를 강화하고 표본 대조도 있으나 설명을 쓴 뒤의 점검 단계이며 자 사용은 번거로움",
+  "chunk": 20
+ },
+ "I0611": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "수정 경험을 발표 자격으로 삼아 고친 학생의 이유를 끌어내는 비용 없는 변화이나 발견 활동 자체는 아님",
+  "chunk": 20
+ },
+ "I0322": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "빈틈을 공격당한 뒤 '조각 크기 확인'이 명령에 추가되는지 전후 비교가 가능하나 처음 배우는 3학년에게 명령문 작성과 빈틈 찾기는 부담이 큼",
+  "chunk": 20
+ },
+ "I0565": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "익숙한 놀이에서 이긴 횟수와 넓이가 어긋나는 역전으로 단위 크기 차이를 전원이 짝으로 체감하나, 역전이 우연에 달렸고 덧셈과의 연결이 추가로 필요",
+  "chunk": 20
+ },
+ "I0908": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "칸 수 세기를 유도한 뒤 겹쳐 보기로 충돌을 일으키는 설계가 목표에 맞으나 순회 청취로는 25명 판별이 제한적이고 잘못 세게 하는 지시는 주의가 필요",
+  "chunk": 20
+ },
+ "I0592": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "손가락 너비 기억은 부정확하고, 띠 길이가 다르면 한 칸 길이 차이가 전체 차이와 섞여 혼란을 줄 수 있음",
+  "chunk": 20
+ },
+ "I0263": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "5/8은 넘치지 않는데 그림은 넘친다는 모순으로 분모를 더하는 오류를 스스로 기각하게 하고 교육과정 범위에도 맞음. 다만 5/8을 떠올리지 않은 학생에게는 충돌이 없음",
+  "chunk": 20
+ },
+ "I0741": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "4/4+4/4=8/8이면 두 판이 한 판이 되는 극단 반례로 규칙을 무너뜨리는 순서 설계이며 준비물이 없음. 다만 온전한 두 판이라는 해석을 학생이 스스로 할지는 가설",
+  "chunk": 20
+ },
+ "I0056": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 4,
+  "note": "촉감으로 같은 크기를 찾는 발상은 새로우나 25명분 조각 제작이 필요하고 손끝 구별이 어려워 준비물 최소화 조건과 충돌함",
+  "chunk": 20
+ },
+ "I0698": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "학생이 만든 점검 질문을 처음 보는 쌍에 적용해 1/2+1/4을 걸러 내는지 공책 한 줄로 25명 모두 확인 가능하나 선행 조작 활동에 의존함",
+  "chunk": 20
+ },
+ "I0267": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 4,
+  "note": "섞인 조각은 값을 확인할 수 없다는 필요가 규칙을 낳는 구조는 좋으나 가게 놀이의 준비·운영이 40분에 무겁고 관찰도 일부에 그침",
+  "chunk": 20
+ },
+ "I0309": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "세 번의 투표로 어느 단계에서 생각이 바뀌는지 보이나 같은 분모 문제이고 공개 거수는 다수 추종에 취약함",
+  "chunk": 20
+ },
+ "I0115": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 3,
+  "note": "소극적인 학생에게 질문과 판정권을 주는 장치는 참여에 도움이 되나 교사 도달 범위가 제한적이고 질문도 교사가 준 것임",
+  "chunk": 20
+ },
+ "I0477": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "'가끔 맞다'의 조건으로 '조각 크기가 같을 때'를 학생이 스스로 찾아 그림으로 증명하는 구조이며 준비물이 없고 수준차를 흡수함. 하위 학생은 예 하나에서 멈출 수 있음",
+  "chunk": 20
+ },
+ "I0244": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "돈으로 검산해 오답을 걸러 낼 수 있으나 800원 나눗셈이 3학년에게 부담이고 금액 계산이 단위 이해를 우회할 위험",
+  "chunk": 20
+ },
+ "I0046": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "온박과 반박을 섞어 세면 길이가 안 맞는 충돌을 전원이 준비물 없이 겪는 도입이나, 박수 길이 지각이 모호하고 종이 조각으로의 연결은 가설",
+  "chunk": 20
+ },
+ "I0146": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "단위를 뺀 지시로 팔 높이가 제각각이 되어 '몇으로 나눈 조각이냐'는 질문을 학생이 만들게 하는 전원 참여 도입이나 덧셈과의 연결은 간접적",
+  "chunk": 20
+ }
+}

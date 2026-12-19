@@ -1,0 +1,202 @@
+{
+ "K001": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "예측과 그림이 어긋나는 순간에 단위 설명을 끌어내며, 고친 이유를 보면 판별이 가능하다"
+ },
+ "K002": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "역연산은 합의 단위를 확인하지만 단위 맞춤의 이유를 직접 드러내지는 않는다"
+ },
+ "K003": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "말 없이 크기 판단을 보는 장점은 있으나 단위 이유 자체는 드러나지 않는다"
+ },
+ "K004": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "1보다 작은 수에 대한 오개념을 짚지만 활동이 아니라 발문에 가깝다"
+ },
+ "K005": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "검산자가 오류 단계를 짚게 해 분모 처리 이유를 말로 드러내게 한다"
+ },
+ "K006": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "분모가 커질수록 칸이 작아지는 감각을 주지만 덧셈 단위와의 연결은 간접적이다"
+ },
+ "K007": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "두 방법을 비교해 고르게 하나 교사 제시에 의존해 학생 스스로의 깨달음은 약하다"
+ },
+ "K008": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "선 긋기로 말 없이 단위 판단을 보여 주지만 개념 설명 수준은 제한적이다"
+ },
+ "K009": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "종이 한 장으로 이름을 유지하는 활동은 준비물이 최소이나 덧셈 이유와 연결이 약하다"
+ },
+ "K010": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "오답 중 그럴듯한 것을 고르고 이유를 쓰게 해 분모 함정을 직접 드러내며 새 문제에도 적용할 수 있다"
+ },
+ "K011": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "독자가 문장만으로 계산할 수 있는지 보는 방식은 흥미로우나 단위 이해를 바로 보여주지 않는다"
+ },
+ "K012": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "모둠 간 칸 수 기록을 교환해 같은 전체의 다른 칸 수를 드러내나 준비와 교환 시간이 필요하다"
+ },
+ "K013": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 답을 칸 수가 다른 막대로 표시해 단위 차이를 말로 설명하게 하며 새 쌍에도 적용 가능하다"
+ },
+ "K014": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "이유 칸을 나눠 비교하면 판별은 명확하나 체크리스트 자체가 교사 설명에 머물 수 있다"
+ },
+ "K015": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "계산을 빼고 이유 문장만 쓰게 해 계산 능숙함과 단위 이해를 분리하며 새 쌍으로 판별하기 쉽다"
+ },
+ "K016": {
+  "contribution": 2,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 2,
+  "added": 3,
+  "note": "가설로서의 효과를 검증하는 기준선을 제공하지만 기준선 자료를 확보하기 어렵다"
+ },
+ "K017": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "옆 친구의 종이를 보고 예아니오와 이유를 쓰게 해 말하지 않는 학생도 근거를 남긴다"
+ },
+ "K018": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "가린 그림을 말로만 전달하게 해 단위 이유의 포함 여부를 판별할 수 있으나 짝 설정이 복잡하다"
+ },
+ "K019": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "규칙만 외운 학생에게 이유를 말하게 하지만 짝 검산 과정의 시간 관리가 필요하다"
+ },
+ "K020": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "모두 발표하는 장점은 크지만 말한 문장이 단위 이해를 담는지 보장되지 않는다"
+ },
+ "K021": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "흔한 오답이 맞을 수 있는 조건을 찾게 해 단위 개념을 스스로 떠올리게 하는 근거가 있다"
+ },
+ "K022": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "그림으로 답을 확인해 분모 합의 오류를 스스로 발견하게 하며 고친 이유를 세어 판별할 수 있다"
+ },
+ "K023": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "설명 시간을 늘려 단위 이유 발화를 직접 유도하나 활동 시간을 줄이는 대가가 있다"
+ },
+ "K024": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "같은 전체를 나눴는지 묻게 하는 비교 활동이지만 조각 준비와 모둠 운영 부담이 있다"
+ },
+ "K025": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "답의 단위를 말하게 해 단위 맞춤의 의미를 연결하나 학생이 문장을 형식적으로 쓸 위험이 있다"
+ }
+}

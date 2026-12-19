@@ -1,0 +1,202 @@
+{
+ "K026": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "종이 접기로 크기 차이를 몸으로 비교하는 방식이 목표에 맞고 판별 관찰도 명확하나, 25명 분량 접기 준비와 시간이 부담이다."
+ },
+ "K027": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "쓴 문장을 두 질문으로 점검하는 방식은 이유 쓰기를 돕지만 활동 자체가 개념을 새로 보여 주는 장치는 약하다."
+ },
+ "K028": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "답을 그림으로 검산해 분모 덧셈 오류가 그림과 어긋남을 스스로 보게 하며, 고친 수와 이유를 세는 측정이 가능하다."
+ },
+ "K029": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "오답 한 장으로 분모에 주목하게 하는 준비는 간단하나 '조각 크기' 이유를 말했는지 구별하는 장치가 약하다."
+ },
+ "K030": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "계산 전 예측 문장에 '조각 이름이 달라서'가 나오는지 세면 되므로 준비 없이 실행 가능하고 판별이 쉽다."
+ },
+ "K031": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "짝 확인으로 말이 적은 학생도 이유 한 줄을 남기지만 조각 크기 비교가 종이 접기 준비에 기대고 있다."
+ },
+ "K032": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "짝 검산으로 오류 지점과 이유를 언어화하는 방식은 유효하나 짝의 풀이 수준이 고르지 않을 때 결과가 흔들릴 수 있다."
+ },
+ "K033": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "말이 적은 학생을 위한 그림 표시 방식으로 유용하지만 단위 차이를 그림으로 표시했다는 근거가 제한적이다."
+ },
+ "K034": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "활동 전후 비율과 분모 그대로 더한 답 수를 비교할 수 있어 판별 방법이 가장 구체적이며 마지막 5분 설명으로 40분 제약에 맞는다."
+ },
+ "K035": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "같은 분모 식과 다른 분모 식을 나란히 두는 구조는 실행이 쉬우나 단위를 맞춘 이유를 말로 끌어내는 장치는 약하다."
+ },
+ "K036": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "친구가 문장만으로 계산할 수 있는지 보게 하여 설명의 충분성을 학생이 직접 확인하므로 준비 없이 25명 모두 참여할 수 있다."
+ },
+ "K037": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "문제 순서만 바꾸는 방식이라 실행은 쉬우나 같은 분모 경험이 단위 이유 이해로 이어진다는 근거가 약하다."
+ },
+ "K038": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "그림 설명과 말 설명을 비교해 단위 언급이 빠지는 지점을 학생이 보게 하며, 빠뜨린 수와 추가한 수를 셀 수 있다."
+ },
+ "K039": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 2,
+  "note": "칠판 설명은 한 번에 한 학생만 참여하므로 25명 전원 참여 조건을 충족하기 어렵다."
+ },
+ "K040": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "예측과 그림의 불일치가 학생에게 단위를 말하게 하는 흐름이며, 교사 답을 받아 적는지 여부로 판별할 수 있다."
+ },
+ "K041": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "손들기로 같은 답을 판단하게 하는 방식은 빠르고 준비가 없지만 '크기가 같다'는 이유를 확인하는 절차가 필요하다."
+ },
+ "K042": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "포개기로 같은 이름의 근거를 손으로 확인하게 하는 방식은 분수의 뜻을 다지며 종이와 연필만 필요하다."
+ },
+ "K043": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "절차 설명 전에 이유를 먼저 묻는 순서를 두어 계산 방법 듣기 전의 이유 말하기를 세므로 판별이 명확하다."
+ },
+ "K044": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "틀린 예 1/3+1/4=2/7을 조각 크기로 따지게 하여 규칙 암기 대신 단위 이유를 직접 설명하게 하므로 목표와 잘 맞고 준비도 없다."
+ },
+ "K045": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "자기 오류를 떠올리는 설명은 의미가 있으나 원인 설명의 질을 판별하는 기준이 모호하다."
+ },
+ "K046": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "같다고 말할 조건을 묻는 발문으로 단위 조건을 떠올리게 하며, 새 분수 쌍 적용 여부를 관찰할 수 있다."
+ },
+ "K047": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "반 자국과 삼등분 자국의 어긋남에서 공통 단위 6등분을 발견하게 하는 과정이 명확하나 종이 접기 준비가 필요하다."
+ },
+ "K048": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "체크리스트에 이유 칸을 두는 방식은 쉽게 실행되지만 기존 절차 중심 수업에 덧붙이는 정도의 변화다."
+ },
+ "K049": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "전체 크기를 먼저 약속하게 하여 전체가 같아야 조각이 같다는 조건을 그림으로 드러내며, 짝과 비교하는 흐름이 짧다."
+ },
+ "K050": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "답이 무엇의 몇 개인지 설명하게 하여 단위가 답에 남는다는 이해를 확인하므로 준비 없이 바로 쓸 수 있다."
+ }
+}

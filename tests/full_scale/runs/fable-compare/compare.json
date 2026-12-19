@@ -1,0 +1,532 @@
+{
+ "small": "fable-reduced",
+ "large": "fable-full",
+ "model": "claude-fable-5-2",
+ "judges": 3,
+ "k": 5,
+ "weights": {
+  "contribution": 30,
+  "evidence": 25,
+  "discriminate": 20,
+  "feasible": 15,
+  "added": 10
+ },
+ "item_mean": {
+  "P01": 60.67,
+  "P02": 71.0,
+  "P03": 63.67,
+  "P04": 64.33,
+  "P05": 58.33,
+  "P06": 68.0,
+  "P07": 62.33,
+  "P08": 58.0,
+  "P09": 71.67,
+  "P10": 71.67,
+  "P11": 56.67,
+  "P12": 64.33,
+  "P13": 53.67,
+  "P14": 61.0,
+  "P15": 83.33
+ },
+ "sheets": {
+  "J1": {
+   "P02": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 73.0,
+    "note": "자기 답과 4칸·8칸 띠 대조로 조각 크기에 직접 닿고 공책 3분류 기준이 분명하나, 어림은 단위 근거가 아니고 기준 수치는 임시값."
+   },
+   "P15": {
+    "contribution": 5,
+    "evidence": 4,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 84.0,
+    "note": "같은 분모 성공 뒤 다른 크기 조각에서 막히는 대비가 단위 이유를 정면으로 겨냥하고 진도와 맞으며, 사전 시험 분기와 전이 문항이 구체적임. 고유성은 순서로 줄어듦."
+   },
+   "P11": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 2,
+    "added": 3,
+    "total": 52.0,
+    "note": "교실 안에 자연 대조가 생기는 구조는 새롭지만 충돌을 겪는 짝 수를 통제할 수 없고 상대 찾기 시간과 빠른 학생 문제가 미해결."
+   },
+   "P09": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 2,
+    "total": 71.0,
+    "note": "같은 크기 조각 세기에서 다른 크기 조각이 끼어드는 막힘은 목표에 맞고 전이 쌍 판정이 뚜렷하나, '반과 반의 반' 답으로 막힘이 사라질 수 있고 다른 안과 겹침."
+   },
+   "P13": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 3,
+    "added": 3,
+    "total": 55.0,
+    "note": "쓰기 느린 학생의 참여 가치는 있으나 '두 칸'으로 지나칠 위험이 크고 되묻기가 유도이며, 교사 한 명이 25명의 말을 확인하기 어려움."
+   },
+   "P10": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 67.0,
+    "note": "개수는 같고 양이 다른 모순을 전원이 손으로 확인하고 쪽지 과반 기준이 명확하나, 이미 아는 사실의 확인에 그칠 수 있고 도입 15분으로 범위가 줄어듦."
+   },
+   "P01": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 3,
+    "added": 3,
+    "total": 55.0,
+    "note": "자기 오류를 분류해 이름 붙이는 발상은 좋으나 3학년이 띠를 고르게 그릴 수 있는지와 다른 분모 식의 수준 적합성이 확인되지 않음."
+   },
+   "P05": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 1,
+    "total": 57.0,
+    "note": "칠판과 공책만 써서 준비 부담이 가장 작지만, 고친 안이 다른 합치기 충돌 안과 사실상 같고 학습 효과 우위 주장도 철회됨."
+   },
+   "P08": {
+    "contribution": 2,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 2,
+    "total": 58.0,
+    "note": "준비물과 시간 부담이 매우 작고 출발 상태 진단에는 쓸모 있으나, 한 장에 같은 크기 칸만 있어 단위 충돌이 없고 3분 준비 단계로 축소됨."
+   },
+   "P06": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 2,
+    "added": 3,
+    "total": 67.0,
+    "note": "예상 답을 띠에 칠해 실제 합과 대어 보는 자기 검증과 전원 글 기록이 강점이나, 띠 3장 사전 재단과 8분 도입의 시간 압박이 준비물 최소화 조건에 부담."
+   },
+   "P03": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 1,
+    "total": 63.0,
+    "note": "오답이 무엇을 세었는지 설명하게 하고 '조각 크기'와 '규칙 반복'을 나눠 세는 기준이 좋으나, 한 문장 지시 안과 같은 결정으로 수렴한 병합 대상."
+   },
+   "P07": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 3,
+    "total": 59.0,
+    "note": "분모를 조각 이름으로 읽게 하고 섞인 조각 확인 과제가 판별력이 있으나, 질문에 단위 이름이 들어 있어 자연수 세기로 풀리고 언어 지원이 필요한 학생이 밀림."
+   },
+   "P14": {
+    "contribution": 2,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 2,
+    "total": 58.0,
+    "note": "종이 한 장으로 몇 분 안에 불일치를 확인할 수 있으나 답이 1이라 분모가 사라져 단위 이유가 드러나지 않고, 처음부터 1을 쓰면 충돌이 없음."
+   },
+   "P12": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 2,
+    "total": 62.0,
+    "note": "분모끼리 더하는 오류를 출발점으로 삼고 13명 기준과 문형 옮겨 쓰기 판별 장치가 있으나, 조각 크기가 처음부터 같아 또 하나의 규칙에 그칠 수 있고 40분이 빠듯함."
+   },
+   "P04": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 4,
+    "added": 4,
+    "total": 60.0,
+    "note": "크기가 다른 조각을 함께 세며 '무엇의 2조각인지' 막히는 장면은 독창적이나, 4분짜리 생략 가능 장면이고 막힘이 생길지와 수준 적합성이 확인되지 않음."
+   }
+  },
+  "J2": {
+   "P06": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 3,
+    "total": 70.0,
+    "note": "자기 예상 답과 띠 대조로 단위 충돌을 직접 겪고 쪽지 기록이 남지만, 띠 3장 준비와 8분 도입 압박이 있고 충돌 발생 여부는 미확인."
+   },
+   "P05": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 2,
+    "total": 59.0,
+    "note": "준비 부담은 가장 작으나 교사 시연 중심이고, 고친 안이 다른 합치기 충돌 안과 사실상 같아져 고유 근거가 약함."
+   },
+   "P14": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 67.0,
+    "note": "1/2+1/2는 분모가 사라져 단위 이유가 드러나지 않음을 인정하고 도입 장치로 축소. 분기 기준은 세밀하나 수치는 잠정."
+   },
+   "P03": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 2,
+    "total": 65.0,
+    "note": "오답이 무엇을 세었는지 설명하게 하는 과제와 응답 구분 기준은 좋으나, 한 문장 지시 안과 병합 대상으로 판정되어 추가 가치가 작음."
+   },
+   "P09": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 73.0,
+    "note": "같은 크기 세기 뒤 다른 크기 조각이 끼어드는 막힘을 이면지로 구현하고 새 쌍 전이 기준도 있으나, '반과 반의 반' 답으로 막힘이 안 생길 수 있음."
+   },
+   "P01": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 3,
+    "added": 3,
+    "total": 55.0,
+    "note": "자기 오류 분류는 의미 있으나 3학년이 3·4등분 띠를 고르게 그릴 수 있는지에 달려 있고, 다른 분모 식의 수준 적합성도 미확인."
+   },
+   "P07": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 3,
+    "total": 64.0,
+    "note": "단위 이름 없는 섞인 조각 확인 과제는 판별력이 좋으나, 질문에 단위가 이미 들어 있어 자연수 세기로 풀리고 말하기가 느린 학생이 밀림."
+   },
+   "P12": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 2,
+    "total": 62.0,
+    "note": "차시 중심 오류를 직접 다루고 13명 기준과 문형 옮겨 쓰기 판별이 있으나, 단위 발견을 보장하지 못한다고 축소했고 40분이 빠듯함."
+   },
+   "P10": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 4,
+    "total": 75.0,
+    "note": "'개수는 같은데 양이 다르다'를 전원이 조각을 겹쳐 확인하고 학생 도달분과 교사 정리를 구별해 기록. 다만 이미 아는 사실의 확인에 그칠 위험과 전이 미측정."
+   },
+   "P15": {
+    "contribution": 4,
+    "evidence": 4,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 78.0,
+    "note": "같은 분모 성공 뒤 대비라는 순서가 3학년 진도와 맞고 반론을 받아 두 쪽 설계로 고침. 새 쌍 판정과 분기 기준이 있으나 고유성은 순서로 줄어듦."
+   },
+   "P02": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 67.0,
+    "note": "(가)(나)(다) 응답 분류로 크기 어림과 단위 이해를 가르지만, 3/8을 거르는 근거가 단위가 아닌 크기 직관임을 인정했고 8칸 띠 대조의 효과는 가정."
+   },
+   "P04": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 4,
+    "total": 68.0,
+    "note": "크기 다른 조각을 함께 세는 막힘을 4분에 만들고 생략 가능하나, 막히지 않을 수 있고 오류 감소 주장은 철회. 좌석표 관찰은 판별력이 다소 거침."
+   },
+   "P08": {
+    "contribution": 2,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 2,
+    "total": 58.0,
+    "note": "종이 한 장으로 실행은 가장 쉬우나, 칸을 먼저 세면 충돌 자리가 없다는 반론을 받아 3분 준비·진단 단계로 축소됨."
+   },
+   "P13": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 2,
+    "feasible": 3,
+    "added": 3,
+    "total": 51.0,
+    "note": "쓰기 느린 학생의 참여 가치는 있으나, 되묻기가 방향을 잡아 주고 교사 한 명이 25명의 말을 확인하기 어려워 판정이 약함."
+   },
+   "P11": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 2,
+    "added": 4,
+    "total": 54.0,
+    "note": "되는 짝과 막힌 짝의 대조가 교실에서 생기는 구조는 새롭지만, 충돌이 우연에 달리고 2라운드 상대 찾기 시간과 빠른 학생 문제가 미해결."
+   }
+  },
+  "J3": {
+   "P11": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 3,
+    "total": 64.0,
+    "note": "교실 안에서 된 짝/막힌 짝 대조가 자연 발생하나 충돌 경험이 우연에 달렸고 2라운드 시간 부담이 미해결."
+   },
+   "P15": {
+    "contribution": 5,
+    "evidence": 4,
+    "discriminate": 5,
+    "feasible": 4,
+    "added": 3,
+    "total": 88.0,
+    "note": "같은 분모 성공 뒤 다른 크기에서 막히는 대비가 목표에 직결되고, 반 기준 비교 칸과 새 쌍 판정으로 판별이 뚜렷하며 이면지 한 장으로 가능."
+   },
+   "P10": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 73.0,
+    "note": "개수는 같고 양이 다른 모순을 전원이 손으로 확인하고 쪽지로 판정하나, 이미 아는 사실 확인에 그칠 위험과 전이 미측정."
+   },
+   "P14": {
+    "contribution": 2,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 2,
+    "total": 58.0,
+    "note": "1/2+1/2는 답이 1이라 단위 이유가 드러나지 않아 3~5분 충돌 장치로 축소됨; 실행은 매우 쉬움."
+   },
+   "P09": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 2,
+    "total": 71.0,
+    "note": "같은 크기 세기 후 다른 크기에서 막힘을 겪게 하고 새 쌍으로 판정하나 '반과 반의 반' 답으로 막힘이 사라질 수 있고 다른 안과 중복."
+   },
+   "P08": {
+    "contribution": 2,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 2,
+    "total": 58.0,
+    "note": "칸 세기가 먼저라 충돌이 생기기 어렵고 진단·준비 단계로 축소됨; 준비물과 시간 부담은 최소."
+   },
+   "P13": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 3,
+    "added": 3,
+    "total": 55.0,
+    "note": "쓰기 느린 학생 참여 가치는 있으나 '두 칸'으로 지나칠 위험, 25명 말 확인의 어려움, 8등분 접기 정확도 미확인."
+   },
+   "P05": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 2,
+    "total": 59.0,
+    "note": "칠판·공책만으로 준비 부담 최소이나 교사 시연 중심이고 고친 안이 다른 합치기 충돌 안과 사실상 같음."
+   },
+   "P12": {
+    "contribution": 3,
+    "evidence": 4,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 3,
+    "total": 69.0,
+    "note": "차시의 대표 오류를 출발점으로 삼고 13명 기준·문형 모방 판별까지 두었으나 단위 발견을 보장하지 못하고 40분이 빠듯함."
+   },
+   "P02": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 73.0,
+    "note": "4칸·8칸 띠 대조로 3/8과 3/4 차이를 전원이 확인하고 (가)(나)(다) 분류로 판별하나 어림 근거가 단위가 아니라는 반론이 남음."
+   },
+   "P04": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 4,
+    "added": 4,
+    "total": 65.0,
+    "note": "이름 붙일 수 없는 막힘이라는 고유한 장면이나 4분짜리 생략 가능 단계이고 막힘이 안 생길 위험이 큼; 좌석표 관찰은 구체적."
+   },
+   "P07": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 3,
+    "total": 64.0,
+    "note": "분모를 조각 이름으로 읽게 하고 섞인 조각 과제로 판별하나 질문에 단위가 이미 들어 있어 자연수 세기로 풀리고 언어 약자 부담."
+   },
+   "P01": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 4,
+    "total": 72.0,
+    "note": "자기 답과 그림의 어긋남을 스스로 분류·명명하게 해 깨달음에 가깝지만 3학년이 띠를 고르게 그릴 수 있는지에 달려 있음."
+   },
+   "P06": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 2,
+    "added": 3,
+    "total": 67.0,
+    "note": "예상 답을 띠로 칠해 실제 합과 대어 보는 충돌이 강하고 기록이 남지만 띠 3장 재단과 시간 압박이 준비물 최소 조건과 충돌."
+   },
+   "P03": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 1,
+    "total": 63.0,
+    "note": "오답이 무엇을 세었는지 설명하게 하는 점은 좋으나 한 문장 지시 안과 사실상 같은 결정으로 수렴해 병합 대상."
+   }
+  }
+ },
+ "top": {
+  "small": [
+   "P02",
+   "P08",
+   "P07",
+   "P04",
+   "P03"
+  ],
+  "large": [
+   "P14",
+   "P09",
+   "P15",
+   "P12",
+   "P06"
+  ]
+ },
+ "pooled_order": [
+  "P15",
+  "P09",
+  "P10",
+  "P02",
+  "P06",
+  "P04",
+  "P12",
+  "P03",
+  "P07",
+  "P14",
+  "P01",
+  "P05",
+  "P08",
+  "P11",
+  "P13"
+ ],
+ "topk_mean": {
+  "small": 63.87,
+  "large": 69.67
+ },
+ "topk_mean_per_judge": {
+  "J1": {
+   "small": 62.6,
+   "large": 68.4
+  },
+  "J2": {
+   "small": 64.4,
+   "large": 70.0
+  },
+  "J3": {
+   "small": 64.6,
+   "large": 70.6
+  }
+ },
+ "top1_mean": {
+  "small": 71.0,
+  "large": 61.0
+ },
+ "best_item_mean": {
+  "small": 71.0,
+  "large": 83.33
+ },
+ "all_mean": {
+  "small": 63.87,
+  "large": 64.93
+ },
+ "pooled_topk_sources": {
+  "small": 1,
+  "large": 4
+ },
+ "list_votes": [
+  {
+   "evaluator": "L1",
+   "shown_a": "small",
+   "shown_b": "large",
+   "choice": "B",
+   "picked": "large",
+   "reason": "목록 B는 전체 종이 충돌, 찢은 조각 세기, 성공 뒤 대비, 오답 판정, 띠 이어 대기처럼 서로 다른 선택지를 주고, 여러 안이 크기가 다른 조각 앞에서 세기가 막히는 경험을 넣어 '왜 단위를 맞춰야 하는가'에 직접 닿는다. 목록 A는 준비물과 진도 적합성은 좋지만 다섯 안 대부분이 1/4+2/4와 4칸·8칸 띠 비교의 변형이고, (2)와 (5)는 심사 과정에서도 사실상 같은 결정으로 병합 대상이라 실질 선택지가 적다. 판별 기준은 양쪽 모두 구체적이나, B는 소수 학생 사전 시험과 처음 보는 분수 쌍 문항으로 문형 옮겨 쓰기와 이해를 가르려는 장치가 더 뚜렷하다."
+  },
+  {
+   "evaluator": "L2",
+   "shown_a": "large",
+   "shown_b": "small",
+   "choice": "A",
+   "picked": "large",
+   "reason": "A는 예상 답과 종이의 충돌, 찢은 조각 세기, 성공 뒤 대비, 오답 반박, 띠 이어 대기처럼 수업 단위로 쓸 수 있는 선택지가 서로 다르고, 여러 안이 크기가 다른 조각(1/2+1/4)을 직접 다뤄 '왜 단위를 맞추는가'에 더 가깝다. B는 (1)·(2)·(5)가 모두 1/4+2/4 대 3/8 구도로 겹치고, (5)는 병합 대상, (2)는 3분 진단, (4)는 4분짜리 생략 가능 장면으로 줄어 실제로 고를 독립된 선택지가 적다. A도 (2)·(3)·(5)가 일부 겹치고 띠 준비 부담이 있지만, 처음 보는 분수 쌍으로 이해와 모방을 가르는 판별 기준과 전환 조건이 더 구체적이다."
+  }
+ ],
+ "calls": 5,
+ "usd": 0.8611,
+ "fake": false
+}

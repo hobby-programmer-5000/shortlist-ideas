@@ -1,0 +1,202 @@
+{
+ "K026": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "칸 수는 같고 크기가 다른 충돌을 짝 전원이 겪고 해결책도 스스로 제안하나, 덧셈이 아닌 비교 맥락이라 덧셈 전이는 가설이다."
+ },
+ "K027": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 2,
+  "note": "발견 활동이 아니라 평가 도구이나, 새 분수 쌍에서 이유 설명을 25명 단위로 세는 판별력이 뛰어나다."
+ },
+ "K028": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "세기 리듬 뒤 크기 다른 조각에서 망설임을 유도하는 설계가 좋고 준비물이 없으나, 도입 3분용이고 손가락 관찰은 개인별 이해 확인이 거칠다."
+ },
+ "K029": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "예상을 남겨 그림 결과와 대조하는 틀이 오개념 노출에 맞고 3·4칸 분류가 명확하나, 어떤 문제를 줄지 정해지지 않아 발견 자체는 과제에 달렸다."
+ },
+ "K030": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "분류 기준 갈림은 참신하나 1/2+1/3+1/4을 그려 더하는 일은 3학년에게 과하고 '쉬웠다' 판정이 단위 이해로 이어질지 불확실하다."
+ },
+ "K031": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "'아직 못 더함'을 정답으로 인정하는 장치가 판단 유보를 드러내나, 사전 예고가 답을 암시해 스스로 깨닫는 정도가 줄 수 있다."
+ },
+ "K032": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "단위와 개수 분리를 큰 분모로 확인하는 관찰은 선명하나, 분모 100은 3학년 첫 차시에 부담이고 본 활동 설계가 막연하다."
+ },
+ "K033": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 3,
+  "note": "언어 장벽 없는 도입은 포용적이나 다문화 학생 유무가 미확인이고, 엄지 표시는 동조가 쉬워 개인 이해를 가르기 어렵다."
+ },
+ "K034": {
+  "contribution": 4,
+  "evidence": 5,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "반 두 개가 한 장인데 2/4는 반 장이라는 모순이 분자·분모 각각 더하기 오류를 직접 겨냥하고, 같은 분모 차시에 맞으며 이면지 한 장으로 가능하다."
+ },
+ "K035": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "분류 행동으로 단위 인식이 드러나 쓰기 느린 학생도 참여하나, 짝마다 조각을 자르는 준비·시간 부담과 분수 표기로의 연결 약함이 있다."
+ },
+ "K036": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 3,
+  "added": 3,
+  "note": "서로 다른 문제로 무임승차를 가려내는 개인 확인은 강하나 발견 활동이 아니며, 7분 안에 쓰기와 공책 돌려 읽기를 마치기 빠듯하다."
+ },
+ "K037": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "'=?'만 두고 필요한 정보를 학생이 정의하게 하는 구조가 자기 발견에 맞고 준비가 거의 없으나, 조건을 떠올리지 못하는 다수는 구경에 머물 위험이 있다."
+ },
+ "K038": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "2/5 오류를 그럴듯한 그림으로 제시해 폭로하게 하는 것이 목표 오류를 정면으로 다루나, 전체 변화와 칸 크기 두 논점이 겹쳐 3학년에게 어려울 수 있다."
+ },
+ "K039": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "'4분의 1시간' 표현이 3학년에게 익숙하다는 전제가 약하고, 분으로 바꾸는 것은 익숙한 암산이라 조각 크기 통찰로 전이될지 의문이다."
+ },
+ "K040": {
+  "contribution": 4,
+  "evidence": 5,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 분모 차시의 대표 오류 2/8을 규칙 언급 없이 종이로 반박하게 해 이유 설명을 강제하고, 새 오류 짚기로 전이를 확인한다."
+ },
+ "K041": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "자기 점검 질문을 지어 새 쌍에 적용하므로 공책 한 줄로 25명을 확인할 수 있으나, 앞선 조각 활동에 의존하며 색종이가 필요하다."
+ },
+ "K042": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "결말 쓰기가 전이 평가를 겸하는 틀은 좋으나, 본 활동 내용이 비어 있어 발견이 일어나는 원리가 불분명하다."
+ },
+ "K043": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "전원 답 공개 후 그림으로 자기 답을 검사하고 전후 분포를 비교하는 구조가 좋으나, 1/2+1/3은 정답 도달이 어려워 '못 센다'에서 멈출 수 있다."
+ },
+ "K044": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "'셀 수 있게 만들어라'는 지시만으로 반쪽을 다시 접는 행동이 단위 맞추기 자체이고 한눈에 전원을 판별하나, 종이 띠 50장 준비와 다른 분모 범위는 부담이다."
+ },
+ "K045": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "정보 누락 실패로 분모의 필요를 찾는 발상이 독창적이나 덧셈과 연결이 간접적이고, 접는 방식이 다르면 실패 원인이 흐려질 수 있다."
+ },
+ "K046": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "'가끔 맞다'의 조건 찾기가 수준차를 흡수하며 조각 크기 조건을 학생 말로 끌어내나, 하위 학생은 예 하나에서 멈출 수 있다."
+ },
+ "K047": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "합이 1이 되어야 한다는 자기 점검 기준이 있어 반을 4분의 2로 바꿀 필요를 스스로 만나나, 25명은 3인조로 나누어떨어지지 않고 다른 분모까지 간다."
+ },
+ "K048": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "'3조각'이 무엇의 3인지 묻는 설정이 단위 이름 붙이기를 끌어내나, 반쪽과 8등분의 변환은 3학년에게 높고 칠판 중심이라 개인 참여가 약할 수 있다."
+ },
+ "K049": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "출구 쪽지를 세 무더기로 나누는 판별이 가장 선명하고 준비가 없으나, '셀 수 있다/없다' 판정 중심이라는 본 활동의 구체 설계는 빈약하다."
+ },
+ "K050": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 분모 차시에 맞게 3/4과 3/8을 대립시키고 전원이 원을 그리나, 3/8 선택자가 적으면 대립이 안 생기고 모순 발견은 관찰에만 의존한다."
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "K001": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "접힌 조각 추측 활동으로 단위 역할이 드러나고 추측 근거를 기록해 판별 가능하나, 모둠 간 종이 준비와 시간 배분이 40분에 부담이 된다."
+ },
+ "K002": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "준비물 없이 모든 학생이 참여하지만 손 간격 신호와 이해의 대응은 근거가 약하고 설명 확인이 한정적이다."
+ },
+ "K003": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "교과서 그림을 가리고 학생이 스스로 분할하게 해 단위 필요성을 드러내며 새 쌍 전이를 확인할 수 있어 목표와 가장 잘 맞는다."
+ },
+ "K004": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "어림 예측이 분모 오류를 점검하게 하나 단위 이유를 직접 설명하지 않아 목표 기여가 간접적이다."
+ },
+ "K005": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "틀린 계산기를 만드는 역할 활동은 흥미가 높지만 모든 학생이 반례를 설명하는지 보장하기 어렵다."
+ },
+ "K006": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "예아니오 손들기로 이름이 같은 조각의 판단을 빠르게 보지만 이유 설명이 빠져 있어 판별이 제한된다."
+ },
+ "K007": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "짝이 나눈 선을 다시 긋는 과정에서 조각 크기 차이를 말하게 하나 활동 효과를 기록하는 방법이 간단하지 않다."
+ },
+ "K008": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 크기 조각을 모아 1/2과 비교하게 해 단위 변환을 직접 보게 하며 근거 말하기를 기록할 수 있다."
+ },
+ "K009": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 2,
+  "note": "기억 확인은 유효하지만 다음 날 재확인이라 40분 수업 범위를 벗어나 활동 자체의 기여가 낮다."
+ },
+ "K010": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "칸 수가 다른 기록을 교환해 같은 전체의 다른 나눔을 드러내고 전후 비교가 가능하나 색종이 접기 시간이 길어질 수 있다."
+ },
+ "K011": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "정답 절차 없이 그림을 그리게 해 크기 차이로 세지 못하는 상황을 만나게 하지만 교사 질문 설계에 따라 결과 편차가 크다."
+ },
+ "K012": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "말하지 않는 학생도 O X 신호로 참여하게 하나 이유 표시가 함께 나오는지 확인하는 절차가 충분히 설계되지 않았다."
+ },
+ "K013": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "그림 없이 문장으로 설명하게 해 개념과 계산을 분리해 볼 수 있어 판별 방법이 명확하다."
+ },
+ "K014": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "두 종이를 겹쳐 경계가 맞지 않음을 보는 활동은 직관적이나 종이 준비와 재접기 시간이 40분 수업에 부담이다."
+ },
+ "K015": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "오답 중 그럴듯한 쪽을 고르고 이유를 쓰게 해 분모 오류의 함정을 드러내며 새 문제 전이를 확인할 수 있다."
+ },
+ "K016": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "정답을 다른 칸 수 막대로 다시 표시해 단위의 의미를 확인하지만 막대 준비와 정리 시간이 필요하다."
+ },
+ "K017": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "선수지식 진단으로 활동 설계에는 유용하나 학생이 단위를 맞추는 이유를 깨닫게 하는 활동 자체는 아니다."
+ },
+ "K018": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 3,
+  "added": 4,
+  "note": "기준선 비교로 효과를 판별하는 방법은 우수하나 다른 반 기록이 필요해 이번 수업의 활동 기여는 낮다."
+ },
+ "K019": {
+  "contribution": 3,
+  "evidence": 2,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "빈칸 채우기로 단위 단어를 떠올리게 하지만 어휘 기억과 이해를 구별하기 어렵다."
+ },
+ "K020": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "오답 선택을 손들기로 바로 드러내 오류 감소를 확인할 수 있으나 이유 설명이 빠져 개념 깨달음 효과가 제한적이다."
+ },
+ "K021": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "종이만으로 같은 전체를 다른 칸 수로 나누게 해 준비물이 적으나 K010과 활동 구조가 유사해 추가 가치가 작다."
+ },
+ "K022": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "규칙만 외운 학생에게 이유를 말하게 하고 새 쌍에서 조각 크기 근거를 확인해 목표와 판별 방법이 잘 맞는다."
+ },
+ "K023": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "활동 전 기준선으로 오류 비율을 비교하는 방법은 타당하나 수업 개념 활동보다 평가 절차에 가깝다."
+ },
+ "K024": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "오답을 조각 개수 이야기로 읽어 어색함을 드러내게 하지만 교사 설명 의존도가 높아 학생 스스로의 깨달음은 약하다."
+ },
+ "K025": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "처음 보는 쌍에서 단위 차이 문장을 완성하게 해 전이를 바로 확인할 수 있고 준비물이 거의 없다."
+ }
+}

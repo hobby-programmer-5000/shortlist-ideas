@@ -1,0 +1,362 @@
+{
+ "I0415": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "분모 순서 비교는 단위 이유 설명을 직접 끌어내지 못하고 오류율만 본다",
+  "chunk": 6
+ },
+ "I0841": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "잘못을 고치는 역할극에서 같은 기준이라는 이유를 말하는지 볼 수 있으나 25명 모두 말할 시간이 부족하다",
+  "chunk": 6
+ },
+ "I0575": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 2,
+  "note": "색종이 자르기와 붙이기가 필요해 준비물 최소 조건과 40분 안의 실행이 어렵다",
+  "chunk": 6
+ },
+ "I0962": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "칠판과 분필만으로 칸 세기를 근거로 삼는지 볼 수 있어 조건에 잘 맞는다",
+  "chunk": 6
+ },
+ "I0491": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 1,
+  "note": "시간 신호 방식은 단위 이해와 직접 관련이 약하다",
+  "chunk": 6
+ },
+ "I0210": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 1,
+  "note": "한 줄만 칠하는 방식은 단위 이유보다 색 규칙 확인에 머문다",
+  "chunk": 6
+ },
+ "I0327": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 2,
+  "note": "분모와 분자 구분 오류에는 도움이 되지만 단위를 맞춰야 하는 이유는 드러나지 않는다",
+  "chunk": 6
+ },
+ "I0295": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "검산 표시에 이유 한 단어를 붙이는 방식은 이해 확인 수단으로 가볍다",
+  "chunk": 6
+ },
+ "I0479": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 2,
+  "note": "카드 반응은 참여를 높이지만 단위 이해를 직접 확인하지 못하며 카드 준비가 필요하다",
+  "chunk": 6
+ },
+ "I0273": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 것끼리와 다른 것끼리를 나란히 묻는 구조가 단위 이유를 드러내며 준비물이 없다",
+  "chunk": 6
+ },
+ "I0919": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 그림 방식으로 같은 단위와 다른 단위를 대비하고 새 쌍으로 전이를 확인할 수 있어 목표에 가장 직접적이다",
+  "chunk": 6
+ },
+ "I0201": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "개별 칠하기는 모두 참여하지만 색칠 시간이 걸려 40분 수업에서 설명 시간이 줄어든다",
+  "chunk": 6
+ },
+ "I0536": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "말하지 않는 학생도 쪽지 답으로 드러난다는 장점이 있으나 설명 충분성 확인은 간접적이다",
+  "chunk": 6
+ },
+ "I0697": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 3,
+  "note": "짝 설명으로 크기가 다르다는 말을 끌어내지만 1/2과 1/4 조각 준비가 필요하다",
+  "chunk": 6
+ },
+ "I0015": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 분모와 다른 분모를 나누는 분류와 그 기준 설명을 칠판만으로 진행할 수 있다",
+  "chunk": 6
+ },
+ "I0804": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "계산 전에 크기 기준을 묻게 하여 단위 이유를 학생이 찾게 하고 새 쌍으로 전이를 판별할 수 있다",
+  "chunk": 6
+ },
+ "I0150": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "막힌 지점을 함께 찾는 방식은 단위 이유보다 막힘 위치 파악에 가깝다",
+  "chunk": 6
+ },
+ "I0637": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 3,
+  "note": "발 길이 비유는 흥미롭지만 테이프 설치와 측정 시간이 40분과 준비물 조건에 부담이 된다",
+  "chunk": 6
+ },
+ "I0767": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "결과 5/6에서 거꾸로 막대를 나누게 하여 분모의 역할을 스스로 찾게 하고 칸 수로 판별할 수 있다",
+  "chunk": 6
+ },
+ "I0764": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "예측이 그림과 어긋날 때 단위로 설명을 고치는지 판별할 수 있어 목표와 잘 맞는다",
+  "chunk": 6
+ },
+ "I0356": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 칸 크기가 전제라는 점을 드러내지만 손으로 나눈 선의 정확도 문제가 생길 수 있다",
+  "chunk": 6
+ },
+ "I0277": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 식을 고쳐 쓰는 과정에서 공통 단위가 필요하다는 이유를 말하게 하며 준비물이 없다",
+  "chunk": 6
+ },
+ "I0723": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "확인자가 맞다 대신 근거를 말하도록 요구해 단위 이유를 끌어내며 쪽지 답으로도 확인할 수 있다",
+  "chunk": 6
+ },
+ "I0648": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "결과가 커졌다는 말에서 원래 크기를 추측하게 하여 같은 단위의 필요를 드러내지만 추론이 어려울 수 있다",
+  "chunk": 6
+ },
+ "I0749": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "설명을 두 번 나눠 말하게 하는 방식은 설명의 구체성을 높이나 중간 확인 시간이 든다",
+  "chunk": 6
+ },
+ "I0541": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "말투 반복을 기록하는 것은 개념 이해보다 표현 습관을 보는 데 머문다",
+  "chunk": 6
+ },
+ "I0514": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "일부러 틀린 풀이의 판정 근거로 단위 개념을 쓰는지 학생 수와 정확도로 셀 수 있다",
+  "chunk": 6
+ },
+ "I0720": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "노트 비교는 재처리 효과가 있으나 단위 이유를 직접 확인하기 어렵다",
+  "chunk": 6
+ },
+ "I0512": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 질문을 시점별로 던져 예측 변화를 보는 방식은 효과를 관찰하는 데 유용하다",
+  "chunk": 6
+ },
+ "I0044": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 2,
+  "note": "발표 부담을 낮추지만 단위 이해를 설명하게 하는 장치는 아니다",
+  "chunk": 6
+ },
+ "I0343": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "12칸 격자에서 공통 단위를 학생이 스스로 고르게 하여 분모 맞춤의 이유가 그림 안에 드러나며 준비물은 격자 종이 하나다",
+  "chunk": 6
+ },
+ "I0644": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "주문 상황 역할극은 실생활 맥락을 주지만 학생 참여가 일부에 머물 수 있다",
+  "chunk": 6
+ },
+ "I0500": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "처음 그림과 새 그림을 나란히 두어 칸 수 차이를 찾게 하여 판별 방법이 구체적이다",
+  "chunk": 6
+ },
+ "I0128": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "종이 접기와 짝 질문은 단위 이유를 묻지만 접은 종이 준비와 역할 교대 시간이 필요하다",
+  "chunk": 6
+ },
+ "I0605": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "틀린 풀이를 고르게 하는 활동은 가능하나 체크리스트 작성이 40분 안에서 주의를 흩뜨린다",
+  "chunk": 6
+ },
+ "I0935": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "수업 전날 기준선을 만들어 비교하는 설계는 판별에 강하지만 교사 준비와 추가 과제가 필요하다",
+  "chunk": 6
+ },
+ "I0427": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "수업 끝에 다른 분모 문제를 붙이면 시간이 부족하고 단위 이유보다 정답률에 머문다",
+  "chunk": 6
+ },
+ "I0262": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "계산 정답과 왜 더할 수 없는지 한 문장을 분리해 대조하므로 목표 결과를 가장 직접적으로 판별한다",
+  "chunk": 6
+ },
+ "I0869": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "같은 문장 틀로 같은 분모와 다른 분모를 설명하게 해 규칙이 단위 조건에서 나오는지 대조할 수 있다",
+  "chunk": 6
+ },
+ "I0815": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "수직선에서 간격을 먼저 정해야 한다는 점을 드러내지만 칠판 눈금 작업에 시간이 든다",
+  "chunk": 6
+ }
+}

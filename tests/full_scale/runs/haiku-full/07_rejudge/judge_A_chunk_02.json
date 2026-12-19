@@ -1,0 +1,202 @@
+{
+ "K026": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "가상 답안 판별은 칠판과 종이만으로 가능하고, 근거 한 문장 쓰기로 단위 이해를 관찰할 수 있다."
+ },
+ "K027": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "종이 접기와 겹쳐 보기는 준비물이 적으나 짝 대화 없이는 이해 확인이 약하다."
+ },
+ "K028": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 식을 짝과 고치는 활동은 준비가 거의 없고 설명 포함 비율을 셀 수 있다."
+ },
+ "K029": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "띠 길이를 직접 맞춰 보는 방식이 단위 원리와 직결되며 세기 대 맞지 않음 구분이 가능하다."
+ },
+ "K030": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "선수지식이 부족하면 학생이 그림을 그리지 못해 40분 안에 막힐 위험이 있다."
+ },
+ "K031": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "틀린 풀이 줄 찾기는 분모 변경 지점을 짚게 하며 새 쌍 전이를 바로 확인할 수 있다."
+ },
+ "K032": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "사과와 배 비유는 준비물이 없지만 비유가 수학적 단위와 다르게 받아들여질 수 있다."
+ },
+ "K033": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "빈칸 완성은 쉽고 빠르나 찍기로 맞힐 수 있어 이해를 가리기 어렵다."
+ },
+ "K034": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "각자 종이 접기로 전체를 채우는 조각 수를 세게 해 단위 차이를 개수로 드러내며 25명 모두 참여한다."
+ },
+ "K035": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "자기 점검 질문은 준비 없이 가능하나 학생이 그림을 근거로 고쳤는지 관찰 기준을 더 정해야 한다."
+ },
+ "K036": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "가린 칠판 추측은 흥미가 크지만 40분 학급에서 추측 범위와 확인 절차가 불분명하다."
+ },
+ "K037": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "어림 점검으로 합이 작아지는 모순을 드러내 분모 합산 오류를 스스로 고치는지 판별할 수 있다."
+ },
+ "K038": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "같은 분모 식을 말로 바꾸는 활동은 단위 차이의 이유를 직접 다루지 못한다."
+ },
+ "K039": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "그림 설명과 말 설명을 비교해 단위 언급 누락을 셀 수 있으나 두 번 설명하면 시간이 부족할 수 있다."
+ },
+ "K040": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 방식으로 같은 단위와 다른 단위를 대비하고 새 쌍 전이를 확인할 수 있다."
+ },
+ "K041": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "'한 덩어리로 세려면'이라는 발문은 간단하지만 학생 답이 짧아 이해 깊이를 확인하기 어렵다."
+ },
+ "K042": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 식이 말이 되는지 묻는 도입은 칠판만으로 가능하고 설명 비율로 판별할 수 있다."
+ },
+ "K043": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "조각을 겹쳐 크기를 비교하게 하여 같은 단위 규칙을 말로 찾게 한다."
+ },
+ "K044": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "예측과 실제 조각 세기의 충돌이 단위 이유를 강하게 끌어내나 예측 수집과 접기 시간이 40분에 빠듯하다."
+ },
+ "K045": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "모둠별 띠를 이어 붙이는 방식이 필요를 느끼게 하나 모둠 안에서 개인 이해를 확인하기 어렵다."
+ },
+ "K046": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "같은 단위와 다른 단위를 대비하는 두 문제로 이유 문장을 판별할 수 있다."
+ },
+ "K047": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 위치의 분수 구별은 주로 동치분수를 다루어 단위 맞춤 이유와 거리가 있다."
+ },
+ "K048": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "이어 붙인 띠의 끝점에 이름을 붙이려는 시도가 단위 불일치를 직접 드러낸다."
+ },
+ "K049": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "같은 분모와 다른 분모를 나란히 대비해 분모 확인을 조건으로 말하게 하며 칠판만 필요하다."
+ },
+ "K050": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "짝이 띠를 같은 길이 단위로 맞춰 이어 붙이는 과정에서 칸 크기를 먼저 맞춰야 한다는 말을 확인할 수 있다."
+ }
+}

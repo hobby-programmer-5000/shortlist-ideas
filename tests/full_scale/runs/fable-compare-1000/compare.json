@@ -1,0 +1,532 @@
+{
+ "small": "fable-reduced",
+ "large": "fable-full-1000",
+ "model": "claude-fable-5-2",
+ "judges": 3,
+ "k": 5,
+ "weights": {
+  "contribution": 30,
+  "evidence": 25,
+  "discriminate": 20,
+  "feasible": 15,
+  "added": 10
+ },
+ "item_mean": {
+  "P01": 53.33,
+  "P02": 71.33,
+  "P03": 64.33,
+  "P04": 60.33,
+  "P05": 66.33,
+  "P06": 61.33,
+  "P07": 58.33,
+  "P08": 59.33,
+  "P09": 62.0,
+  "P10": 63.67,
+  "P11": 67.67,
+  "P12": 65.0,
+  "P13": 64.33,
+  "P14": 66.0,
+  "P15": 78.67
+ },
+ "sheets": {
+  "J1": {
+   "P02": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 5,
+    "added": 3,
+    "total": 76.0,
+    "note": "자기 답을 먼저 적고 띠로 대조해 3/8 충돌을 직접 겪으며 (가)(나)(다) 분류가 분명하나, 어림이 단위 근거가 아니라는 한계와 8칸 대조 가정이 남음."
+   },
+   "P15": {
+    "contribution": 5,
+    "evidence": 4,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 4,
+    "total": 83.0,
+    "note": "개수 세기 충동에서 출발해 크기가 다른 조각의 충돌과 다시 접기 해결까지 손으로 겪고 전이 쪽지 기준도 분명하나, 40분 시간 배분이 빠듯하고 기호 전이는 가설."
+   },
+   "P11": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 2,
+    "total": 62.0,
+    "note": "규칙 답을 직접 접어 겹쳐 보는 검증은 구체적이나 동치분수 이해가 전제되고 '답이 두 개'로 읽힐 위험, 1인 3장 소요와 타 안과의 수렴으로 독립 가치가 낮음."
+   },
+   "P09": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 4,
+    "added": 4,
+    "total": 65.0,
+    "note": "말이 통하지 않는 경험으로 충돌을 만드는 발상은 신선하고 준비물이 없으나, 크기를 따로 밝히면 덧셈 없이 끝나고 물리적 흔적이 없어 판별이 덜 분명함."
+   },
+   "P13": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 67.0,
+    "note": "규칙 언어 없이 넓이로 설명하게 하고 개인 쪽지 전이 확인과 전환 기준이 구체적이나, '둘 다 두 칸' 오개념 고착 위험과 적용 범위가 좁아짐."
+   },
+   "P10": {
+    "contribution": 4,
+    "evidence": 2,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 2,
+    "total": 66.0,
+    "note": "자기 숫자 답과 자기 종이를 대조하고 같은 종이로 본 내용에 잇는 구조는 좋으나, 작동 가설의 근거 없음이 드러났고 다른 안과 거의 겹침."
+   },
+   "P01": {
+    "contribution": 2,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 3,
+    "total": 55.0,
+    "note": "준비물 없이 진단·도입으로 쓸 수 있고 사전 확인 절차가 있으나, 본질이 크기 비교이고 개수에 끌릴지 미확인이라 10~12분 도입 장치로 축소됨."
+   },
+   "P05": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 67.0,
+    "note": "같은 질문을 유지해 모순을 만들고 혼자 그은 선과 짝 비교 뒤 선을 구별해 세는 점이 좋으나, 다수가 스스로 선을 긋는다는 주장은 철회되고 교사 유도가 남음."
+   },
+   "P08": {
+    "contribution": 2,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 2,
+    "total": 58.0,
+    "note": "종이 한 장으로 전원이 3분에 할 수 있는 진단 단계로는 유용하나, 칸을 먼저 세면 충돌이 생길 자리가 없어 깨달음 활동 주장은 철회됨."
+   },
+   "P06": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 4,
+    "added": 3,
+    "total": 63.0,
+    "note": "2분 전원 진단과 분포에 따른 분기는 실용적이나, 발견 자체는 반쪽 대조에 의존하고 답 변화가 동조일 수 있으며 손으로 한 3·5등분이 부정확함."
+   },
+   "P03": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 2,
+    "total": 65.0,
+    "note": "'8을 어디서 세었을까'라는 오답 분석 발문과 조각 크기 이유 대 규칙 반복의 구분은 좋으나, 한 문장 지시 안과 사실상 수렴해 병합 대상으로 판단됨."
+   },
+   "P07": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 3,
+    "total": 64.0,
+    "note": "분모를 조각 이름으로 읽게 하고 섞인 조각 확인 과제의 판별력이 좋으나, 문장에 단위가 이미 들어 있어 자연수 세기로 풀리고 언어 지원이 필요한 학생이 밀림."
+   },
+   "P14": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 62.0,
+    "note": "교사가 틀리는 로봇이 되어 부담 없이 반박하게 하고 (가)(나)(다) 분류가 분명하나, 불공평 인식은 덧셈 이해의 증거가 아니며 고친 뒤 고유 가치가 줄어듦."
+   },
+   "P12": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 3,
+    "total": 66.0,
+    "note": "종이 한 장 앞뒤로 되는 경우와 안 되는 경우를 대비하고 본 내용 시간을 지키나, 4등분 선 때문에 충돌이 지워질 수 있고 고친 발문에 유도성이 있음."
+   },
+   "P04": {
+    "contribution": 2,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 4,
+    "added": 3,
+    "total": 52.0,
+    "note": "크기가 다른 조각을 함께 세는 막힘을 먼저 주는 점은 고유하나, 4분짜리 생략 가능 장면이고 오류 감소 주장은 철회되었으며 학생이 막히지 않을 수 있음."
+   }
+  },
+  "J2": {
+   "P06": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 67.0,
+    "note": "전원 진단·분기는 유용하나 발견은 반쪽 대조에 의존하고 1/2+1/3은 3학년 범위 밖이며 손그림이 부정확하다."
+   },
+   "P05": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 67.0,
+    "note": "같은 질문의 대비와 혼자·짝 선 구분 계수는 좋으나 교사 유도가 남고 독립 도입이 아닌 둘째 단계로 축소됐다."
+   },
+   "P14": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 5,
+    "added": 2,
+    "total": 68.0,
+    "note": "준비물이 없고 (가)(나)(다) 분류가 명확하나 로봇 오류 반박은 자기 충돌이 약하고 다른 충돌형 안과 겹친다."
+   },
+   "P03": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 1,
+    "total": 63.0,
+    "note": "오답이 무엇을 셌는지 설명하게 하는 과제는 좋으나 한 문장 지시 안과 병합 대상으로 판정돼 고유 가치가 낮다."
+   },
+   "P09": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 4,
+    "added": 3,
+    "total": 58.0,
+    "note": "말이 통하지 않는 경험이라는 관점은 새롭지만 덧셈 없이 끝낼 수 있고 판별이 물리적 흔적보다 약하며 쓰기 부담이 있다."
+   },
+   "P01": {
+    "contribution": 2,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 2,
+    "total": 53.0,
+    "note": "본질이 크기 비교이고 개수 끌림·2/8 오류 발생이 미확인이라 10분 도입 장치 수준에 그친다."
+   },
+   "P07": {
+    "contribution": 2,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 3,
+    "added": 2,
+    "total": 47.0,
+    "note": "단위 이름이 질문에 들어 있어 자연수 세기로 풀리고, 섞인 조각 확인은 좋으나 20분 소요와 언어 약자 배제가 남는다."
+   },
+   "P12": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 4,
+    "added": 3,
+    "total": 63.0,
+    "note": "앞뒤 대비와 예상 답 먼저 적기는 좋으나 4등분 선이 충돌을 지울 수 있고 고친 발문이 유도적이다."
+   },
+   "P10": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 2,
+    "total": 59.0,
+    "note": "자기 숫자 답과 자기 종이를 대조하고 본 내용 연결이 매끄러우나 작동 가설의 근거가 없고 다른 안과 겹친다."
+   },
+   "P15": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 3,
+    "total": 70.0,
+    "note": "개수 세기에서 출발해 다시 접어 1/4 셋으로 세는 해결까지 손으로 겪고 전이 쪽지 기준도 엄격하나 시간이 빠듯하다."
+   },
+   "P02": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 73.0,
+    "note": "자기 답을 먼저 적고 4칸·8칸 띠로 조각 크기를 직접 대조하며 새 문제 3분류가 명확하나, 어림 근거는 약하다고 인정됐다."
+   },
+   "P04": {
+    "contribution": 3,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 3,
+    "total": 61.0,
+    "note": "크기가 다른 조각을 함께 세는 막힘은 과제의 핵심에 가깝지만 4분 생략 가능 장면이고 막히지 않을 위험이 크다."
+   },
+   "P08": {
+    "contribution": 2,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 5,
+    "added": 2,
+    "total": 62.0,
+    "note": "준비물과 실행성은 최고 수준이나 칸을 먼저 세면 충돌이 생기지 않아 3분 진단 단계로 축소됐다."
+   },
+   "P13": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 3,
+    "total": 64.0,
+    "note": "규칙이라는 말 없이 넓이로 설명하게 하는 점은 좋으나 '둘 다 두 칸' 오개념이 굳을 위험과 좁은 적용 범위가 있다."
+   },
+   "P11": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 2,
+    "total": 68.0,
+    "note": "숫자끼리 더한 답을 직접 접어 겹치는 검사가 강력하나 동치분수 이해를 전제하고 이면지 3장이 들며 다른 안과 수렴했다."
+   }
+  },
+  "J3": {
+   "P11": {
+    "contribution": 4,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 3,
+    "total": 73.0,
+    "note": "오답 규칙을 직접 접어 겹치는 충돌이 뚜렷하고 관찰 세 가지가 구체적이나, 동치분수 전제 미확인과 '답이 두 개' 해석 위험이 남고 다른 안과 수렴함."
+   },
+   "P15": {
+    "contribution": 5,
+    "evidence": 4,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 4,
+    "total": 83.0,
+    "note": "개수 세기 직관에서 출발해 크기 다른 조각의 충돌과 다시 접는 해결까지 이어져 목표에 가장 직접적이나, 3학년 범위와 시간 배분이 빠듯함."
+   },
+   "P10": {
+    "contribution": 4,
+    "evidence": 2,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 2,
+    "total": 66.0,
+    "note": "자기 숫자 답과 종이를 대조하는 구조와 전이 문항은 좋으나, 작동 가설의 근거 없음이 인정됐고 다른 안과 거의 겹침."
+   },
+   "P14": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 5,
+    "added": 2,
+    "total": 68.0,
+    "note": "준비물 없이 가능하고 (가)(나)(다) 분류가 명확하지만, 교사가 오류를 제시하는 구조라 스스로의 충돌이 약하고 고유 가치가 줄었음."
+   },
+   "P09": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 4,
+    "added": 3,
+    "total": 63.0,
+    "note": "'양이 전해지지 않는다'는 소통 실패 틀은 신선하나, 덧셈 없이 과제를 끝낼 수 있고 물리적 흔적 없는 판별이 덜 분명함."
+   },
+   "P08": {
+    "contribution": 2,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 2,
+    "total": 58.0,
+    "note": "실행은 가장 쉬우나 칸 세기가 먼저여서 충돌이 생기지 않고, 옹호자 스스로 3분 진단 단계로 범위를 줄임."
+   },
+   "P13": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 2,
+    "total": 62.0,
+    "note": "개인 쪽지 전이 확인은 탄탄하나 '둘 다 두 칸' 오개념 고착 위험이 있고, 적용 학급이 좁으며 쪽지 준비와 짝 편성 부담이 있음."
+   },
+   "P05": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 2,
+    "total": 65.0,
+    "note": "같은 질문으로 모순을 만드는 구조와 혼자·짝 선 구별은 좋으나, 교사 유도가 남고 독립 활동이 아닌 둘째 단계로 축소됨."
+   },
+   "P12": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 3,
+    "total": 66.0,
+    "note": "앞뒤 대비와 예상 답 먼저 적기는 실용적이나, 4등분 선이 충돌을 지우고 유도 질문이 남으며 계속 기준이 느슨함."
+   },
+   "P02": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 2,
+    "total": 65.0,
+    "note": "4칸·8칸 띠 대조와 (가)(나)(다) 분류는 명확하나, 어림은 단위가 아닌 크기 직관에 기대며 3/8 오답이 자연히 나올지 미확인."
+   },
+   "P04": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 5,
+    "added": 4,
+    "total": 68.0,
+    "note": "'이름 붙일 수 없음'이라는 단위 막힘을 직접 겨냥해 독창적이나, 4분짜리 생략 가능 장면이고 전이 확인이 없으며 효과 주장이 철회됨."
+   },
+   "P07": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 3,
+    "added": 3,
+    "total": 64.0,
+    "note": "분모를 조각 이름으로 읽게 하고 섞인 조각 과제로 판별하는 점은 좋으나, 말 틀이 답을 흘리고 모둠 띠 준비와 언어 부담이 있음."
+   },
+   "P01": {
+    "contribution": 2,
+    "evidence": 2,
+    "discriminate": 3,
+    "feasible": 4,
+    "added": 3,
+    "total": 52.0,
+    "note": "한 맥락에서 비교와 덧셈을 잇는 점은 장점이나, 개수 끌림과 2/8 오류 발생이 미확인이고 도입 장치로 축소됐으며 분수 곱 이해를 암묵적으로 요구함."
+   },
+   "P06": {
+    "contribution": 2,
+    "evidence": 3,
+    "discriminate": 3,
+    "feasible": 3,
+    "added": 3,
+    "total": 54.0,
+    "note": "전원 진단과 분기는 유용하나, 깨달음 자체는 다른 대조 활동에 의존하고 1/2+1/3은 3학년에 과하며 3등분 접기가 부정확함."
+   },
+   "P03": {
+    "contribution": 3,
+    "evidence": 3,
+    "discriminate": 4,
+    "feasible": 4,
+    "added": 2,
+    "total": 65.0,
+    "note": "'8을 어디서 세었을까' 오답 분석과 답 유형 구분은 좋으나, 한 문장 지시 안과 사실상 병합 대상이고 띠 자르기 준비가 듦."
+   }
+  }
+ },
+ "top": {
+  "small": [
+   "P02",
+   "P08",
+   "P07",
+   "P04",
+   "P03"
+  ],
+  "large": [
+   "P14",
+   "P09",
+   "P15",
+   "P12",
+   "P06"
+  ]
+ },
+ "pooled_order": [
+  "P15",
+  "P02",
+  "P11",
+  "P05",
+  "P14",
+  "P12",
+  "P03",
+  "P13",
+  "P10",
+  "P09",
+  "P06",
+  "P04",
+  "P08",
+  "P07",
+  "P01"
+ ],
+ "topk_mean": {
+  "small": 62.73,
+  "large": 66.6
+ },
+ "topk_mean_per_judge": {
+  "J1": {
+   "small": 63.0,
+   "large": 67.8
+  },
+  "J2": {
+   "small": 61.2,
+   "large": 65.2
+  },
+  "J3": {
+   "small": 64.0,
+   "large": 66.8
+  }
+ },
+ "top1_mean": {
+  "small": 71.33,
+  "large": 66.0
+ },
+ "best_item_mean": {
+  "small": 71.33,
+  "large": 78.67
+ },
+ "all_mean": {
+  "small": 62.73,
+  "large": 64.83
+ },
+ "pooled_topk_sources": {
+  "small": 1,
+  "large": 4
+ },
+ "list_votes": [
+  {
+   "evaluator": "L1",
+   "shown_a": "small",
+   "shown_b": "large",
+   "choice": "B",
+   "picked": "large",
+   "reason": "B는 로봇 오류 반박, 일기 고쳐 쓰기, 기준판에 조각 올리기, 앞뒤 대비, 전원 진단처럼 서로 다른 선택지를 주고, 크기가 다른 조각을 함께 세는 충돌로 '왜 단위를 맞춰야 하는지'를 직접 겨냥하며 인원수 기준의 계속·변경 조건도 구체적이다. A는 3학년 범위(같은 분모)에 더 안전하고 실행이 쉽지만, 1·2·5번이 사실상 같은 '1/4+2/4 대 3/8 띠 대조'로 수렴해 선택 폭이 좁고 스스로도 병합 대상임을 인정한다. B는 1/2+1/3 등이 3학년 범위를 넘을 위험이 있으나 3·4번이 1/4 단위로 되돌아오는 경로를 갖춰 기여와 더하는 가치에서 앞선다고 보았다."
+  },
+  {
+   "evaluator": "L2",
+   "shown_a": "large",
+   "shown_b": "small",
+   "choice": "A",
+   "picked": "large",
+   "reason": "A는 로봇 오류 반박, 일기 고쳐 쓰기, 찢은 조각 기준판, 예상-확인 앞뒤 대비, 전원 진단·분기처럼 서로 다른 진입 방식을 제공하고, 대부분 인원수 기준의 계속·변경 조건과 전이 문제를 갖춰 판별력이 높다. B는 5개 중 (2)와 (5)가 사실상 병합 대상이고 (1)(3)도 같은 4칸·8칸 띠 대조에 수렴하며, 여러 안이 토론 뒤 3~4분 도입·진단으로 축소되어 '왜 단위를 맞추는가'를 깨닫는 본 활동으로서 기여가 약하다. A에는 다른 분모 사용이 3학년 범위를 넘을 수 있다는 위험이 있지만, 크기가 다른 조각을 실제로 합쳐 보는 충돌을 만들어 목표에 더 직접 닿는다."
+  }
+ ],
+ "calls": 5,
+ "usd": 0.8474,
+ "fake": false
+}

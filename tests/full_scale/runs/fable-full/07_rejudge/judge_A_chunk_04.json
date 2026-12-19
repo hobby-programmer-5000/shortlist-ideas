@@ -1,0 +1,202 @@
+{
+ "K076": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "전원 사전 생각을 드러내고 그림 검증으로 이어지나, 1/2+1/3은 3학년이 그림으로 해결하기 어려워 깨달음 경로가 불확실하다."
+ },
+ "K077": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "한 사각형에 선을 추가하는 흐름이 단위 맞추기를 자연스럽게 유도하고 준비물이 없으나, 교사 주도 질문에 의존할 위험이 있다."
+ },
+ "K078": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 '3개'인데 높이가 다른 충돌이 단위 개념을 직접 겨냥하며 모눈 공책만 필요하다. 분수로의 전이는 가설이다."
+ },
+ "K079": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "공통 자 개념이 단위 맞추기의 핵심이고 예측 과제가 좋으나, 종이띠 준비와 모둠 관리, 표 정리로 40분이 빠듯하다."
+ },
+ "K080": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "전체가 같아야 한다는 전제를 다뤄 의미는 있으나 조각 크기 맞추기와는 인접한 다른 쟁점이고 교사 시연 중심이다."
+ },
+ "K081": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "선을 긋지 않으면 표시할 수 없는 구조라 단위 맞추기가 과제 자체에서 발생한다. 1/6 위치 찾기가 3학년에게 다소 어렵다."
+ },
+ "K082": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "처음 보는 쌍에서 이유를 그리는 판정 기준과 정확히 일치하고 25명 기준으로 셀 수 있다. 다만 발견 활동이 아니라 정리·평가 활동이다."
+ },
+ "K083": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "같은 양인데 답이 달라지는 모순은 오류 규칙을 스스로 반박하게 하나, 동치분수 이해가 필요해 3학년 다수에게 추상적일 수 있다."
+ },
+ "K084": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "예측-확인 반복 중 가운데 문항에서 예측이 깨지는 설계가 좋고 판별이 명확하다. 5등분·8등분 접기는 시간이 걸릴 수 있다."
+ },
+ "K085": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "규칙 전달형과 이유 유도형을 구분하는 판별이 선명하나, 깨달음을 만드는 활동이 아니라 수업 끝 확인 도구에 가깝다."
+ },
+ "K086": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "이야기 속 판정에서 조각 크기 질문을 학생이 만들게 하며 준비물이 없다. 분수 덧셈으로의 연결은 별도 단계가 필요하다."
+ },
+ "K087": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "되는 경우와 막히는 경우를 한 장 앞뒤에 대비해 같은 분모 덧셈 차시에 잘 맞고, 이면지 한 장으로 전원이 참여한다."
+ },
+ "K088": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "답을 공개해 선행 학생 문제를 해소하고 이유 설명으로 초점을 옮긴다. 충돌 경험이 없어 '규칙이라서'로 끝날 위험이 있다."
+ },
+ "K089": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "속임수를 설계하려면 단위를 달리해야 함을 스스로 알게 되는 구조가 참신하다. 분수 덧셈 표기와의 연결은 추가로 필요하다."
+ },
+ "K090": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "동전이라는 친숙한 단위 충돌을 분수에 옮기고 준비물이 없다. 교사 연기 중심이라 공책 기록으로 전원 참여를 보완해야 한다."
+ },
+ "K091": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "숫자 모양만 보는 요령을 막는 보완 장치로 유용하고 판별이 분명하나, 단독으로는 깨달음을 일으키는 활동이 아니다."
+ },
+ "K092": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "예상이 뒤집히는 경험이 조각 크기에 주목하게 하고 재질문 판별이 좋다. 도입용으로 짧아 덧셈과의 연결은 후속이 필요하다."
+ },
+ "K093": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "시간을 분으로 바꾸는 유추가 통분 개념에 닿지만, 4분의 1시간 표현이 3학년에게 낯설고 분 변환 학생이 나와야만 작동한다."
+ },
+ "K094": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "대비 과제에 스무 명이라는 진행·복귀 기준을 붙여 다수 도달 여부를 30초 안에 판별한다. 활동 자체는 K087과 겹친다."
+ },
+ "K095": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "횟수와 보폭의 충돌이 단위 개념과 대응하고 공책 줄만 쓴다. 판별이 발화 관찰에 그쳐 인원을 세기 어렵다."
+ },
+ "K096": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "맥락 전이를 확인하는 좋은 평가 문항이나 아침 2분용이라 수업 내 발견 활동이라는 요청과 거리가 있다."
+ },
+ "K097": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "고르지 않은 보폭의 오류를 전원이 판정해 한눈에 셀 수 있으나, 교사가 제시한 오류를 지적하는 확인 활동에 가깝다."
+ },
+ "K098": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "통분 전 단계에서 범위로 답하는 틀은 2/5 오답을 스스로 기각하게 돕지만, 단위를 왜 맞추는지 자체는 직접 다루지 않는다."
+ },
+ "K099": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "2/5 오류의 실제 원인인 전체 바뀜을 학생 자기 그림에서 드러낸다. 다만 전체 표시를 요구하는 교사 개입이 25명 각자에게 필요하다."
+ },
+ "K100": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "우연히 갈린 쉬운 짝과 막힌 짝의 대비가 조각 크기 설명을 학생에게서 끌어낸다. 종이띠가 필요하고 접는 수가 제각각일 변수가 있다."
+ }
+}

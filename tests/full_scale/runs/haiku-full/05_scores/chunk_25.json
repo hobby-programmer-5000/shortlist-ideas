@@ -1,0 +1,119 @@
+{
+ "I0822": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "종이에 1/4 두 개가 1/2이 되는 그림을 그리는 활동이라 준비물이 적고, 새 쌍에서 같은 크기 조각으로 바꾸는지 그림으로 확인할 수 있다.",
+  "chunk": 25
+ },
+ "I0940": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "깨닫게 하는 활동이라기보다 다음 날 확인지에 가깝고, 집계 방법은 명확하지만 학습 과정 자체를 바꾸지 않는다.",
+  "chunk": 25
+ },
+ "I0223": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "그림과 한 줄 설명을 함께 쓰게 해 말이 어려운 학생도 표현하게 하지만, 쪽지 비교만으로는 깨달음 자체를 확인하기 어렵다.",
+  "chunk": 25
+ },
+ "I0564": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "같다고 말할 조건을 문장으로 쓰게 하여 단위가 같아야 한다는 말을 끌어내며, 준비물이 거의 없어 실행이 쉽다.",
+  "chunk": 25
+ },
+ "I0622": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 5,
+  "added": 1,
+  "note": "엄지와 검지로 맞힌 답만 보여 주므로 이유를 설명했는지 알 수 없고, 교사가 바라는 깨달음으로 이어지지 않는다.",
+  "chunk": 25
+ },
+ "I0195": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "가로 3칸과 4칸을 칠해 같은 칸만 세야 한다는 규칙을 스스로 찾게 하며, 색 이름이 아니라 등분 수로 설명하는지 판별할 수 있다.",
+  "chunk": 25
+ },
+ "I0350": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "칠판 눈금에 맞춰 보는 활동은 시각적 발견을 주지만, 25명이 칠판 앞에서 번갈아 참여하기 어렵고 준비 시간이 든다.",
+  "chunk": 25
+ },
+ "I0349": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "1/4 두 개를 1/2 옆에 놓는 조작으로 단위 변환을 직접 하게 하나, 모둠 조각 준비와 모든 학생의 참여 확인이 과제로 남는다.",
+  "chunk": 25
+ },
+ "I0318": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "같은 칸 종이 두 장을 겹쳐 칸 경계가 어긋나는 것을 보게 하여 칸 크기 차이를 설명하게 하며, 종이 두 장과 접기면 실행된다.",
+  "chunk": 25
+ },
+ "I0556": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "짝이 틀린 그림을 고쳐 주며 크기와 단위 낱말을 쓰게 하지만, 말이 적은 학생의 이해를 확인하기 어려운 한계가 있다.",
+  "chunk": 25
+ },
+ "I0048": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "종이 한 장과 연필로 조각을 포개어 크기를 확인하게 하여 같은 이름의 뜻을 손으로 확인하게 하고, 포갠 뒤 이름을 고치는 학생 수로 판별할 수 있다.",
+  "chunk": 25
+ },
+ "I0313": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 1,
+  "note": "수업 막판 요약은 이미 배운 내용을 정리할 뿐 단위의 필요성을 스스로 깨닫게 하지 못한다.",
+  "chunk": 25
+ },
+ "I0900": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "색과 크기를 구분해 설명하게 하여 단위의 뜻을 다시 정의하게 하지만, 색 혼동이 크기 기준 이해보다 앞설 위험이 있다.",
+  "chunk": 25
+ }
+}

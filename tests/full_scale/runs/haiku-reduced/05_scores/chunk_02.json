@@ -1,0 +1,182 @@
+{
+ "I0039": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "1/3을 다시 접어 1/6을 만드는 활동은 단위분수 크기 관계에는 닿지만 서로 다른 분모의 덧셈 단위 문제로 바로 이어지지 않는다.",
+  "chunk": 2
+ },
+ "I0026": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "모둠 쪽지 그림을 나란히 보며 설명 표현을 세는 판별 방법이 있으나 25명 공유 시간이 40분 안에 들어갈지 불확실하다.",
+  "chunk": 2
+ },
+ "I0007": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "크기가 어긋난 종이 두 장의 전체 조각 수를 세게 해 단위가 정해져야 셀 수 있음을 드러내며 종이만으로 가능하다.",
+  "chunk": 2
+ },
+ "I0008": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "겹침 검사로 칸 길이 차이를 확인하는 판별 절차가 명확하나 자 눈금 맞추기에 시간이 걸릴 수 있다.",
+  "chunk": 2
+ },
+ "I0043": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "2/5가 가능한 그림을 만들어 보게 하는 반례 활동이며 설명 쓰기로 확인할 수 있다.",
+  "chunk": 2
+ },
+ "I0028": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "분자끼리 더한 오류를 같은 크기 조각 그림으로 반박하는 활동이며 새 쌍에서의 적용을 전후 확인 문제로 본다.",
+  "chunk": 2
+ },
+ "I0031": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "익명 오답을 학급이 그림으로 판정하는 토론이 있고 자기 표현 비율과 오류율을 비교할 수 있으나 토론 시간 관리가 필요하다.",
+  "chunk": 2
+ },
+ "I0012": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "예측 후 같은 크기 조각을 겹쳐 칸 수를 세는 활동으로 예측 수정 여부를 직접 관찰할 수 있다.",
+  "chunk": 2
+ },
+ "I0005": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "접은 조각에 이름표를 붙이고 한 조각의 값을 묻는 방식이지만 단위 이해를 끌어내는 질문 수준은 교사 질문에 달려 있다.",
+  "chunk": 2
+ },
+ "I0010": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "어긋난 접기를 펼쳐 칸을 다시 맞추는 활동이나 단위 필요성보다 접기 기술 교정에 머무를 위험이 있다.",
+  "chunk": 2
+ },
+ "I0015": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "규칙 없이 그림으로 같이 놓을 수 있는지 한 문장으로 쓰게 해 단위 판단을 먼저 드러내며 교사가 문장을 모아 확인할 수 있다.",
+  "chunk": 2
+ },
+ "I0014": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "동그라미 분포와 이유 그림으로 25명 전체 상태를 빠르게 파악할 수 있어 교사의 설명 확인 부담이 적다.",
+  "chunk": 2
+ },
+ "I0036": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "12칸 공통 기준을 찾게 하는 발상은 흥미롭지만 3학년 범위와 종이 칸 나누기 난도에서 실행 부담이 있다.",
+  "chunk": 2
+ },
+ "I0013": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 2,
+  "note": "25장을 3분 안에 훑는 확인 방식은 실용적이나 종이 접기가 익숙하지 않은 학생에게 정확도가 떨어질 수 있다.",
+  "chunk": 2
+ },
+ "I0041": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "컵 그림으로 칸 크기 차이를 상상하게 하는 활동이며 그림을 교사가 한 명씩 들어 볼 수 있다.",
+  "chunk": 2
+ },
+ "I0022": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "A4 띠를 모둠 간 대보는 방식으로 단위를 확인하지만 색종이 부족 조건에서 띠 준비와 비교 시간이 든다.",
+  "chunk": 2
+ },
+ "I0045": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "조각을 바꿔도 같은 원리가 적용되는지 보는 방식으로 설명을 끌어내나 단위 표현을 확인하는 기준이 약하다.",
+  "chunk": 2
+ },
+ "I0035": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "수업에서 가르치지 않은 1/4과 1/6에서 먼저 단위를 맞추는지 직접 관찰할 수 있어 일반화 여부를 판별하기 좋다.",
+  "chunk": 2
+ },
+ "I0003": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "1/2과 1/4 조각 수를 세는 과정에서 나누기를 시작하는지 보는 활동으로 단순하고 실행하기 쉽다.",
+  "chunk": 2
+ },
+ "I0020": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "띠를 교환해 칸이 맞지 않으면 다시 자르는 행동으로 단위 필요성을 드러내나 25명의 띠 교환과 재단 시간이 필요하다.",
+  "chunk": 2
+ }
+}

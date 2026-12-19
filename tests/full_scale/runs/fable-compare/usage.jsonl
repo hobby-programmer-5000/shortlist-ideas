@@ -1,0 +1,5 @@
+{"stage": "compare", "label": "judge_1", "model": "claude-fable-5-2", "seconds": 19.0, "usd": 0.243248, "served": "claude-fable-5-2", "stop": "end_turn", "input": 12596, "output": 1998, "cache_read": 0, "cache_write": 6256}
+{"stage": "compare", "label": "judge_2", "model": "claude-fable-5-2", "seconds": 17.8, "usd": 0.1779792, "served": "claude-fable-5-2", "stop": "end_turn", "input": 12596, "output": 1899, "cache_read": 6256, "cache_write": 0}
+{"stage": "compare", "label": "judge_3", "model": "claude-fable-5-2", "seconds": 17.4, "usd": 0.1723792, "served": "claude-fable-5-2", "stop": "end_turn", "input": 12596, "output": 1759, "cache_read": 6256, "cache_write": 0}
+{"stage": "compare", "label": "list_1", "model": "claude-fable-5-2", "seconds": 10.2, "usd": 0.161256, "served": "claude-fable-5-2", "stop": "end_turn", "input": 9047, "output": 734, "cache_read": 0, "cache_write": 5952}
+{"stage": "compare", "label": "list_2", "model": "claude-fable-5-2", "seconds": 10.7, "usd": 0.10624639999999999, "served": "claude-fable-5-2", "stop": "end_turn", "input": 9047, "output": 817, "cache_read": 5952, "cache_write": 0}

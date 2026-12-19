@@ -1,0 +1,82 @@
+{
+ "K011": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "기호 전 띠 나누기 행동과 새 쌍에서의 전이를 비교할 수 있어 판별이 뚜렷하나 띠 준비와 자 사용 시간이 든다"
+ },
+ "K012": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "규칙 없이 그림으로 맞춰 보게 하는 점은 좋으나 학생의 등분할 선수 지식을 확인하지 못했고 한 문장 수집만으로는 이유 확인이 약하다"
+ },
+ "K013": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "분모가 다른 쌍의 공통 단위 발견과 답 수정을 직접 보게 하지만 정사각형 접기와 겹쳐 보기의 정확도가 실행을 좌우한다"
+ },
+ "K014": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "길이 측정 필요로 단위 개념을 체감하게 하나 띠 자르기와 자 표시 시간이 40분 안에 들어갈지 확인이 필요하다"
+ },
+ "K015": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "수준 차이 대응과 문장 수 기록은 실용적이나 단위를 맞춰야 하는 이유를 깨닫게 하는 장치는 약하다"
+ },
+ "K016": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "라벨만 보고 합치려는 오해를 크기 어긋난 조각으로 직접 드러내 전체 개수 세기로 판별할 수 있으나 교사의 조각 사전 준비가 필요하다"
+ },
+ "K017": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "2/5 오류를 직접 겨냥하고 확인 문제 전후 비교가 가능하나 교과서 그림 활용이라 기존 방식과 차이가 제한적이다"
+ },
+ "K018": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "종이 한 장으로 가능한 점은 강점이나 같은 분모 예시라 다른 분모로의 전이를 판단하기 어렵다"
+ },
+ "K019": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "동그라미 분포로 수업 전후 이해 변화를 빠르게 보는 점은 교사 부담이 낮으나 설명은 한 칸 그림에 머물러 깊이가 얕다"
+ },
+ "K020": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "수업에서 가르치지 않은 새 쌍으로 단위 맞춤의 전이를 직접 확인하지만 1/6 접기의 정확도와 시간 부담이 실행 위험이다"
+ }
+}

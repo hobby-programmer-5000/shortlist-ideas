@@ -1,0 +1,202 @@
+{
+ "K076": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "문제 정의를 학생에게 넘기는 구조는 좋으나 찢은 조각만으로 무엇을 묻는지 모호해 다수가 단위 인식에 도달할지 불확실."
+ },
+ "K077": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "이면지 접기로 전원 참여하고 소극 학생 발화를 보장하나, 조각을 가린 채 먼저 말하는 절차가 3학년에게 다소 복잡."
+ },
+ "K078": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "준비물 없이 개수만으로는 양을 모른다는 점에 부딪히게 하지만 분수 덧셈과의 연결은 추가 단계가 필요."
+ },
+ "K079": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "수직선 오류 고쳐 쓰기는 타당하나 1/2·1/4 혼합 보폭을 같은 단위로 바꿔 말하기는 첫 차시 다수에게 어려울 수 있음."
+ },
+ "K080": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "결론은 맞고 이유가 틀린 주장 반박은 참신하나 덧셈보다 비교·배 개념에 가깝고 1/6·1/2 변환은 3학년 도입 수준을 넘음."
+ },
+ "K081": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "답을 먼저 공개해 선행학습 학생의 답 외치기를 무력화하고 이유 설명으로 임무를 바꿈. 다만 단위가 다른 충돌 경험은 없음."
+ },
+ "K082": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "공책 줄만으로 보폭이 다르면 도착점이 다름을 체험하나, 한 번씩 뛰기 비교에 그쳐 덧셈 상황으로 이어지는 고리가 약함."
+ },
+ "K083": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 분모 중심 차시에 맞는 대조 분류이며 '아래 숫자' 대 '조각 크기' 기준을 구분해 세는 판별이 명확."
+ },
+ "K084": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "새 분수 쌍과 함정 문제로 소극 학생까지 확인하는 판별 장치로 우수하나 깨달음을 일으키는 본 활동은 아님."
+ },
+ "K085": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "말 없이 번호·물음표 표시로 느린 학습자도 판단을 드러낼 수 있음. 다만 바탕 그림 제공 방식과 발견 유도 장치는 덜 구체적."
+ },
+ "K086": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "동전 환전 유추는 직관적이나 '바꾼 뒤에야 세라'는 지시가 이유를 먼저 주는 쪽이고 통분에 가까워 차시 범위를 넘을 수 있음."
+ },
+ "K087": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "자기 답 2/5가 1/2보다 짧다는 것을 직접 확인하는 인지 갈등이 강함. 띠에 1/3·2/5를 정확히 표시하기가 3학년에겐 부담."
+ },
+ "K088": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "cm·mm 오류와 분수 오류를 한 틀로 묶는 유추가 좋으나 3/8 오류는 같은 분모 사례라 '단위가 다름' 대응이 정확히 맞지 않음."
+ },
+ "K089": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "처음 보는 쌍에서 쪽지를 세 무더기로 나누는 판별이 가장 선명. 본 활동을 '셀 수 있다/없다' 판정으로 바꾼다는 부분은 덜 구체적."
+ },
+ "K090": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "같은 분모 차시에 맞고 규칙 언급을 금지한 채 종이 접기로 2/8과 2/4를 겹쳐 비교하며 새 오류 전이까지 확인."
+ },
+ "K091": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "다른 분모의 불편을 먼저 겪고 같은 분모를 해소로 경험하게 하는 순서 뒤집기가 '스스로 부딪혀 발견'에 직접 부합하고 준비물이 없음."
+ },
+ "K092": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "계산이 아닌 문장 고쳐 쓰기로 전원이 참여하고 세 범주 분류로 판별. 1/2과 1/4 쌍이라 그림으로 접근 가능."
+ },
+ "K093": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "25명 판단을 동시에 보는 장치는 유용하나 맞다/틀리다 판정 위주이고 3학년이 1/3을 그려 이유를 대기는 쉽지 않음."
+ },
+ "K094": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "합이 1이 되는 같은 분모 세 문제로 분모까지 더하는 규칙이 늘 절반이 됨을 전원이 확인. '규칙 답' 칸 안내 방식에 주의 필요."
+ },
+ "K095": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "숫자 없이 그리고 짝이 읽다 막히는 구조가 발견을 유도하나 그림 방식에 따라 막힘이 생기지 않을 수 있고 발화 관찰이 순회에 의존."
+ },
+ "K096": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "분모를 조각 이름으로 읽는 번역 과제는 차시 범위에 맞고 '열여덟' 출현 수로 판별 가능하나 단위 불일치 충돌 경험은 약함."
+ },
+ "K097": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "세기가 끊기는 경험에서 다시 세는 해결까지 학생이 찾게 하며 1/2과 1/4라 접근 가능. 합이 1을 넘는 점은 조정 필요."
+ },
+ "K098": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "자기 점검 질문을 지어 새 쌍에 적용하는 전이 장치가 좋으나 앞선 색종이 활동에 의존하고 질문 짓기가 일부에게 어려울 수 있음."
+ },
+ "K099": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "광고 고치기 맥락은 흥미롭지만 두 오류를 한 장면에 담아 초점이 흐려지고 3/4 도출은 첫 차시 다수에게 벅참."
+ },
+ "K100": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "틀린 규칙을 예측하게 해 오류를 대상화하고 그림 답과 대조. 다만 틀린 절차를 연습시켜 강화할 위험이 있음."
+ }
+}

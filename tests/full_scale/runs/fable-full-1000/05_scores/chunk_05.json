@@ -1,0 +1,362 @@
+{
+ "I0733": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "설명을 압축하는 기법일 뿐 단위 필요성을 발견시키는 장치가 없고, 선행 활동에 의존한다.",
+  "chunk": 5
+ },
+ "I0742": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "정답에서 규칙을 역추적하는 구조는 좋으나 가분수 8/4가 3학년 첫 차시에 부담이고, 왜 단위를 맞추는지보다 규칙 발견에 가깝다.",
+  "chunk": 5
+ },
+ "I0624": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "목표 오류(분자·분모 각각 더하기)를 직접 겨냥하고 짝마다 질문을 써 전원이 참여한다. 원인 겨냥 질문 수로 판별이 가능하다.",
+  "chunk": 5
+ },
+ "I0703": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "전체 크기가 다른 1/4 쌍으로 숫자만 보는지 가려내는 3분 전원 점검이다. 확인 도구로는 좋지만 발견 활동은 아니다.",
+  "chunk": 5
+ },
+ "I0252": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "섞은 뜀의 식을 쓰기 어렵다는 충돌은 유효하다. 다만 자와 수직선 작도가 필요하고, 다른 분모 조합이 3학년에 과할 수 있다.",
+  "chunk": 5
+ },
+ "I0619": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "한 전체 안에 크기가 다른 조각을 섞어 '그대로 셀 수 없음'에 직접 부딪히게 한다. 칠판 그림 하나로 가능하고, 선을 더 긋자는 제안이 관찰 지표가 된다.",
+  "chunk": 5
+ },
+ "I0438": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "수 낱말 금지로 조각 크기가 설명의 주어가 되게 하는 제약이 참신하고 준비물이 없다. 같은 분모 문제라 충돌 경험은 약하다.",
+  "chunk": 5
+ },
+ "I0262": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "높이는 맞는데 이름을 못 붙이는 지점은 좋다. 그러나 손뼘 측정이 부정확하고 공통 눈금 제안은 3학년에게 도약이 크다.",
+  "chunk": 5
+ },
+ "I0898": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "전체 크기를 다르게 그리는 실제 오류를 짝의 검사와 거부권으로 드러낸다. 다시 그리는 행동으로 판별하며 준비물이 없다.",
+  "chunk": 5
+ },
+ "I0415": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "글쓰기 부담을 줄이는 기록 방식으로 유용하다. 하지만 문장을 고르는 방식이라 스스로 한 발견인지 가리기 어렵다.",
+  "chunk": 5
+ },
+ "I0136": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 5,
+  "note": "말 없는 시연과 '=?'로 학생이 문제를 스스로 정의한다. 이면지만 쓰고 전원이 써내며, 조건을 쓴 학생 비율로 판별한다.",
+  "chunk": 5
+ },
+ "I0274": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 2,
+  "added": 4,
+  "note": "낙찰자를 정할 수 없는 충돌은 강하다. 다만 조각 준비와 25명 경매 진행이 부담이고 덧셈보다 크기 비교에 가깝다.",
+  "chunk": 5
+ },
+ "I0479": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "한 문제를 세 가지 그림으로 그리게 해 수준차를 흡수하고 전체·조각 크기 조건이 반복해 드러난다. 스스로 어색함을 느낀다는 보장은 약하다.",
+  "chunk": 5
+ },
+ "I0938": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "학생 공책을 대비시켜 '같아서 셀 수 있다'를 이끌어 낸다. 실물화상기와 들쭉날쭉한 그림이 실제로 나와야 한다는 조건에 의존한다.",
+  "chunk": 5
+ },
+ "I0073": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "사후 번호 뽑기는 책임 구조로 유용하다. 그러나 선행 학생이 이유를 전달하는 방식이라 스스로 깨닫는 것과는 거리가 있다.",
+  "chunk": 5
+ },
+ "I0383": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "두 이야기의 대비로 '똑같이 나눔'이라는 조건을 학생이 분리해 낸다. 준비물 없이 전원이 공책에 적고 비율로 판별한다.",
+  "chunk": 5
+ },
+ "I0116": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "2/4와 2/8 두 답을 그림으로 대결시켜 분모를 더하는 오류를 직접 반박한다. 처음과 끝의 분포를 비교할 수 있으나 2/8과 2/4가 같아 보일 혼란 위험이 있다.",
+  "chunk": 5
+ },
+ "I0531": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "준비물 없이 전원이 참여하나 손 벌림이 부정확하다. '한 이름으로 못 부른다'는 응답에 다수가 도달할지 불확실하다.",
+  "chunk": 5
+ },
+ "I0064": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "조각 수만으로는 양을 알 수 없다는 점을 질문 놀이로 발견한다. 조각을 준비해야 하고 덧셈과의 연결은 따로 필요하다.",
+  "chunk": 5
+ },
+ "I0945": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "예쁨과 셀 수 있음을 구분하는 보완 장치로 유효하다. I0938에 딸린 성격이라 단독 기여는 제한적이다.",
+  "chunk": 5
+ },
+ "I0210": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "모양을 바꾼 전이 출구 문제로, 1단계 판정 기준과 맞는다. 측정 도구이지 발견 활동은 아니다.",
+  "chunk": 5
+ },
+ "I0208": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "남은 띠로 새 쌍을 만들고 '왜 16분의 몇이 아닌지'를 쓰게 해 목표 지표를 직접 잰다. 추가 준비물이 없다.",
+  "chunk": 5
+ },
+ "I0665": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "한국어 읽기 '4분의'가 단위 이름이 된다는 언어적 통찰이 좋다. 다만 크기 감각 없이 말만 분류할 위험이 있다.",
+  "chunk": 5
+ },
+ "I0785": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 3,
+  "note": "효과음은 흥미 요소이나 구별을 강제하지 못한다. 이미 이해한 내용을 표현하는 데 그칠 가능성이 크다.",
+  "chunk": 5
+ },
+ "I0481": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "준비물이 없고 수준별로 열려 있다. 그러나 분모를 바꿔 보는 충돌 경험이 빨리 끝낸 학생에게만 가 다수 도달 기준에 미흡하다.",
+  "chunk": 5
+ },
+ "I0648": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "표기의 의미를 되살리는 접근이 독창적이다. 다만 덧셈에서 단위를 맞추는 이유와는 간접적으로만 이어진다.",
+  "chunk": 5
+ },
+ "I0880": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "세 가지 오류를 전원이 그림으로 진단하는 점은 좋다. 오류 수가 많아 40분에 빠듯하고 공통 원인으로 묶기가 어렵다.",
+  "chunk": 5
+ },
+ "I0787": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "'왜 내 몸이 작아져'라는 대사가 분모를 더하는 오류의 핵심을 찌른다. 하지만 대사를 교사가 주므로 스스로 한 발견은 약하다.",
+  "chunk": 5
+ },
+ "I0786": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "로봇의 난처함이 단위 이름 문제를 잘 담는다. 다만 장면과 대사가 미리 주어져 학생은 받아 그리는 데 그친다.",
+  "chunk": 5
+ },
+ "I0174": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "오답의 논리를 변호한 뒤 종이 접기로 반박하고 역할도 바꾼다. 전원이 양쪽을 경험하지만 3학년에게 역할 안내 시간이 필요하다.",
+  "chunk": 5
+ },
+ "I0457": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 3,
+  "note": "눈금의 역할을 깨닫게 하는 전이는 좋다. 그러나 시계 활동이 먼저 있어야 하고 반+1/4은 다른 분모라 차시 범위에 부담이 된다.",
+  "chunk": 5
+ },
+ "I0865": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 5,
+  "note": "두 숫자 암호로 표기와 '나눈 수는 그대로' 규칙을 학생이 발명한다. 준비물이 없으나 크기 충돌 경험은 따로 필요하다.",
+  "chunk": 5
+ },
+ "I0071": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "거꾸로 임무와 실격 판정에서 단위 개념을 쓰게 된다. 다만 실격 조건을 교사가 먼저 제시해 발견 요소가 일부 줄어든다.",
+  "chunk": 5
+ },
+ "I0351": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "전체가 다른 두 '반'을 합치면 답이 갈리고, 그 원인을 학생이 찾는다. 기준 언급 여부로 판별하며 종이만 쓴다.",
+  "chunk": 5
+ },
+ "I0151": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "전원 참여 도입으로는 좋다. 하지만 박 길이와 분수의 대응이 임의적이고 덧셈의 단위 문제까지 가는 고리가 약하다.",
+  "chunk": 5
+ },
+ "I0882": {
+  "contribution": 1,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 1,
+  "note": "시간 관리용 틀 준비일 뿐 단위를 발견시키는 원리가 없다.",
+  "chunk": 5
+ },
+ "I0390": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "교사가 먼저 알려 주지 않는다는 조건을 지키는 정리 발문 규율이다. 유용하나 선행 활동에 의존하는 보조 장치다.",
+  "chunk": 5
+ },
+ "I0639": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "답 금지 규칙으로 궁금증을 보호하는 점은 타당하다. 그러나 1/3+1/2 쌍은 첫 차시 3학년에게 해결 경로가 없어 다수 도달이 불확실하다.",
+  "chunk": 5
+ },
+ "I0242": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 5,
+  "note": "돈 단위에서 분수 단위로 옮기는 유추의 대응이 분명하다(무엇짜리 몇 개). 준비물 없이 말로 진행하며 통일 발화와 혼합 발화를 구별해 센다.",
+  "chunk": 5
+ },
+ "I0082": {
+  "contribution": 4,
+  "evidence": 5,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "새 쌍과 틀린 풀이 5/12로 1단계 판정 기준을 그대로 측정한다. 세 더미 분류로 25명을 확인하지만 발견 활동이 아닌 점검이다.",
+  "chunk": 5
+ }
+}

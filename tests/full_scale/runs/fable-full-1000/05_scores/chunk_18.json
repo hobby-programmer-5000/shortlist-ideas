@@ -1,0 +1,362 @@
+{
+ "I0966": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "합이 1이 되는 경우의 단위 묶음 유추는 유효하나 '왜 단위를 맞추나'의 충돌 발견과는 간접적이다.",
+  "chunk": 18
+ },
+ "I0209": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 2,
+  "note": "다수 도달을 세는 3단계 기준은 판별력이 높지만 발견 활동 자체가 아니고, 기준을 미리 알려 주면 표현 학습으로 흐를 수 있다.",
+  "chunk": 18
+ },
+ "I0821": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "되돌려 말하기로 분모 더하기 오류가 걸리는 구조는 참신하나 3학년이 통역 절차를 따라가는 데 시간이 들고 단위 이유까지 닿을지 불확실하다.",
+  "chunk": 18
+ },
+ "I0170": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "긴 연필과 몽당연필로 '2자루' 셈이 깨지는 경험은 직관적이고 분수 조각으로 전이를 보지만 두 단계라 시간 압박이 있다.",
+  "chunk": 18
+ },
+ "I0985": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "틀린 조항을 직책으로 내게 해 반례 찾기를 안전하게 하나, 법 만들기 틀에 의존하고 반대 의원 2명만 발의해 역할이 치우친다.",
+  "chunk": 18
+ },
+ "I0279": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "삐뚤게 나눈 피자의 불공평에서 '크기가 같아야 센다'를 끌어내며 준비물이 없고 짝 전원 참여가 가능하나 덧셈까지의 연결은 추가 설계가 필요하다.",
+  "chunk": 18
+ },
+ "I0996": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "둘 다 참말인 '두 조각' 증언으로 조각 크기 차이를 스스로 찾게 하고 전후 손들기로 다수 변화를 세며 칠판과 공책만 쓴다.",
+  "chunk": 18
+ },
+ "I0294": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 2,
+  "feasible": 4,
+  "added": 2,
+  "note": "눈대중 오차 점검은 등분 정확성에 초점이 있어 단위 맞춤의 이유 발견과는 거리가 있고 판별 관찰이 모호하다.",
+  "chunk": 18
+ },
+ "I0917": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "상대 방식을 변호해 '둘 다 옳은데 왜 못 더하나'로 좁히는 점은 좋으나 선행 활동에 의존하고 3학년 토의 기록 확보가 어렵다.",
+  "chunk": 18
+ },
+ "I0055": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "섞인 조각을 세려면 먼저 분류해야 함이 행동으로 드러나고 쓰기 부담이 없으나 짝마다 조각을 접어 자르는 준비 시간이 든다.",
+  "chunk": 18
+ },
+ "I0548": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "띠 사용 설명서 한 문장을 25장 걷어 세는 판별은 분명하지만 정리 산출물이라 앞선 띠 활동의 발견에 의존한다.",
+  "chunk": 18
+ },
+ "I0194": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 2,
+  "feasible": 3,
+  "added": 2,
+  "note": "감독관 역할은 홀수 인원 처리에는 쓸모 있으나 발견 기여가 약하고 경험자와 비경험자 비교는 교란이 크다.",
+  "chunk": 18
+ },
+ "I0063": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "새 조각 쌍을 접기로 설명하게 해 전이를 쓰기 없이 확인하나 3등분 접기가 어렵고 통분 쪽으로 범위가 넘어갈 수 있다.",
+  "chunk": 18
+ },
+ "I0629": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "동전 3개가 3원이 아니라는 익숙한 경험을 배치만으로 연결해 준비가 없으나 전체 발문이라 일부만 발언할 수 있고 비교 조건을 실제로 두기 어렵다.",
+  "chunk": 18
+ },
+ "I0367": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "뛰어 세기 선행 지식에서 '같은 크기로 뛰어야 횟수로 말한다'를 끌어내며 칠판만으로 가능하나 판별은 발언 청취에 머문다.",
+  "chunk": 18
+ },
+ "I0417": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "본떠 그리기는 그림 품질을 높이는 보조 기법으로 발견 자체에는 간접적이다.",
+  "chunk": 18
+ },
+ "I0428": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "틀린 규칙이 통하는 경우를 찾게 해 반례를 쌓는 발상은 좋으나 자유 선택 쌍을 정확히 그려 검증하기가 3학년에게 어렵고 무임승차 위험이 있다.",
+  "chunk": 18
+ },
+ "I0373": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "수준차 대응은 되지만 공통 과제는 기존 연습에 가깝고 충돌 경험이 빠른 학생에게만 주어진다.",
+  "chunk": 18
+ },
+ "I0126": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "종이 한 장의 8등분 접힌 선으로 여러 쌍을 탐구해 일반화를 보나 '가장 작은 칸으로 센다'는 통분 쪽에 가깝고 2·4·8에 한정된다.",
+  "chunk": 18
+ },
+ "I0877": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "틀린 걸음을 손가락으로 동시에 들어 전원 응답과 전후 비교가 되지만 오류 위치 찾기에 그쳐 이유 설명까지는 보장되지 않는다.",
+  "chunk": 18
+ },
+ "I0955": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "그림은 같은데 판단이 달랐던 모순으로 '다시 이름 붙이기'를 학생에게서 끌어내는 대비가 강하나 판별은 선발언 여부에 의존한다.",
+  "chunk": 18
+ },
+ "I0771": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 3,
+  "note": "그림에서 기호로 가며 무너지는 지점을 두 손 응답으로 세고 수업 끝과 비교하는 진단은 뛰어나나 발견 활동보다는 진단 도구다.",
+  "chunk": 18
+ },
+ "I0289": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "등 맞대고 전하기에서 '똑같이 나눈'의 필요가 드러나고 준비가 없으나 등분 조건에 초점이 있어 덧셈 단위 문제와는 한 단계 떨어져 있다.",
+  "chunk": 18
+ },
+ "I0632": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "양은 보이는데 이름을 붙일 수 없는 그림이 보조선 필요를 유발하는 설계가 정교하나 전체 수업형이라 자발 질문에 의존한다.",
+  "chunk": 18
+ },
+ "I0101": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 2,
+  "note": "문장틀과 첫말 담당으로 소극 학생의 발화를 보장하고 틀 없는 새 문제와 비교하나 틀이 이유를 미리 암시한다.",
+  "chunk": 18
+ },
+ "I0976": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 2,
+  "note": "네 문제의 내용이 제시되지 않아 근거가 약하고 제목 짓기만으로는 발견이 보장되지 않는다.",
+  "chunk": 18
+ },
+ "I0281": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "엉망으로 나눈 막대를 고치는 전문가 역할은 등분 필요를 드러내지만 답 숫자는 맞아 혼란 여지가 있고 덧셈 단위 충돌은 아니다.",
+  "chunk": 18
+ },
+ "I0027": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "짝의 그림을 분수 하나로 읽지 못해 막히는 순간이 발견을 직접 만들고 이면지만 쓰지만 3등분 그리기가 서툴 수 있다.",
+  "chunk": 18
+ },
+ "I0409": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "조각 시점의 대사로 계산 되풀이 대신 단위 언어를 끌어내는 정리 과제이나 발견 자체는 선행 활동에 달려 있다.",
+  "chunk": 18
+ },
+ "I0852": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 3,
+  "note": "두 오답의 원인을 구별하게 하는 점은 정밀하나 시소 틀 의존과 2/4 오답 해석의 모호함으로 3학년에게 복잡하다.",
+  "chunk": 18
+ },
+ "I0499": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "오답이 맞다고 치고 두 그림을 비교하는 귀류 확인은 판정 기준인 오류 짚기에 직결되고 수를 셀 수 있으나 8등분 그림 정확도가 변수다.",
+  "chunk": 18
+ },
+ "I0825": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "주와 일 유추는 단위 변환 경험을 빌리지만 7분의 몇으로 옮기는 과정이 교사 주도가 되기 쉽고 새 문제가 같은 분모라 변별이 약하다.",
+  "chunk": 18
+ },
+ "I0666": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "띠 그림 8개를 번호로 묶어 단위 기준 분류가 시각적으로 생기고 기호 전환 시 유지 여부를 보지만 덧셈의 필요로는 한 걸음 더 이어야 한다.",
+  "chunk": 18
+ },
+ "I0494": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 3,
+  "note": "다음 날 유지 여부를 학생별 2×2 표로 세는 측정은 뛰어나나 발견 활동이 아니고 일부가 40분 차시 밖에서 이뤄진다.",
+  "chunk": 18
+ },
+ "I0180": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 2,
+  "note": "짝의 말 전하기는 발표 불안을 낮추는 참여 구조일 뿐 단위 발견에 대한 기여는 간접적이다.",
+  "chunk": 18
+ },
+ "I0992": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 2,
+  "note": "3초 찬반 거수는 지원 대상 파악에 유용하나 거수 동조 문제가 남고 이유 설명을 확인하지 못한다.",
+  "chunk": 18
+ },
+ "I0410": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "숫자 없는 한 줄은 일반화된 이유 표현을 강제하고 새 쌍 적용까지 확인하지만 정리 과제라 발견은 앞 활동에 의존한다.",
+  "chunk": 18
+ },
+ "I0994": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "개정 조건 문장은 반증 가능성 인식을 남기는 장치이나 법 틀에 의존하고 3학년에게 추상적이다.",
+  "chunk": 18
+ },
+ "I0016": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "시계로 반+넷째=45분과 2/6시간=20분의 충돌을 만드는 발상은 강하나 2/6시간 환산이 3학년에게 어려워 교사 설명으로 기울 위험이 있다.",
+  "chunk": 18
+ },
+ "I0547": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "접기 오차와 단위 차이를 구별하게 하는 현실적 보완이지만 띠 활동의 보조 단계로 독립 기여는 중간이다.",
+  "chunk": 18
+ }
+}

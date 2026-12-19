@@ -1,0 +1,202 @@
+{
+ "K001": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "조각 수와 양의 불일치를 학생이 직접 만들어 크기가 숨은 정보임을 발견하고 공책만으로 전원 참여가 가능하나, 덧셈과의 연결은 별도로 필요함."
+ },
+ "K002": {
+  "contribution": 2,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "따라 말하기와 자기 이해를 가르는 평가 문항으로는 타당하나, 깨달음을 일으키는 활동이 아니라 측정 도구임."
+ },
+ "K003": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "합창 세기가 끊기는 순간에 설명 없이 충돌을 겪게 하고 준비물 없이 3분이면 되며 공책 문장으로 25명을 셀 수 있으나, 일부는 분위기에 따라 멈출 수 있음."
+ },
+ "K004": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "숫자를 금지해 일반화를 강제하는 정리 활동으로 판별에는 좋으나, 발견 자체를 일으키지는 않음."
+ },
+ "K005": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "한국어 분수 읽기 구조를 활용해 단위 이름이 달라지는 지점에서 스스로 걸리게 하고 준비물이 없으나, 구두 반응이라 25명 개별 확인이 약함."
+ },
+ "K006": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "'가끔 맞다'의 조건을 찾는 과정에서 '크기가 같을 때'를 스스로 끌어내고 수준차도 흡수하나, 처음 배우는 3학년에게는 반례 찾기가 어려울 수 있음."
+ },
+ "K007": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "종류와 개수의 대응으로 분모를 그대로 두는 이유를 구조화하나, 틀이 주어져 절차 모방에 그칠 위험이 있고 단위가 다를 때의 충돌이 없음."
+ },
+ "K008": {
+  "contribution": 5,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "짝의 8등분 종이와 합치려다 막히고 한 번 더 접어 스스로 단위를 맞추는 행동이 관찰되며 종이 한 장이면 되나, 접기 오차와 25명의 행동 관찰 부담이 있음."
+ },
+ "K009": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "동료 판정에 표본 대조를 더해 확인 절차는 견고하나, 평가 장치일 뿐이고 3학년 동료 판정의 신뢰도가 불확실함."
+ },
+ "K010": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 3,
+  "added": 4,
+  "note": "기호 없이 조각 이름을 학생이 짓게 해 단위 개념을 스스로 구성하게 하나, 조각을 자르고 채우는 데 15분이 들어 시간과 관리 부담이 있고 관찰이 구두 중심임."
+ },
+ "K011": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "분모를 더하는 오류를 돈의 말로 옮겨 스스로 이상함을 짚게 하고 목표 오류를 직접 겨냥하며 칠판만 필요하나, 유추가 교사 주도로 흐를 수 있음."
+ },
+ "K012": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 3,
+  "note": "무언 제시로 언어 장벽 없이 충돌을 보여 주나, 엄지 응답은 이유를 드러내지 못하고 다문화 학생이 있다는 가정이 확인되지 않음."
+ },
+ "K013": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 5,
+  "added": 4,
+  "note": "불공평한 로봇 규칙을 학생이 고쳐 쓰며 '같은 크기' 조건을 스스로 넣게 하고, 조건이 빠진 수정까지 따로 세어 판별이 뚜렷하며 준비물이 없음."
+ },
+ "K014": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "어림과 계산을 충돌시키는 발상은 좋으나, 분수 크기 어림이 약한 초입 학생에게는 전제가 흔들리고 단위 이유로 직접 이어지지 않음."
+ },
+ "K015": {
+  "contribution": 3,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "3/4+3/4=6/8이 3/4과 같은 자리라는 모순은 강력하나, 수직선·가분수·동치분수가 필요해 처음 배우는 3학년에게 수준이 과함."
+ },
+ "K016": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "cm와 mm 오류와 분수 오류를 한 이유로 묶게 해 단위 개념을 일반화하고 공책 한 문장으로 비율을 셀 수 있으나, 3/8이 틀렸다는 사실을 교사가 미리 전제함."
+ },
+ "K017": {
+  "contribution": 2,
+  "evidence": 2,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 4,
+  "note": "리듬 유추는 참신하나 분수 덧셈의 단위로 옮겨 가는 과정이 멀고, 박 길이를 판단하는 정확도도 불확실함."
+ },
+ "K018": {
+  "contribution": 2,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 4,
+  "added": 3,
+  "note": "접기 오차와 단위 차이를 구별하는 현실적인 보완책이지만, 접기 활동을 돕는 보조 장치이지 독립적인 깨달음 활동은 아님."
+ },
+ "K019": {
+  "contribution": 4,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 4,
+  "note": "환전 유추로 더 잘게 자르기를 학생 그림으로 실행하고 새 쌍에서 판별하나, 이분모 변환은 3학년 차시 범위를 넘을 수 있고 '환전 후 합치기' 순서를 지시해 발견이 줄어듦."
+ },
+ "K020": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 3,
+  "added": 4,
+  "note": "세 번째 띠를 어떻게 접을지 시행착오로 단위를 찾게 하고 결과물이 곧 증거가 되나, 띠 75개를 준비하고 붙이는 데 시간과 준비 부담이 있음."
+ },
+ "K021": {
+  "contribution": 2,
+  "evidence": 3,
+  "discriminate": 4,
+  "feasible": 4,
+  "added": 3,
+  "note": "표현 문제와 이해 문제를 가르는 진단 설계는 좋으나, 선택지가 이유를 노출하고 이틀이 걸리며 깨달음 활동이 아님."
+ },
+ "K022": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 3,
+  "feasible": 5,
+  "added": 4,
+  "note": "같은 크기로 자른다는 덧셈의 조건을 학생이 해결책으로 발명하게 하고 준비물이 없으나, 앞선 이야기에 의존하며 짝 발화 중심이라 개별 확인이 약함."
+ },
+ "K023": {
+  "contribution": 3,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 3,
+  "note": "번호와 물음표 표시로 말 없이도 이해를 판별하고 느린 학생도 포함하나, 선행 활동에 붙는 보조 기록 방식임."
+ },
+ "K024": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 4,
+  "feasible": 5,
+  "added": 4,
+  "note": "자기 몫이 걸린 교환 결정으로 개수와 크기를 함께 따지게 하고 손들기 전 전원 기록으로 오개념 분포까지 파악하나, 덧셈으로 이어 주는 연결이 필요함."
+ },
+ "K025": {
+  "contribution": 4,
+  "evidence": 4,
+  "discriminate": 5,
+  "feasible": 4,
+  "added": 4,
+  "note": "자기 점검 질문을 지어 처음 보는 쌍에 적용하게 해 1단계 판정 기준과 직접 맞고 25명을 공책 한 줄로 확인하나, 앞선 색종이 활동에 의존함."
+ }
+}
